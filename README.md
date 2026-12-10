@@ -11,10 +11,9 @@ zum Anschauen — kein Login, keine Punkte.
 | | |
 |---|---|
 | **Live** | Laufende Turnierspiele direkt von OpenDota, alle 30 s: Kills, Spielzeit, Gold-Vorsprung, alle 10 Helden mit Spielern, Zuschauer, Serienstand, Stream-Link; beendete Spiele noch 15 min |
-| **Spielplan** | Läuft gerade + kommende Spiele nach Tagen, deutsche Zeit, Stream-Link, „Zum nächsten Spiel", Export als Kalender (.ics) |
-| **Ergebnisse** | Fertige Spiele, Verlierer ausgegraut; werden 45 Tage gesammelt |
+| **Spielplan** | Läuft gerade, kommende Spiele und darunter die Ergebnisse (3 Tage, ältere auf Knopfdruck, 45 Tage gesammelt), deutsche Zeit, Stream-Link, Export als Kalender (.ics). Jedes Spiel antippen = **Spielseite**: Serie, jedes einzelne Spiel mit Draft (Picks & Bans), Gold-Verlauf, Scoreboard mit Items und Stats; laufende Spiele live, kommende mit direktem Vergleich |
 | **Teams** | Alle Teams aus Spielplan und Ergebnissen, suchbar. Teamseite: Lineup mit Statline pro Spieler (Spiele, Siege, K/D/A, KDA, GPM, XPM, LH, letzte Helden), Form der letzten 20 Spiele, meistgespielte Helden, nächste Spiele, letzte Serien und Einzelspiele, Transfers. Spielerseite: Statline, Heldenpool, letzte 25 Spiele. Teamnamen in Spielplan und Live führen hierher |
-| **Turniere** | Laufende und kommende Turniere mit Tier, Daten, Preisgeld; antippen = nur dessen Spiele |
+| **Turniere** | Laufende und kommende Turniere, darunter vergangene mit Sieger und Finalgegner (ein Jahr). Turnierseite: Bracket (Upper/Lower/Finale), Gruppentabelle, Platzierungen mit Preisgeld, Spiele |
 | **Transfers** | Die letzten 50 Kaderwechsel mit Quelle |
 | **News** | Valves offizielle Ankündigungen, Patches markiert |
 
@@ -31,6 +30,13 @@ Team- und Spielerseiten holen ihre Statistiken ebenfalls im Browser von OpenDota
 (`/api/teams/<id>`, `/matches`, SQL-Explorer über die letzten 40 bzw. 50
 Profispiele), 20 min zwischengespeichert. Die OpenDota-Team-ID (`od`) schreibt
 `fetch_dota.py` zu jedem Team.
+
+`scripts/tours.py` → `data/tours.json`: vergangene Tier-1/2-Turniere mit Siegern
+(Liquipedias „Tier 1/2 Tournaments", alle 6 h) und pro Turnier Bracket, Tabellen
+und Platzierungen. Laufende Turniere werden jeden Lauf neu gelesen, fertige
+einmal und dann behalten, ältere nach und nach (höchstens 5 Seiten pro Lauf,
+30 s Abstand). Die Spielseite holt die Einzelspiele im Browser von OpenDota
+(`/teams/<id>/matches`, `/matches/<id>`).
 
 - **Liquipedia** (CC BY-SA 3.0): Spielplan, Ergebnisse, Tiers, Transfers. Ihre
   API-Regeln: eigener User-Agent, gzip, höchstens ein `parse` pro 30 s.

@@ -32,8 +32,8 @@ const ICONS = {
   news: '<path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5"/>',
 };
 const icon = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">${ICONS[n]}</svg>`;
-// [route, tab, menu label, phone label (seven have to fit the bottom bar)]
-const ROUTES = [['/live', 'live', 'Live', 'Live'], ['/', 'plan', 'Spielplan', 'Plan'], ['/ergebnisse', 'results', 'Ergebnisse', 'Ergebnis'],
+// [route, tab, menu label, phone label] - results are part of the Spielplan
+const ROUTES = [['/live', 'live', 'Live', 'Live'], ['/', 'plan', 'Spielplan', 'Spielplan'],
   ['/teams', 'teams', 'Teams', 'Teams'], ['/turniere', 'tours', 'Turniere', 'Turniere'], ['/transfers', 'transfers', 'Transfers', 'Wechsel'], ['/news', 'news', 'News', 'News']];
 const path = () => ((location.hash || '#/').replace(/^#/, '').split('?')[0]) || '/';
 
@@ -41,14 +41,17 @@ const DT = window.DotaInit({ U: { getJson }, esc, card, pageHead, render: () => 
 let routeKey = null;
 function render() {
   const p = path();
-  // #/team/<id> and #/spieler/<id> are pages below the Teams tab
-  const sub = p.match(/^\/(team|spieler)\/(.+)$/);
-  const r = sub ? ROUTES.find(x => x[1] === 'teams') : ROUTES.find(x => x[0] === p) || ROUTES[1];   // unknown -> Spielplan
+  if (p === '/ergebnisse') { location.replace('#/'); return; }   // old tab, now part of the Spielplan
+  // pages below a tab: #/team/<id>, #/spieler/<id> (Teams), #/spiel/<id> (Spielplan), #/turnier/<page> (Turniere)
+  const sub = p.match(/^\/(team|spieler|spiel|turnier)\/(.+)$/);
+  const PARENT = { team: 'teams', spieler: 'teams', spiel: 'plan', turnier: 'tours' };
+  const TAB = { team: 'team', spieler: 'player', spiel: 'game', turnier: 'tour' };
+  const r = sub ? ROUTES.find(x => x[1] === PARENT[sub[1]]) : ROUTES.find(x => x[0] === p) || ROUTES[1];   // unknown -> Spielplan
   const live = DT.liveNow() ? '<span class="live-dot"></span>' : '';
   const items = ROUTES.map(([h, k, l, sl]) => [`#${h}`, l + (k === 'live' ? live : ''), k, h === r[0], sl + (k === 'live' ? live : '')]);
   $('nav').innerHTML = items.map(([h, l, , on]) => `<a href="${h}" class="${on ? 'on' : ''}">${l}</a>`).join('');
   $('tabbar').innerHTML = items.map(([h, , k, on, sl]) => `<a href="${h}" class="${on ? 'on' : ''}">${icon(k)}${sl}</a>`).join('');
-  $('view').innerHTML = sub ? DT.view(sub[1] === 'team' ? 'team' : 'player', decodeURIComponent(sub[2])) : DT.view(r[1]);
+  $('view').innerHTML = sub ? DT.view(TAB[sub[1]], decodeURIComponent(sub[2])) : DT.view(r[1]);
   DT.bind();
   document.title = 'Dota 2 Hub — ' + (sub && DT.title() || r[2]);
   if (routeKey !== p) { routeKey = p; scrollTo(0, 0); }
@@ -56,6 +59,7 @@ function render() {
 addEventListener('hashchange', render);
 // come back to the tab after a while: the data may have moved on
 addEventListener('visibilitychange', () => { if (!document.hidden) render(); });
-setInterval(() => { if (!document.hidden && (path() === '/live' || Date.now() % 60e3 < 15e3)) render(); }, 15e3);
+// keep scroll position on the re-render (a game page is long)
+setInterval(() => { if (!document.hidden && (path() === '/live' || Date.now() % 60e3 < 15e3)) { const y = scrollY; render(); scrollTo(0, y); } }, 15e3);
 render();
 })();

@@ -41,6 +41,7 @@ STEAM_NEWS = "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=57
 UA = "Dota2-Hub/1.0 (private fan schedule; github.com/FNE-stack/dotahub)"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "dota.json")
+TOURS_OUT = os.path.join(ROOT, "data", "tours.json")   # brackets, standings, past winners (scripts/tours.py)
 KEEP_DAYS = 45          # finished matches older than this are dropped
 TOUR_KEEP_DAYS = 60     # tournaments that ended longer ago are dropped
 PARSE_GAP = 31          # seconds between two `parse` requests (Liquipedia rule)
@@ -316,6 +317,42 @@ def team_logos():
     return by
 
 
+def logo_putter(logos):
+    """t -> sets t["logo"] and t["od"] (OpenDota team id) from the index"""
+    def put(t):
+        if not t or not t.get("name") or t["name"] == "TBD":
+            if t is not None:
+                t["logo"] = ""
+            return
+        k = norm(t["name"])
+        f = logos.get(k) or (logos.get(norm(t.get("short"))) if len(norm(t.get("short"))) >= 3 else None) or {}
+        t["logo"] = f.get("logo", "")
+        if f.get("id"):
+            t["od"] = f["id"]
+        else:
+            t.pop("od", None)
+    return put
+
+
+def set_tour_logos(tj, logos):
+    put = logo_putter(logos)
+    for h in tj.get("history", []):
+        put(h.get("winner"))
+        put(h.get("runner"))
+    for d in tj.get("details", {}).values():
+        for b in d.get("brackets", []):
+            for lane in b.values():
+                for rd in lane:
+                    for m in rd["matches"]:
+                        for t in m["teams"]:
+                            put(t)
+        for st in d.get("standings", []):
+            for r in st["rows"]:
+                put(r)
+        for r in d.get("places", []):
+            put(r)
+
+
 def set_logos(data, logos):
     def find(t):
         return logos.get(norm(t.get("name"))) or (logos.get(norm(t.get("short"))) if len(norm(t.get("short"))) >= 3 else None) or {}
@@ -415,10 +452,31 @@ def main():
         data["news"] = old.get("news", [])
 
     try:
-        set_logos(data, team_logos())
+        logos = team_logos()
     except Exception as e:
         print(f"logos: none this time ({e})")
-        set_logos(data, {})
+        logos = {}
+    set_logos(data, logos)
+
+    # tournament pages: brackets, standings, placements, past winners
+    try:
+        old_t = json.load(open(TOURS_OUT, encoding="utf-8"))
+    except (OSError, ValueError):
+        old_t = {}
+    try:
+        import tours
+        mains = {}
+        for t in data["tournaments"].values():
+            if t.get("main") and (t.get("tier") or 9) <= 2:
+                mains.setdefault(t["main"], t)
+        tj = tours.update(parse_page, old_t, mains)
+        set_tour_logos(tj, logos)
+        if tj != old_t and not a.dry_run:
+            with open(TOURS_OUT, "w", encoding="utf-8", newline="\n") as f:
+                json.dump(tj, f, ensure_ascii=False, separators=(",", ":"))
+            print(f"wrote {TOURS_OUT}")
+    except Exception as e:
+        print(f"tours: kept old ({e})")
 
     cmp_old = {k: v for k, v in old.items() if k != "updated"}
     if cmp_old == data:
