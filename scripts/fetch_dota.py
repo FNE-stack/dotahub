@@ -38,7 +38,7 @@ LP = "https://liquipedia.net"
 API = LP + "/dota2/api.php"
 OD_TEAMS = "https://api.opendota.com/api/teams"
 STEAM_NEWS = "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=570&count=40&maxlength=400&format=json"
-UA = "Dota2-Hub/1.0 (private fan schedule; github.com/FNE-stack/dota-hub)"
+UA = "Dota2-Hub/1.0 (private fan schedule; github.com/FNE-stack/dotahub)"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "dota.json")
 KEEP_DAYS = 45          # finished matches older than this are dropped

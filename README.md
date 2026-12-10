@@ -4,7 +4,7 @@ Die Dota-2-Profiszene an einem Ort: Spielplan (mit Live-Spielen und Stream-Links
 Ergebnisse, Turniere, Transfers und offizielle News. Gebaut wie LEC Fantasy, nur
 zum Anschauen — kein Login, keine Punkte.
 
-**Seite:** <https://fne-stack.github.io/dota-hub/>
+**Seite:** <https://fne-stack.github.io/dotahub/>
 
 ## Seiten
 
