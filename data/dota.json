@@ -1530,36 +1530,6 @@
    "win": 0
   },
   {
-   "id": "1796900100-Team Liquid-LGD Gaming",
-   "ts": 1796900100,
-   "bo": 3,
-   "state": "done",
-   "teams": [
-    {
-     "name": "Team Liquid",
-     "short": "Liquid",
-     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
-     "page": "Team Liquid",
-     "score": "2",
-     "od": 2163
-    },
-    {
-     "name": "LGD Gaming",
-     "short": "LGD",
-     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/15.png",
-     "page": "LGD Gaming",
-     "score": "0",
-     "od": 15
-    }
-   ],
-   "tour": "DreamLeague/30",
-   "tourName": "DreamLeague S30",
-   "tourIcon": "",
-   "stream": "",
-   "tier": 1,
-   "win": 0
-  },
-  {
    "id": "ID_qs6OGXLJLx_0002",
    "ts": 1796909400,
    "bo": 3,

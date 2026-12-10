@@ -198,6 +198,22 @@ def parse_matches(h):
     return out
 
 
+def dedupe(ms):
+    """One entry per match. Liquipedia gives a match its page id (ID_...) only
+    some of the time; without one it got a made-up id, so the same match could
+    be stored twice. Same start + same two teams = same match; the finished
+    one with a page id wins."""
+    best = {}
+    for m in ms:
+        names = [t["name"] for t in m["teams"]]
+        k = (m["ts"], tuple(sorted(names))) if "TBD" not in names else m["id"]
+        o = best.get(k)
+        rank = lambda x: (x["state"] == "done", x["id"].startswith("ID_"))
+        if o is None or rank(m) > rank(o):
+            best[k] = m
+    return list(best.values())
+
+
 def winner(m):
     try:
         a, b = int(m["teams"][0]["score"]), int(m["teams"][1]["score"])
@@ -365,7 +381,7 @@ def main():
     except Exception as e:
         print(f"matches: kept old ({e})")
     cut = now - KEEP_DAYS * 86400
-    data["matches"] = sorted((m for m in matches.values() if m["ts"] >= cut), key=lambda m: m["ts"])
+    data["matches"] = sorted(dedupe(m for m in matches.values() if m["ts"] >= cut), key=lambda m: m["ts"])
 
     # tournaments
     tours = dict(old.get("tournaments", {}))

@@ -1,19 +1,24 @@
 /* ═══════════════════════════════════════════════════════════════════════════
    theme.css — the whole look, shared by every page.
-   Palette taken from lolesports.com's own CSS variables (near-black surfaces,
-   gold #c79e57 accent, teal #00c8c8 for interactive, red for LIVE). Headings
-   in Cinzel (the Worlds look, Fabian's choice for the whole site, 03.10.2026).
+   Base layout from the LEC Fantasy site; the colours and the "Dota skin" at
+   the end make it look like the Dota 2 client: dark stone panels with a lit
+   top edge, Dire red accent, Radiant green / Dire red for the sides,
+   condensed uppercase labels (Barlow Condensed) and Cinzel for big titles.
    ═══════════════════════════════════════════════════════════════════════════ */
 :root{
-  --bg:#070708; --bg-2:#0c0d0f;
-  --surface:#111214; --surface-2:#17181b; --surface-3:#1e1f23;
-  --line:#222327; --line-2:#2d2f34;
-  --text:#f3f3f4; --muted:#9a9ea6; --dim:#62666e;
-  --gold:#c79e57; --gold-hi:#ffe6ba; --gold-soft:rgba(199,158,87,.13);
-  --teal:#00c8c8; --teal-hi:#10e4f9; --teal-soft:rgba(0,200,200,.12);
-  --live:#ff2e3b; --win:#4ade80; --loss:#ff5a5f;
-  --r:6px;
+  /* Dota 2 client: blue-black stone panels, Dire red as the accent, Radiant
+     green / Dire red for the two sides, gold for highlights */
+  --bg:#07090c; --bg-2:#0d1116;
+  --surface:#12161c; --surface-2:#191e26; --surface-3:#212833;
+  --line:#232a34; --line-2:#323b47;
+  --text:#ece9e4; --muted:#a3abb5; --dim:#737c87;
+  --gold:#d8a94e; --gold-hi:#f3d690; --gold-soft:rgba(216,169,78,.12);
+  --teal:#e2533c; --teal-hi:#ff7a5c; --teal-soft:rgba(226,83,60,.13);
+  --red:#c23c2a; --radiant:#7fbf3f; --dire:#e04a35;
+  --live:#ff3b2f; --win:#7fbf3f; --loss:#e04a35;
+  --r:3px;
   --display:'Cinzel',Georgia,'Times New Roman',serif;
+  --ui:'Barlow Condensed','Arial Narrow',sans-serif;
   --font:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;
   /* aliases the older helper code still refers to */
   --fg:var(--text); --blue:var(--teal); --up:var(--win); --down:var(--loss);
@@ -322,7 +327,7 @@ td.fill .pcell,.best .pcell,.log .pcell{display:flex;max-width:100%;overflow:hid
 td.num,.pts,.big-num,.wl,.pill{white-space:nowrap}
 .hero-stats>div{min-width:0;max-width:100%}
 .big-num{overflow:hidden;text-overflow:ellipsis}
-td.fill b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:inline-block;max-width:100%;vertical-align:bottom}
+td.fill b{white-space:normal;overflow-wrap:anywhere}   /* names wrap, never cut */
 .card{min-width:0}
 .stack,.grid>*{min-width:0}
 .board{-webkit-overflow-scrolling:touch}
@@ -764,3 +769,77 @@ th.sortable.on::after { content: ' ▾'; }
 /* Dota 2 Hub: shown only where .hide-s hides (phones) */
 .only-s{display:none}
 @media (max-width:720px){.only-s{display:inline}}
+
+
+/* ═══ Dota skin ═══════════════════════════════════════════════════════════ */
+body{background:
+    radial-gradient(1100px 520px at 50% -180px,rgba(194,60,42,.22),transparent 70%),
+    radial-gradient(800px 400px at 100% 0,rgba(216,169,78,.06),transparent 60%),
+    linear-gradient(180deg,#0b0e13 0,#07090c 600px);
+  background-color:var(--bg);background-attachment:fixed}
+.topbar{background:linear-gradient(180deg,rgba(18,22,28,.96),rgba(9,11,14,.92));
+  border-bottom:1px solid #000;box-shadow:0 1px 0 rgba(255,255,255,.04),0 6px 20px rgba(0,0,0,.5)}
+.brand .word{font-family:var(--display);letter-spacing:.06em}
+.brand .word b{color:var(--red);text-shadow:0 0 14px rgba(226,83,60,.45)}
+.nav a{font-family:var(--ui);font-weight:600;font-size:17px;letter-spacing:.1em;color:#8d96a1}
+.nav a.on{color:#fff;border-bottom:2px solid var(--red);
+  background:linear-gradient(0deg,rgba(194,60,42,.22),transparent 70%);text-shadow:0 0 10px rgba(255,120,90,.35)}
+h1{text-shadow:0 2px 0 #000,0 0 24px rgba(194,60,42,.25);letter-spacing:.03em}
+.eyebrow{font-family:var(--ui);font-size:14px;letter-spacing:.2em;color:var(--gold)}
+/* panels: stone gradient, dark outline, lit top edge */
+.card{background:linear-gradient(180deg,#171c24 0,#11151b 140px);border:1px solid #000;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 0 0 1px var(--line),0 8px 24px rgba(0,0,0,.45)}
+.card-h{background:linear-gradient(90deg,rgba(194,60,42,.20),rgba(194,60,42,0) 55%),linear-gradient(180deg,#1d232c,#161b22);
+  border-bottom:1px solid #000;box-shadow:inset 3px 0 0 var(--red),0 1px 0 rgba(255,255,255,.03)}
+.card-h h2{font-family:var(--ui);font-size:20px;font-weight:700;letter-spacing:.12em;color:#f1ece4}
+.card-h .r{font-size:12px}
+th{font-family:var(--ui);font-size:13px;letter-spacing:.12em;color:var(--dim);background:rgba(0,0,0,.18)}
+td{border-bottom-color:rgba(255,255,255,.05)}
+tr.click:hover td{background:rgba(194,60,42,.08)}
+.pill{border-radius:2px;font-family:var(--ui);font-size:12px!important;letter-spacing:.08em;text-transform:uppercase}
+.pill.gold{background:linear-gradient(180deg,rgba(216,169,78,.25),rgba(216,169,78,.12));color:var(--gold-hi);box-shadow:inset 0 0 0 1px rgba(216,169,78,.35)}
+.pill.teal{background:rgba(127,191,63,.14);color:#b5e07c;box-shadow:inset 0 0 0 1px rgba(127,191,63,.3)}
+.pill.live{background:linear-gradient(180deg,#d8362a,#a3241b);color:#fff;box-shadow:0 0 12px rgba(255,59,47,.4)}
+.pill.loss{background:rgba(224,74,53,.13);color:#ff9a87;box-shadow:inset 0 0 0 1px rgba(224,74,53,.3)}
+.btn{border-radius:2px;font-family:var(--ui);font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;
+  background:linear-gradient(180deg,#2a313c,#1b2028);border:1px solid #000;box-shadow:inset 0 1px 0 rgba(255,255,255,.08);color:#e6e2dc}
+.btn.sm{font-size:13px;padding:5px 12px}
+.btn:hover:not(:disabled){border-color:#000;background:linear-gradient(180deg,#3a2622,#24191a);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 0 10px rgba(226,83,60,.3)}
+.chip{border-radius:2px;font-family:var(--ui);font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  background:linear-gradient(180deg,#1d232b,#151a20);border:1px solid #2c343f;color:var(--muted)}
+.chip.on{background:linear-gradient(180deg,#c9402c,#8e2a1d);border-color:#000;color:#fff;box-shadow:0 0 12px rgba(226,83,60,.35)}
+input,select{border-radius:2px;background:#0b0e12;border-color:#2c343f}
+.footer{border-top:1px solid #000;box-shadow:0 -1px 0 rgba(255,255,255,.03)}
+.tabbar{background:linear-gradient(180deg,rgba(22,27,34,.97),rgba(8,10,13,.98))!important;border-top:1px solid #000!important}
+.tabbar a{font-family:var(--ui)!important;font-size:12px}
+.tabbar a.on{color:#ff7a5c!important;text-shadow:0 0 10px rgba(255,100,70,.45)}
+@media (max-width:420px){.tabbar a{font-size:11.5px!important;letter-spacing:.02em!important}}
+
+/* the two sides */
+.rad{color:var(--radiant)} .dire{color:var(--dire)}
+
+/* player rows (lineup, statline): full name, heroes, stats in a grid */
+.prow{display:block;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.05);color:inherit}
+a.prow:hover{background:rgba(194,60,42,.07);color:inherit}
+.prow:last-child{border-bottom:0}
+.prow-h{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.prow-h .pname{font-size:17px;font-weight:700;overflow-wrap:anywhere;line-height:1.2}
+.prow-h .heroes{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.pstats{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px 10px;margin-top:10px}
+.pstats div{background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.04);padding:5px 8px;border-radius:2px;min-width:0}
+.pstats div>span{display:block;font-family:var(--ui);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.pstats b{font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pstats i{font-style:normal} .pstats .k{color:var(--radiant)} .pstats .d{color:var(--dire)}
+@media (max-width:720px){
+  .pstats{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .pstats .kda{grid-column:span 2}
+  .prow-h .heroes{margin-left:0;width:100%}
+}
+/* hero tiles: name wraps onto a second line instead of "…" */
+.hero-t{width:84px;text-align:center}
+.hero-t img,.hero-t .ph{box-shadow:0 0 0 1px #000,0 2px 6px rgba(0,0,0,.5)}
+.hero-t .hn{font-size:12px;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.hero-t .hs{font-size:11px;color:var(--dim)}
+.pill.silver{background:rgba(175,190,205,.12);color:#cfd8e2;box-shadow:inset 0 0 0 1px rgba(175,190,205,.28)}
+.tr-teams{margin-left:74px}
+@media (max-width:720px){.tr-teams{margin-left:0}}
