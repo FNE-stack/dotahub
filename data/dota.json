@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:17:51+00:00",
+ "updated": "2026-12-10T18:20:29+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -1590,7 +1590,7 @@
    "id": "ID_qs6OGXLJLx_0003",
    "ts": 1796918400,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Team Spirit Academy",
@@ -1604,28 +1604,28 @@
      "short": "Lynx",
      "logo": "",
      "page": "Team Lynx",
-     "score": "1"
+     "score": "2"
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
    "tourName": "EPL Masters IV: Play-In",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_DrLS30Play_R02-M002",
-   "ts": 1796925600,
+   "ts": 1796925300,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Natus Vincere",
      "short": "NAVI",
      "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
      "page": "Natus Vincere",
-     "score": "",
+     "score": "0",
      "od": 36
     },
     {
@@ -1633,7 +1633,7 @@
      "short": "Liquid",
      "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
      "page": "Team Liquid",
-     "score": "",
+     "score": "0",
      "od": 2163
     }
    ],
@@ -3066,6 +3066,34 @@
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_wzTeclezAQ_0002",
+   "ts": 1797339600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Red John",
+     "short": "RJohn",
+     "logo": "",
+     "page": "Red John",
+     "score": ""
+    },
+    {
+     "name": "V",
+     "short": "V",
+     "logo": "",
+     "page": "V (team)",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   }
