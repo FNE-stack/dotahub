@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:43:22+00:00",
+ "updated": "2026-12-10T15:41:55+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -1472,7 +1472,7 @@
   },
   {
    "id": "ID_qs6OGXLJLx_0001",
-   "ts": 1796897100,
+   "ts": 1796896800,
    "bo": 3,
    "state": "done",
    "teams": [
@@ -1532,7 +1532,7 @@
   {
    "id": "1796900100-Team Liquid-LGD Gaming",
    "ts": 1796900100,
-   "bo": 2,
+   "bo": 3,
    "state": "done",
    "teams": [
     {
@@ -1563,14 +1563,14 @@
    "id": "ID_qs6OGXLJLx_0002",
    "ts": 1796909400,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "MODUS",
      "short": "MODUS",
      "logo": "",
      "page": "MODUS",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Legends Gaming",
@@ -1583,9 +1583,9 @@
    "tour": "EPL/Masters/4/Play-In",
    "tourName": "EPL Masters IV: Play-In",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_DrLS30Play_R02-M001",
@@ -2982,6 +2982,34 @@
    "tourName": "EPL Masters IV: Play-In",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0H_0001",
+   "ts": 1797307200,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "RyVex Esports",
+     "short": "RyVex",
+     "logo": "",
+     "page": "RyVex Esports",
+     "score": ""
+    },
+    {
+     "name": "Resp Gaming",
+     "short": "Resp",
+     "logo": "",
+     "page": "Resp Gaming",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
    "tier": 3,
    "win": null
   }
