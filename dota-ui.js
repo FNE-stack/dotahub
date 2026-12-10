@@ -3,7 +3,7 @@
 //
 // Schedule (with live matches and stream links), results, tournaments,
 // transfers and Valve's official news, from data/dota/dota.json
-// (scripts/fetch_dota.py: Liquipedia + Steam, every 2 h). Teams you follow
+// (scripts/fetch_dota.py: Liquipedia + Steam, every 30 min). Teams you follow
 // (★) are kept per device in localStorage and can filter every list; the
 // schedule exports to a calendar (.ics). app.js is one closure, so it hands
 // its helpers in: window.DotaInit(app) returns view(tab) and bind().
@@ -37,7 +37,7 @@ async function load(force) {
   render();
 }
 
-// The data is a snapshot from the last run (every 2 h), so "live" and
+// The data is a snapshot from the last run (every 30 min), so "live" and
 // "upcoming" are re-judged from the start time: a match that started is live
 // for about 75 min per game, after that it waits for its result ("pending").
 function normalize() {

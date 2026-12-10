@@ -13,7 +13,7 @@ Sources (all public, no login):
   Liquipedia (liquipedia.net/dota2, CC BY-SA 3.0) - matches, tiers, transfers.
     Their API rules: a descriptive User-Agent, gzip, at most one `parse`
     request per 30 s and one other request per 2 s. A run makes 2 parses and
-    a few batched queries, every 2 h.
+    a few batched queries, every 30 min.
   Steam Web API (ISteamNews, app 570) - official news, no key needed.
   OpenDota (/api/teams) - team logos. Liquipedia refuses image requests
     from other sites (403), so its logos are never linked; OpenDota's point
