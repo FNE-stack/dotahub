@@ -28,26 +28,29 @@ const ICONS = {
   results: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
   tours: '<path d="M7 4h10v4a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8M9 17h6"/>',
   transfers: '<path d="M4 8h14l-4-4M20 16H6l4 4"/>',
+  teams: '<circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0M16 4.6a3.2 3.2 0 0 1 0 6.3M18 14a6 6 0 0 1 3 6"/>',
   news: '<path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5"/>',
 };
 const icon = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">${ICONS[n]}</svg>`;
-// [route, tab, menu label, phone label (six have to fit the bottom bar)]
+// [route, tab, menu label, phone label (seven have to fit the bottom bar)]
 const ROUTES = [['/live', 'live', 'Live', 'Live'], ['/', 'plan', 'Spielplan', 'Plan'], ['/ergebnisse', 'results', 'Ergebnisse', 'Ergebnis'],
-  ['/turniere', 'tours', 'Turniere', 'Turniere'], ['/transfers', 'transfers', 'Transfers', 'Wechsel'], ['/news', 'news', 'News', 'News']];
+  ['/teams', 'teams', 'Teams', 'Teams'], ['/turniere', 'tours', 'Turniere', 'Turniere'], ['/transfers', 'transfers', 'Transfers', 'Wechsel'], ['/news', 'news', 'News', 'News']];
 const path = () => ((location.hash || '#/').replace(/^#/, '').split('?')[0]) || '/';
 
 const DT = window.DotaInit({ U: { getJson }, esc, card, pageHead, render: () => render(), toast });
 let routeKey = null;
 function render() {
   const p = path();
-  const r = ROUTES.find(x => x[0] === p) || ROUTES[1];   // unknown -> Spielplan
+  // #/team/<id> and #/spieler/<id> are pages below the Teams tab
+  const sub = p.match(/^\/(team|spieler)\/(.+)$/);
+  const r = sub ? ROUTES.find(x => x[1] === 'teams') : ROUTES.find(x => x[0] === p) || ROUTES[1];   // unknown -> Spielplan
   const live = DT.liveNow() ? '<span class="live-dot"></span>' : '';
   const items = ROUTES.map(([h, k, l, sl]) => [`#${h}`, l + (k === 'live' ? live : ''), k, h === r[0], sl + (k === 'live' ? live : '')]);
   $('nav').innerHTML = items.map(([h, l, , on]) => `<a href="${h}" class="${on ? 'on' : ''}">${l}</a>`).join('');
   $('tabbar').innerHTML = items.map(([h, , k, on, sl]) => `<a href="${h}" class="${on ? 'on' : ''}">${icon(k)}${sl}</a>`).join('');
-  $('view').innerHTML = DT.view(r[1]);
+  $('view').innerHTML = sub ? DT.view(sub[1] === 'team' ? 'team' : 'player', decodeURIComponent(sub[2])) : DT.view(r[1]);
   DT.bind();
-  document.title = 'Dota 2 Hub — ' + r[2];
+  document.title = 'Dota 2 Hub — ' + (sub && DT.title() || r[2]);
   if (routeKey !== p) { routeKey = p; scrollTo(0, 0); }
 }
 addEventListener('hashchange', render);

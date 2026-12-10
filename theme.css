@@ -369,7 +369,7 @@ td.fill b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:inli
   .tabbar .live-dot{position:absolute;top:9px;right:calc(50% - 16px);width:7px;height:7px}
 }
 @media (max-width:420px){
-  .tabbar a{font-size:10.5px;letter-spacing:.02em}
+  .tabbar a{font-size:9.5px;letter-spacing:0;min-width:0;overflow:hidden}   /* seven tabs */
   .tabbar svg{width:21px;height:21px}
 }
 

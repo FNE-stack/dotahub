@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════════════════
-// Dota 2 Hub: the five pages (schedule, results, tournaments, transfers, news).
+// Dota 2 Hub: the pages (live, schedule, results, teams, tournaments, transfers, news).
 //
 // Schedule (with live matches and stream links), results, tournaments,
 // transfers and Valve's official news, from data/dota/dota.json
@@ -92,7 +92,7 @@ function line(m, opts) {
     const long = esc(t.short && t.name.length > 16 ? t.short : t.name);
     const name = `<b style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${star}${t.short && t.short !== t.name
       ? `<span class="hide-s">${long}</span><span class="only-s">${esc(t.short)}</span>` : long}</b>`;
-    const attrs = real(t.name) ? `data-dteam="${esc(t.name)}" title="${esc(t.name)}" style="cursor:pointer;` : 'style="';
+    const attrs = real(t.name) ? `data-dhref="${teamHref(t)}" title="${esc(t.name)} – Teamseite" style="cursor:pointer;` : 'style="';
     return `<span class="row" ${attrs}flex:1;gap:8px;min-width:0;${right ? 'justify-content:flex-end;' : ''}${lost ? 'opacity:.5' : ''}">${right ? name + tlogo(t, 24) : tlogo(t, 24) + name}</span>`;
   };
   const mid = m.state === 'pending' ? '<span class="dim" style="font-size:11px">Ergebnis folgt</span>' : done ? `<b>${esc(a.score || '0')}:${esc(b.score || '0')}</b>`
@@ -185,14 +185,7 @@ function viewTours() {
 }
 function viewTransfers() {
   const list = (DATA.transfers || []).filter(t => !ui.favOnly || isFav(t.from.name) || isFav(t.to.name));
-  const team = (t, fallback) => t.name ? `<span class="row" style="gap:6px;display:inline-flex">${tlogo(t, 18)}<b>${esc(t.name)}</b>${t.note ? ` <span class="dim">(${esc(t.note)})</span>` : ''}</span>` : `<span class="dim">${fallback}</span>`;
-  const rows = list.map(t => {
-    const hl = isFav(t.from.name) || isFav(t.to.name);
-    return `<div class="row" style="padding:10px 16px;border-bottom:1px solid var(--line);gap:10px;flex-wrap:wrap;${hl ? 'background:var(--gold-soft);' : ''}">
-      <span class="dim" style="width:52px;font-variant-numeric:tabular-nums">${dmy(t.date)}</span>
-      <span style="flex:1;min-width:200px"><b>${t.players.map(esc).join(', ')}</b><div style="margin-top:4px;font-size:13px" class="row">${team(t.from, 'ohne Team')} <span class="dim" style="margin:0 6px">→</span> ${team(t.to, 'ohne Team')}</div></span>
-      ${t.ref ? `<a href="${esc(t.ref)}" target="_blank" rel="noopener" class="dim" style="font-size:12px">Quelle ›</a>` : ''}</div>`;
-  }).join('');
+  const rows = list.map(transferRow).join('');
   const chip = `<div class="row" style="gap:8px;margin-bottom:14px"><button class="chip ${ui.favOnly ? 'on' : ''}" id="dFavOnly" ${favs.size ? '' : 'disabled'}>★ Meine Teams${favs.size ? ` (${favs.size})` : ''}</button></div>`;
   return chip + card('Transfers', rows || '<div class="empty">Keine Transfers für diese Auswahl.</div>',
     `<a href="https://liquipedia.net/dota2/Portal:Transfers" target="_blank" rel="noopener">Liquipedia</a>`);
@@ -277,8 +270,10 @@ function liveCard(g) {
   const now = Date.now() / 1000;
   const t = ended ? g.game_time : g.game_time + Math.max(0, Math.min(120, now - (g.last_update_time || now)));
   const sm = schedFor(g);
-  const team = (name, side) => Object.assign({ name: name || (side ? 'Dire' : 'Radiant') }, teamByName(name));
-  const tname = x => x.short && x.short !== x.name ? `<span class="hide-s">${esc(x.name)}</span><span class="only-s">${esc(x.short)}</span>` : esc(x.name);
+  const team = (name, side) => Object.assign({ name: name || (side ? 'Dire' : 'Radiant') }, teamByName(name),
+    (side ? g.team_id_dire : g.team_id_radiant) ? { od: side ? g.team_id_dire : g.team_id_radiant } : {});
+  const tname0 = x => x.short && x.short !== x.name ? `<span class="hide-s">${esc(x.name)}</span><span class="only-s">${esc(x.short)}</span>` : esc(x.name);
+  const tname = x => x.od ? `<a href="#/team/${esc(x.od)}" style="color:inherit">${tname0(x)}</a>` : tname0(x);
   const R = team(g.team_name_radiant, 0), Dd = team(g.team_name_dire, 1);
   const lead = g.radiant_lead || 0, pct = Math.min(50, Math.abs(lead) / 400);   // 20k = full half
   const bar = `<div style="position:relative;height:8px;border-radius:4px;background:var(--line-2);margin:10px 16px 4px;overflow:hidden">
@@ -289,10 +284,10 @@ function liveCard(g) {
     const ps = (g.players || []).filter(p => p.team === side);
     return `<div class="row" style="gap:6px;flex-wrap:wrap;${side ? 'justify-content:flex-end' : ''}">${ps.map(p => {
       const h = LV.heroes && LV.heroes[p.hero_id];
-      return `<div style="width:58px;text-align:center" title="${esc((h ? h.name : 'Held wird gewählt') + (p.name ? ' · ' + p.name : ''))}">
+      return `<${p.account_id ? `a href="#/spieler/${esc(p.account_id)}"` : 'div'} style="display:block;color:inherit;width:58px;text-align:center" title="${esc((h ? h.name : 'Held wird gewählt') + (p.name ? ' · ' + p.name : ''))}">
         ${h ? `<img src="${esc(h.img)}" alt="${esc(h.name)}" loading="lazy" style="width:58px;height:33px;object-fit:cover;border-radius:4px;display:block">`
             : '<div style="width:58px;height:33px;border-radius:4px;background:var(--line-2)"></div>'}
-        <div style="font-size:10px;margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" class="${p.name ? '' : 'dim'}">${esc(p.name || (h ? h.name : '—'))}</div></div>`;
+        <div style="font-size:10px;margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" class="${p.name ? '' : 'dim'}">${esc(p.name || (h ? h.name : '—'))}</div></${p.account_id ? 'a' : 'div'}>`;
     }).join('')}</div>`;
   };
   const head = `<div class="row" style="gap:8px;flex-wrap:wrap;padding:12px 16px 0;font-size:12px">
@@ -329,20 +324,266 @@ function viewLive() {
   return tools + (list.length ? list.map(liveCard).join('') : empty);
 }
 
-const TITLES = { live: 'Live', plan: 'Spielplan', results: 'Ergebnisse', tours: 'Turniere', transfers: 'Transfers', news: 'News' };
-function view(tab) {
+// ── Teams: list, team page, player page ──────────────────────────────────
+// The list comes from the schedule data. A team page adds OpenDota, read by
+// the browser when it opens: rating and record, the last pro games, and a
+// statline per player from OpenDota's SQL explorer (the team's last 40 games).
+// A player page: their last 50 pro games, hero pool, averages. Cached 20 min.
+const OD = 'https://api.opendota.com/api';
+const OD_FRESH = 20 * 60e3, OD_RETRY = 60e3;
+const ODC = new Map();
+let curKey = null, curTitle = '';
+function odGet(key, fetcher) {
+  let e = ODC.get(key);
+  if (!e) ODC.set(key, e = { at: 0, data: null, err: '', busy: false });
+  if (!e.busy && Date.now() - e.at > (e.data ? OD_FRESH : e.err ? OD_RETRY : 0)) {
+    e.busy = true;
+    fetcher().then(d => { e.data = d; e.err = ''; }).catch(err => { e.err = err.message || 'nicht erreichbar'; })
+      .finally(() => { e.at = Date.now(); e.busy = false; if (curKey === key) render(); });
+  }
+  return e;
+}
+async function odJson(path) {
+  const r = await fetch(OD + path);
+  if (!r.ok) throw new Error('OpenDota ' + r.status);
+  return r.json();
+}
+async function odSql(q) {
+  const d = await odJson('/explorer?sql=' + encodeURIComponent(q.replace(/\s+/g, ' ')));
+  if (d.err) throw new Error('OpenDota: ' + d.err);
+  return d.rows || [];
+}
+// ids come from the address bar: digits only before they go into SQL
+const teamData = id => odGet('team:' + id, async () => {
+  const [info, games, rows] = await Promise.all([odJson(`/teams/${id}`).catch(() => null), odJson(`/teams/${id}/matches`),
+    odSql(`SELECT m.match_id, m.start_time, m.radiant_win, (pm.player_slot < 128) AS rad, pm.account_id, np.name,
+        pm.hero_id, pm.kills, pm.deaths, pm.assists, pm.gold_per_min gpm, pm.xp_per_min xpm, pm.last_hits lh
+      FROM matches m JOIN player_matches pm USING (match_id) LEFT JOIN notable_players np ON np.account_id = pm.account_id
+      WHERE m.match_id IN (SELECT match_id FROM matches WHERE radiant_team_id = ${id} OR dire_team_id = ${id} ORDER BY start_time DESC LIMIT 40)
+        AND ((m.radiant_team_id = ${id} AND pm.player_slot < 128) OR (m.dire_team_id = ${id} AND pm.player_slot >= 128))
+      ORDER BY m.start_time DESC`)]);
+  await loadHeroes();
+  return { info, games: (games || []).slice(0, 40), rows };
+});
+const playerData = id => odGet('player:' + id, async () => {
+  const [prof, rows] = await Promise.all([odJson(`/players/${id}`).catch(() => null),
+    odSql(`SELECT m.match_id, m.start_time, m.duration, m.radiant_win, (pm.player_slot < 128) AS rad, pm.hero_id,
+        pm.kills, pm.deaths, pm.assists, pm.gold_per_min gpm, pm.xp_per_min xpm, pm.last_hits lh, l.name league,
+        tr.name rname, td.name dname, m.radiant_team_id rid, m.dire_team_id did, tr.logo_url rlogo, td.logo_url dlogo
+      FROM player_matches pm JOIN matches m USING (match_id) LEFT JOIN leagues l USING (leagueid)
+        LEFT JOIN teams tr ON tr.team_id = m.radiant_team_id LEFT JOIN teams td ON td.team_id = m.dire_team_id
+      WHERE pm.account_id = ${id} ORDER BY m.start_time DESC LIMIT 50`)]);
+  await loadHeroes();
+  return { prof: prof && prof.profile, rows };
+});
+
+const won = r => !!r.rad === !!r.radiant_win;
+function statline(rows) {
+  const n = rows.length; if (!n) return null;
+  const s = k => rows.reduce((a, r) => a + (r[k] || 0), 0) / n;
+  const K = s('kills'), D = s('deaths'), A = s('assists');
+  return { n, w: rows.filter(won).length, K, D, A, kda: (K + A) / Math.max(1, D), gpm: s('gpm'), xpm: s('xpm'), lh: s('lh') };
+}
+const f1 = x => x.toFixed(1).replace('.', ',');
+const pct = (a, n) => n ? Math.round(100 * a / n) + '%' : '–';
+const heroImg = (id, w) => {
+  const h = LV.heroes && LV.heroes[id], ht = Math.round(w * 9 / 16);
+  return h ? `<img src="${esc(h.img)}" alt="${esc(h.name)}" title="${esc(h.name)}" loading="lazy" style="width:${w}px;height:${ht}px;object-fit:cover;border-radius:3px;flex:none;vertical-align:middle">`
+    : `<span title="Held ${esc(id)}" style="width:${w}px;height:${ht}px;border-radius:3px;background:var(--line-2);display:inline-block;flex:none;vertical-align:middle"></span>`;
+};
+const heroName = id => (LV.heroes && LV.heroes[id] && LV.heroes[id].name) || 'Held ' + id;
+const dshort = ts => new Date(ts * 1000).toLocaleDateString('de-DE', { timeZone: TZ, day: '2-digit', month: '2-digit' });
+const mins = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+const teamHref = t => t && t.od ? `#/team/${t.od}` : t && real(t.name) ? `#/team/n:${encodeURIComponent(t.name)}` : '';
+// the schedule/transfer entry of a team (name as Liquipedia writes it, logo, wiki page)
+function schedTeam(pred) {
+  let best = null;
+  const look = t => { if (t && t.name && pred(t) && (!best || (!best.logo && t.logo) || (!best.od && t.od))) best = Object.assign({}, best, t); };
+  for (const m of DATA.matches || []) m.teams.forEach(look);
+  for (const tr of DATA.transfers || []) { look(tr.from); look(tr.to); }
+  return best;
+}
+const loadingCard = (title, e) => card(title, `<div class="empty">${e.err ? `OpenDota gerade nicht erreichbar (${esc(e.err)}) — neuer Versuch in einer Minute.` : 'lädt von OpenDota …'}</div>`);
+
+function viewTeams() {
+  const map = new Map();
+  for (const m of DATA.matches || []) for (const t of m.teams) {
+    if (!real(t.name)) continue;
+    const e = map.get(t.name) || { t, tier: 9, next: null, last: null };
+    if (!e.t.od && t.od) e.t = t;
+    if (!e.t.logo && t.logo) e.t = Object.assign({}, e.t, { logo: t.logo });
+    e.tier = Math.min(e.tier, m.tier || 9);
+    if ((m.state === 'upcoming' || m.state === 'live') && (!e.next || m.ts < e.next.ts)) e.next = m;
+    if (m.state === 'done' && (!e.last || m.ts > e.last.ts)) e.last = m;
+    map.set(t.name, e);
+  }
+  const list = [...map.values()].filter(e => isFav(e.t.name) || tierOk(e.tier === 9 ? null : e.tier))
+    .sort((a, b) => isFav(b.t.name) - isFav(a.t.name) || a.tier - b.tier || a.t.name.localeCompare(b.t.name, 'de'));
+  const when = ts => new Date(ts * 1000).toLocaleString('de-DE', { timeZone: TZ, weekday: 'short', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+  const vs = (m, me) => { const o = m.teams.find(x => x.name !== me) || {}; return esc(o.short || o.name || 'TBD'); };
+  const rows = list.map(e => {
+    const me = e.t.name, i = e.last ? e.last.teams.findIndex(x => x.name === me) : -1;
+    const sub = e.next ? (e.next.state === 'live' ? `<span class="pill live" style="font-size:10px">LIVE</span> gegen ${vs(e.next, me)}` : `Nächstes: ${when(e.next.ts)} gegen ${vs(e.next, me)}`)
+      : e.last ? `Zuletzt: ${e.last.win === i ? 'Sieg' : 'Niederlage'} ${esc(e.last.teams[i].score || '0')}:${esc(e.last.teams[1 - i].score || '0')} gegen ${vs(e.last, me)}` : '';
+    return `<a class="row" href="${teamHref(e.t)}" data-tname="${esc((me + ' ' + (e.t.short || '')).toLowerCase())}" style="gap:12px;padding:10px 16px;border-bottom:1px solid var(--line);color:inherit;${isFav(me) ? 'background:var(--gold-soft);' : ''}">
+      ${tlogo(e.t, 32)}<span style="flex:1;min-width:0"><b>${isFav(me) ? '★ ' : ''}${esc(me)}</b>${e.t.short && e.t.short !== me ? ` <span class="dim" style="font-size:12px">${esc(e.t.short)}</span>` : ''}
+      <div class="dim" style="font-size:12px;margin-top:2px">${sub}</div></span>${tierPill(e.tier === 9 ? null : e.tier)}<span class="dim">›</span></a>`;
+  }).join('');
+  const tierRow = `<div class="row" style="flex-wrap:wrap;gap:8px;margin-bottom:14px">${[['1', 'Tier 1'], ['12', 'Tier 1–2'], ['all', 'Alle']].map(([k, l]) => `<button class="chip ${ui.tier === k ? 'on' : ''}" data-dtier="${k}">${l}</button>`).join('')}
+    <input id="tSearch" type="search" placeholder="Team suchen …" style="flex:1;min-width:160px;max-width:280px"></div>`;
+  return tierRow + card('Teams', rows || '<div class="empty">Keine Teams für diese Auswahl.</div>', `${list.length} Teams aus Spielplan und Ergebnissen`);
+}
+
+function teamPlayers(rows) {
+  const latest = rows.length ? rows[0].match_id : null;
+  const by = new Map();
+  for (const r of rows) {
+    const p = by.get(r.account_id) || { id: r.account_id, name: r.name, rows: [] };
+    p.name = p.name || r.name; p.rows.push(r); by.set(r.account_id, p);
+  }
+  const all = [...by.values()].map(p => Object.assign(p, { s: statline(p.rows), now: p.rows[0].match_id === latest }));
+  return { now: all.filter(p => p.now).sort((a, b) => b.s.gpm - a.s.gpm), past: all.filter(p => !p.now).sort((a, b) => b.s.n - a.s.n) };
+}
+function statTable(players, withHeroes) {
+  const head = `<tr><th>Spieler</th><th class="num">Sp.</th><th class="num">Siege</th><th class="num">K / D / A</th><th class="num">KDA</th><th class="num">GPM</th><th class="num hide-s">XPM</th><th class="num hide-s">LH</th>${withHeroes ? '<th class="hide-s">Letzte Helden</th>' : ''}</tr>`;
+  const row = p => `<tr class="click" data-dhref="#/spieler/${p.id}"><td class="fill"><b>${esc(p.name || 'Spieler ' + p.id)}</b>${withHeroes ? `<span class="only-s"><div style="margin-top:4px;white-space:nowrap">${p.rows.slice(0, 5).map(r => heroImg(r.hero_id, 26)).join(' ')}</div></span>` : ''}</td>
+    <td class="num">${p.s.n}</td><td class="num">${pct(p.s.w, p.s.n)}</td><td class="num" style="white-space:nowrap">${f1(p.s.K)} / ${f1(p.s.D)} / ${f1(p.s.A)}</td><td class="num">${f1(p.s.kda)}</td>
+    <td class="num">${Math.round(p.s.gpm)}</td><td class="num hide-s">${Math.round(p.s.xpm)}</td><td class="num hide-s">${Math.round(p.s.lh)}</td>
+    ${withHeroes ? `<td class="hide-s" style="white-space:nowrap">${p.rows.slice(0, 5).map(r => heroImg(r.hero_id, 40)).join(' ')}</td>` : ''}</tr>`;
+  return `<div style="overflow-x:auto"><table class="tight"><thead>${head}</thead><tbody>${players.map(row).join('')}</tbody></table></div>`;
+}
+function heroPool(rows, max) {
+  const by = new Map();
+  for (const r of rows) { const h = by.get(r.hero_id) || { id: r.hero_id, n: 0, w: 0, k: 0, d: 0, a: 0 }; h.n++; h.w += won(r); h.k += r.kills; h.d += r.deaths; h.a += r.assists; by.set(r.hero_id, h); }
+  const top = [...by.values()].sort((a, b) => b.n - a.n || b.w - a.w).slice(0, max);
+  return `<div class="row" style="flex-wrap:wrap;gap:10px;padding:12px 16px">${top.map(h => `<div style="width:76px;text-align:center" title="${esc(heroName(h.id))}">${heroImg(h.id, 76)}
+    <div style="font-size:11px;margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(heroName(h.id))}</div>
+    <div class="dim" style="font-size:11px">${h.n}× · ${pct(h.w, h.n)}</div></div>`).join('')}</div>`;
+}
+function transferRow(t) {
+  const team = (x, fallback) => x.name ? `<a class="row" href="${teamHref(x)}" style="gap:6px;display:inline-flex;color:inherit">${tlogo(x, 18)}<b>${esc(x.name)}</b>${x.note ? ` <span class="dim">(${esc(x.note)})</span>` : ''}</a>` : `<span class="dim">${fallback}</span>`;
+  const hl = isFav(t.from.name) || isFav(t.to.name);
+  return `<div class="row" style="padding:10px 16px;border-bottom:1px solid var(--line);gap:10px;flex-wrap:wrap;${hl ? 'background:var(--gold-soft);' : ''}">
+    <span class="dim" style="width:52px;font-variant-numeric:tabular-nums">${dmy(t.date)}</span>
+    <span style="flex:1;min-width:200px"><b>${t.players.map(esc).join(', ')}</b><div style="margin-top:4px;font-size:13px" class="row">${team(t.from, 'ohne Team')} <span class="dim" style="margin:0 6px">→</span> ${team(t.to, 'ohne Team')}</div></span>
+    ${t.ref ? `<a href="${esc(t.ref)}" target="_blank" rel="noopener" class="dim" style="font-size:12px">Quelle ›</a>` : ''}</div>`;
+}
+
+function viewTeam(arg) {
+  let id = null, st = null;
+  if (/^\d{1,10}$/.test(arg)) { id = +arg; st = schedTeam(t => t.od === id); }
+  else if (arg.startsWith('n:')) { const n = arg.slice(2); st = schedTeam(t => t.name === n) || { name: n }; id = st.od || null; }
+  else { curTitle = 'Team'; return card('Team', '<div class="empty">Unbekanntes Team.</div>'); }
+  curKey = id ? 'team:' + id : null;
+  const od = id ? teamData(id) : null, D = od && od.data, info = D && D.info;
+  const name = (st && st.name) || (info && info.name) || (od && od.busy ? 'Team' : 'Team ' + id);
+  curTitle = name;
+  const T = { name, short: (st && st.short) || (info && info.tag) || '', logo: (st && st.logo) || (info && info.logo_url) || '' };
+  const lp = (st && st.page) || name;
+  const g = D ? D.games : [];
+  const meta = [T.short && T.short !== name ? esc(T.short) : '',
+    info && info.rating ? `OpenDota-Rating ${Math.round(info.rating)}` : '',
+    info && (info.wins || info.losses) ? `${info.wins}–${info.losses} in allen Profispielen` : ''].filter(Boolean).join(' · ');
+  const head = `<section class="card" style="margin-bottom:14px"><div class="row" style="gap:16px;padding:16px;flex-wrap:wrap">${tlogo(T, 72)}
+    <div style="flex:1;min-width:200px"><div class="dim" style="font-size:13px">${meta || (id ? '' : 'Nur Spielplan-Daten — OpenDota kennt das Team unter diesem Namen nicht.')}</div>
+    ${g.length ? `<div class="row" style="gap:3px;margin-top:8px" title="letzte ${Math.min(20, g.length)} Spiele, neuestes links">${g.slice(0, 20).map(x => `<span style="width:12px;height:12px;border-radius:2px;background:${x.radiant === x.radiant_win ? '#5fd38d' : '#e5534b'}"></span>`).join('')}
+      <span class="dim" style="font-size:12px;margin-left:6px">${g.slice(0, 20).filter(x => x.radiant === x.radiant_win).length} Siege aus ${Math.min(20, g.length)}</span></div>` : ''}
+    <div class="row" style="gap:8px;margin-top:10px;flex-wrap:wrap">
+      ${real(name) ? `<button class="btn sm" id="tFav" data-name="${esc(name)}">${isFav(name) ? '★ Nicht mehr folgen' : '☆ Team folgen'}</button>` : ''}
+      <a class="btn sm" href="${esc(lpLink(lp))}" target="_blank" rel="noopener">Liquipedia ›</a>
+      ${id ? `<a class="btn sm" href="https://www.opendota.com/teams/${id}" target="_blank" rel="noopener">OpenDota ›</a>` : ''}</div></div></div></section>`;
+
+  const mine = (DATA.matches || []).filter(m => m.teams.some(t => t.name === name));
+  const next = mine.filter(m => m.state === 'upcoming' || m.state === 'live').slice(0, 5);
+  const last = mine.filter(m => m.state === 'done' || m.state === 'pending').sort((a, b) => b.ts - a.ts).slice(0, 5);
+  let out = head;
+  if (next.length) out += byDay(next, 'Nächste Spiele', null) + '<div style="height:14px"></div>';
+
+  if (od && !D) out += loadingCard('Lineup', od) + '<div style="height:14px"></div>';
+  else if (D && D.rows.length) {
+    const P = teamPlayers(D.rows);
+    out += card('Lineup', statTable(P.now, true) + `<div class="dim" style="font-size:11px;padding:8px 16px 12px">Spieler aus dem letzten Spiel, Schnitt über ihre Spiele unter den letzten ${new Set(D.rows.map(r => r.match_id)).size} des Teams · sortiert nach GPM (grob Position 1 → 5) · Tippen = Spielerseite</div>`,
+      `<span class="dim">OpenDota</span>`) + '<div style="height:14px"></div>';
+    if (P.past.length) out += card('Aushilfen & frühere Spieler', statTable(P.past, false), `${P.past.length}`) + '<div style="height:14px"></div>';
+    out += card('Meistgespielte Helden', heroPool(D.rows, 12), `letzte ${new Set(D.rows.map(r => r.match_id)).size} Spiele`) + '<div style="height:14px"></div>';
+  }
+  if (last.length) out += byDay(last, 'Letzte Serien', null) + '<div style="height:14px"></div>';
+  if (g.length) {
+    const rows = g.slice(0, 15).map(x => {
+      const w = x.radiant === x.radiant_win, us = x.radiant ? x.radiant_score : x.dire_score, them = x.radiant ? x.dire_score : x.radiant_score;
+      const opp = { name: x.opposing_team_name || 'Unbekannt', logo: x.opposing_team_logo, od: x.opposing_team_id };
+      return `<tr><td class="dim" style="white-space:nowrap">${dshort(x.start_time)}</td>
+        <td class="fill"><a class="row" href="${teamHref(opp)}" style="gap:6px;color:inherit;display:inline-flex">${tlogo(opp, 20)}<b>${esc(opp.name)}</b></a><span class="only-s"><div class="dim" style="font-size:11px">${esc(x.league_name || '')}</div></span></td>
+        <td class="dim hide-s" style="font-size:12px">${esc(x.league_name || '')}</td>
+        <td><span class="pill ${w ? 'teal' : ''}" style="font-size:10px">${w ? 'Sieg' : 'Niederl.'}</span></td>
+        <td class="num hide-s">${us}:${them}</td><td class="num hide-s dim">${mins(x.duration)}</td>
+        <td><a href="https://www.opendota.com/matches/${esc(x.match_id)}" target="_blank" rel="noopener" class="dim">›</a></td></tr>`;
+    }).join('');
+    out += card('Letzte Spiele', `<div style="overflow-x:auto"><table class="tight"><thead><tr><th>Datum</th><th>Gegner</th><th class="hide-s">Turnier</th><th></th><th class="num hide-s">Kills</th><th class="num hide-s">Dauer</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>`, 'einzelne Spiele · OpenDota') + '<div style="height:14px"></div>';
+  }
+  const trs = (DATA.transfers || []).filter(t => t.from.name === name || t.to.name === name);
+  if (trs.length) out += card('Transfers', trs.map(transferRow).join(''), 'Liquipedia');
+  return out;
+}
+
+function viewPlayer(arg) {
+  if (!/^\d{1,12}$/.test(arg)) { curTitle = 'Spieler'; return card('Spieler', '<div class="empty">Unbekannter Spieler.</div>'); }
+  const id = +arg;
+  curKey = 'player:' + id;
+  const e = playerData(id), D = e.data;
+  if (!D) { curTitle = 'Spieler'; return loadingCard('Spieler', e); }
+  const pr = D.prof || {}, rows = D.rows;
+  const name = pr.name || pr.personaname || 'Spieler ' + id;
+  curTitle = name;
+  const r0 = rows[0];
+  const team = r0 ? (r0.rad ? { name: r0.rname, od: r0.rid, logo: r0.rlogo } : { name: r0.dname, od: r0.did, logo: r0.dlogo }) : null;
+  const sched = team && team.od ? schedTeam(t => t.od === team.od) : null;
+  if (sched) Object.assign(team, { name: sched.name, logo: sched.logo || team.logo });
+  const head = `<section class="card" style="margin-bottom:14px"><div class="row" style="gap:16px;padding:16px;flex-wrap:wrap">
+    ${pr.avatarfull ? `<img src="${esc(pr.avatarfull)}" alt="" style="width:72px;height:72px;border-radius:12px;object-fit:cover;flex:none">` : initials({ name }, 72)}
+    <div style="flex:1;min-width:200px">${pr.personaname && pr.personaname !== name ? `<div class="dim" style="font-size:13px">Steam: ${esc(pr.personaname)}${pr.loccountrycode ? ' · ' + esc(pr.loccountrycode) : ''}</div>` : ''}
+      ${team && team.name ? `<a class="row" href="${teamHref(team)}" style="gap:8px;margin-top:8px;color:inherit;display:inline-flex">${tlogo(team, 24)}<b>${esc(team.name)}</b><span class="dim">›</span></a>
+        <div class="dim" style="font-size:11px">Team im letzten Profispiel (${dshort(r0.start_time)})</div>` : ''}
+      <div class="row" style="gap:8px;margin-top:10px;flex-wrap:wrap">
+        <a class="btn sm" href="${esc(lpLink(name))}" target="_blank" rel="noopener">Liquipedia ›</a>
+        <a class="btn sm" href="https://www.opendota.com/players/${id}" target="_blank" rel="noopener">OpenDota ›</a></div></div></div></section>`;
+  if (!rows.length) return head + card('Profispiele', '<div class="empty">OpenDota hat keine Profispiele von diesem Spieler.</div>');
+  const lines = [[`Letzte ${Math.min(10, rows.length)}`, rows.slice(0, 10)], [`Letzte ${rows.length}`, rows]].filter((x, i) => i === 0 || rows.length > 10)
+    .map(([label, rs]) => ({ id, name: label, rows: rs, s: statline(rs) }));
+  const stat = statTable(lines, false).replace(/<tr class="click"[^>]*>/g, '<tr>').replace('<th>Spieler</th>', '<th>Spiele</th>');
+  const games = rows.slice(0, 25).map(r => {
+    const opp = r.rad ? { name: r.dname, od: r.did, logo: r.dlogo } : { name: r.rname, od: r.rid, logo: r.rlogo };
+    return `<tr><td class="dim" style="white-space:nowrap">${dshort(r.start_time)}</td>
+      <td style="white-space:nowrap">${heroImg(r.hero_id, 44)} <span class="hide-s">${esc(heroName(r.hero_id))}</span></td>
+      <td><span class="pill ${won(r) ? 'teal' : ''}" style="font-size:10px">${won(r) ? 'Sieg' : 'Niederl.'}</span></td>
+      <td class="num" style="white-space:nowrap">${r.kills}/${r.deaths}/${r.assists}</td><td class="num hide-s">${r.gpm}</td>
+      <td class="fill">${opp.name ? `<a class="row" href="${teamHref(opp)}" style="gap:6px;color:inherit;display:inline-flex">${tlogo(opp, 18)}${esc(opp.name)}</a>` : '<span class="dim">—</span>'}
+        <div class="dim" style="font-size:11px">${esc(r.league || '')}</div></td>
+      <td><a href="https://www.opendota.com/matches/${esc(r.match_id)}" target="_blank" rel="noopener" class="dim">›</a></td></tr>`;
+  }).join('');
+  return head + card('Statline', stat, 'Schnitt · Profispiele · OpenDota') + '<div style="height:14px"></div>'
+    + card('Heldenpool', heroPool(rows, 12), `letzte ${rows.length} Profispiele`) + '<div style="height:14px"></div>'
+    + card('Letzte Spiele', `<div style="overflow-x:auto"><table class="tight"><thead><tr><th>Datum</th><th>Held</th><th></th><th class="num">K/D/A</th><th class="num hide-s">GPM</th><th>Gegner</th><th></th></tr></thead><tbody>${games}</tbody></table></div>`, `${Math.min(25, rows.length)} von ${rows.length}`);
+}
+function title() { return curTitle; }
+
+const TITLES = { live: 'Live', plan: 'Spielplan', results: 'Ergebnisse', teams: 'Teams', tours: 'Turniere', transfers: 'Transfers', news: 'News' };
+function view(tab, arg) {
   ui.tab = tab;
+  curKey = null;
   if (tab !== 'live') liveStop();
   if (!DATA) { load(); return '<div class="empty">lädt …</div>'; }
   if (Date.now() - loadedAt > 10 * 60e3) load(true);
   else normalize();
-  const liveN = (DATA.matches || []).filter(m => m.state === 'live' && tierOk(m.tier)).length;
-  const tabs = [['plan', 'Spielplan' + (liveN ? ' <span class="live-dot"></span>' : '')], ['results', 'Ergebnisse'], ['tours', 'Turniere'], ['transfers', 'Transfers'], ['news', 'News']];
-  void tabs;
-  const head = pageHead('Dota 2 Pro-Szene', TITLES[ui.tab] || 'Spielplan');
+  let head = pageHead('Dota 2 Pro-Szene', TITLES[ui.tab] || 'Spielplan');
   if (DATA.missing) return head + card('Dota 2', '<div class="empty">Noch keine Daten — sie kommen mit dem nächsten Lauf (alle 30 Minuten).</div>');
   let body;
-  if (ui.tab === 'live') body = viewLive();
+  if (ui.tab === 'team' || ui.tab === 'player') {
+    body = ui.tab === 'team' ? viewTeam(arg) : viewPlayer(arg);
+    head = pageHead('<a href="#/teams">‹ Alle Teams</a>', esc(curTitle));
+  }
+  else if (ui.tab === 'live') body = viewLive();
+  else if (ui.tab === 'teams') body = viewTeams();
   else if (ui.tab === 'results') body = viewResults();
   else if (ui.tab === 'tours') body = viewTours();
   else if (ui.tab === 'transfers') body = viewTransfers();
@@ -377,7 +618,7 @@ function exportIcs() {
 function bind() {
   const re = () => { save(); render(); };
   document.querySelectorAll('[data-dtier]').forEach(b => b.onclick = () => { ui.tier = b.dataset.dtier; ui.tour = ''; re(); });
-  document.querySelectorAll('[data-dteam]').forEach(b => b.onclick = () => { ui.team = ui.team === b.dataset.dteam ? '' : b.dataset.dteam; re(); scrollTo(0, 0); });
+  document.querySelectorAll('[data-dhref]').forEach(b => b.onclick = e => { if (e.target.closest('a')) return; location.hash = b.dataset.dhref; });
   document.querySelectorAll('[data-dtour]').forEach(b => b.onclick = () => { ui.tour = b.dataset.dtour; save(); if (ui.tab === 'tours') location.hash = '#/'; else render(); scrollTo(0, 0); });
   const on = (id, ev, fn) => { const el = $(id); if (el) el[ev] = fn; };
   document.querySelectorAll('[data-ltier]').forEach(b => b.onclick = () => { ui.tier = b.dataset.ltier; LV.all = false; re(); });
@@ -388,6 +629,9 @@ function bind() {
   on('dFavOnly', 'onclick', () => { ui.favOnly = !ui.favOnly; re(); });
   on('dTourClear', 'onclick', () => { ui.tour = ''; re(); });
   on('dIcs', 'onclick', exportIcs);
+  on('tFav', 'onclick', e => { const n = e.target.dataset.name; if (isFav(n)) favs.delete(n); else favs.add(n); re(); });
+  on('tSearch', 'oninput', e => { const q = e.target.value.trim().toLowerCase();
+    document.querySelectorAll('[data-tname]').forEach(r => { r.style.display = !q || r.dataset.tname.includes(q) ? '' : 'none'; }); });
   on('dJump', 'onclick', e => { e.preventDefault(); const el = $('dota-next'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
 }
 
@@ -399,5 +643,5 @@ function liveNow() {
 
 function updated() { return DATA && DATA.updated; }
 
-return { view, bind, load, liveNow, updated };
+return { view, bind, load, liveNow, updated, title };
 };

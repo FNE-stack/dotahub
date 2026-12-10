@@ -15,7 +15,7 @@ Sources (all public, no login):
     request per 30 s and one other request per 2 s. A run makes 2 parses and
     a few batched queries, every 30 min.
   Steam Web API (ISteamNews, app 570) - official news, no key needed.
-  OpenDota (/api/teams) - team logos. Liquipedia refuses image requests
+  OpenDota (/api/teams) - team logos and ids (for the team pages). Liquipedia refuses image requests
     from other sites (403), so its logos are never linked; OpenDota's point
     to Valve's CDN, which allows it. Teams without one show their initials.
 
@@ -290,27 +290,33 @@ def norm(n):
 
 
 def team_logos():
+    """name/tag -> {"logo", "id"} from OpenDota; the id opens the team page."""
     teams = get(OD_TEAMS)
     by = {}
     for t in sorted(teams, key=lambda t: t.get("rating") or 0):   # best-rated wins a clash
-        if not t.get("logo_url"):
-            continue
         for k in (norm(t.get("name")), norm(t.get("tag"))):
             if len(k) >= 2:
-                by[k] = t["logo_url"]
+                by[k] = {"logo": t.get("logo_url") or "", "id": t.get("team_id")}
     return by
 
 
 def set_logos(data, logos):
-    def logo_for(t):
-        return logos.get(norm(t.get("name"))) or (logos.get(norm(t.get("short"))) if len(norm(t.get("short"))) >= 3 else "") or ""
+    def find(t):
+        return logos.get(norm(t.get("name"))) or (logos.get(norm(t.get("short"))) if len(norm(t.get("short"))) >= 3 else None) or {}
+    def put(t):
+        f = find(t) if t.get("name") and t["name"] != "TBD" else {}
+        t["logo"] = f.get("logo", "")
+        if f.get("id"):
+            t["od"] = f["id"]
+        else:
+            t.pop("od", None)
     for m in data["matches"]:
         m["tourIcon"] = ""
         for t in m["teams"]:
-            t["logo"] = logo_for(t) if t["name"] != "TBD" else ""
+            put(t)
     for tr in data["transfers"]:
         for side in ("from", "to"):
-            tr[side]["logo"] = logo_for(tr[side]) if tr[side]["name"] else ""
+            put(tr[side])
 
 
 # ── news (Steam) ─────────────────────────────────────────────────────────
