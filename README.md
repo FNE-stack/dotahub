@@ -10,6 +10,7 @@ zum Anschauen — kein Login, keine Punkte.
 
 | | |
 |---|---|
+| **Live** | Laufende Turnierspiele direkt von OpenDota, alle 30 s: Kills, Spielzeit, Gold-Vorsprung, alle 10 Helden mit Spielern, Zuschauer, Serienstand, Stream-Link; beendete Spiele noch 15 min |
 | **Spielplan** | Läuft gerade + kommende Spiele nach Tagen, deutsche Zeit, Stream-Link, „Zum nächsten Spiel", Export als Kalender (.ics) |
 | **Ergebnisse** | Fertige Spiele, Verlierer ausgegraut; werden 45 Tage gesammelt |
 | **Turniere** | Laufende und kommende Turniere mit Tier, Daten, Preisgeld; antippen = nur dessen Spiele |
@@ -21,7 +22,10 @@ pro Gerät gespeichert). Läuft als App auf dem Handy („Zum Home-Bildschirm").
 
 ## Daten
 
-`scripts/fetch_dota.py` → `data/dota.json`, per GitHub Action alle 2 Stunden.
+`scripts/fetch_dota.py` → `data/dota.json`, per GitHub Action alle 30 Minuten
+(GitHub startet geplante Läufe oft ein paar Minuten später). Der **Live**-Tab holt
+sich seine Daten selbst im Browser von OpenDota (`/api/live`), alle 30 s, solange
+er offen ist — mit der Übertragungsverzögerung des Turniers (meist 2–15 min).
 
 - **Liquipedia** (CC BY-SA 3.0): Spielplan, Ergebnisse, Tiers, Transfers. Ihre
   API-Regeln: eigener User-Agent, gzip, höchstens ein `parse` pro 30 s.
@@ -29,7 +33,7 @@ pro Gerät gespeichert). Läuft als App auf dem Handy („Zum Home-Bildschirm").
 - **OpenDota**: Team-Logos. Liquipedia lässt seine Bilder nicht auf fremden Seiten
   anzeigen (403); Teams ohne OpenDota-Logo zeigen ihre Initialen.
 
-Die Daten sind ein Stand alle 2 Stunden. „Läuft" und „Ergebnis folgt" rechnet die
+Spielplan und Ergebnisse sind ein Stand alle 30 Minuten. „Läuft" und „Ergebnis folgt" rechnet die
 Seite aus der Startzeit, damit ein Spiel nie ewig als live dasteht.
 
 Lokal: `python scripts/fetch_dota.py`, dann `python -m http.server` und

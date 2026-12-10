@@ -1,11 +1,12 @@
 name: update-data
 
 # Pulls the Dota 2 pro scene (Liquipedia, Steam, OpenDota) and commits
-# data/dota.json. Needs no secrets. Every 2 h: Liquipedia asks API users to
-# keep their request rate low, and a run is two page reads plus a few lookups.
+# data/dota.json. Needs no secrets. Every 30 min: a run is two Liquipedia page
+# reads (30 s apart, their rule) plus a few lookups - far below their limits.
+# Live game data does not come from here: the Live tab reads OpenDota itself.
 on:
   schedule:
-    - cron: '35 */2 * * *'
+    - cron: '5,35 * * * *'
   workflow_dispatch:
 
 permissions:
