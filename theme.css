@@ -1,0 +1,766 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   theme.css — the whole look, shared by every page.
+   Palette taken from lolesports.com's own CSS variables (near-black surfaces,
+   gold #c79e57 accent, teal #00c8c8 for interactive, red for LIVE). Headings
+   in Cinzel (the Worlds look, Fabian's choice for the whole site, 03.10.2026).
+   ═══════════════════════════════════════════════════════════════════════════ */
+:root{
+  --bg:#070708; --bg-2:#0c0d0f;
+  --surface:#111214; --surface-2:#17181b; --surface-3:#1e1f23;
+  --line:#222327; --line-2:#2d2f34;
+  --text:#f3f3f4; --muted:#9a9ea6; --dim:#62666e;
+  --gold:#c79e57; --gold-hi:#ffe6ba; --gold-soft:rgba(199,158,87,.13);
+  --teal:#00c8c8; --teal-hi:#10e4f9; --teal-soft:rgba(0,200,200,.12);
+  --live:#ff2e3b; --win:#4ade80; --loss:#ff5a5f;
+  --r:6px;
+  --display:'Cinzel',Georgia,'Times New Roman',serif;
+  --font:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;
+  /* aliases the older helper code still refers to */
+  --fg:var(--text); --blue:var(--teal); --up:var(--win); --down:var(--loss);
+  --panel:var(--surface); --panel2:var(--surface-2);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;min-height:100dvh;color:var(--text);font:14px/1.5 var(--font);
+  background:
+    radial-gradient(1200px 500px at 15% -10%,rgba(199,158,87,.10),transparent 60%),
+    radial-gradient(900px 420px at 95% -5%,rgba(0,200,200,.07),transparent 60%),
+    var(--bg);
+  -webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-decoration:none}
+a:hover{color:var(--teal-hi)}
+img{display:inline-block}
+::selection{background:var(--gold);color:#000}
+
+/* ── type ───────────────────────────────────────────────────────────────── */
+.display,h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:.01em;
+  text-transform:uppercase;margin:0;line-height:1.05}
+.eyebrow{font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--gold)}
+.muted{color:var(--muted)} .dim{color:var(--dim)}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.big-num{font-family:var(--display);font-weight:700;font-size:30px;line-height:1;
+  font-variant-numeric:tabular-nums}
+
+/* ── top bar ────────────────────────────────────────────────────────────── */
+.topbar{position:sticky;top:0;z-index:30;background:rgba(7,7,8,.86);
+  backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);
+  border-bottom:1px solid var(--line);
+  /* Added to the home screen, iOS draws the page behind the notch
+     (apple-mobile-web-app-status-bar-style: black-translucent +
+     viewport-fit=cover). Without this the logo sits under the Dynamic Island.
+     In the browser the inset is 0, so nothing changes there. */
+  padding-top:env(safe-area-inset-top,0px)}
+.topbar-in{max-width:1240px;margin:0 auto;
+  padding:0 calc(20px + env(safe-area-inset-right,0px)) 0 calc(20px + env(safe-area-inset-left,0px));
+  height:62px;display:flex;
+  align-items:center;gap:26px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text)!important;flex-shrink:0}
+.brand img{height:26px;width:auto}
+.brand .word{font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:.04em}
+.brand .word b{color:var(--gold);font-weight:800}
+.nav{display:flex;gap:4px;height:100%}
+.nav a{display:flex;align-items:center;padding:0 12px;height:100%;color:var(--muted);
+  font-family:var(--display);font-weight:600;font-size:15px;letter-spacing:.08em;
+  text-transform:uppercase;border-bottom:2px solid transparent;margin-bottom:-1px}
+.nav a:hover{color:var(--text)}
+.nav a.on{color:var(--text);border-bottom-color:var(--gold)}
+.nav a .live-dot{margin-left:7px}
+.topbar-right{margin-left:auto;display:flex;align-items:center;gap:10px}
+.userchip{display:flex;align-items:center;gap:8px;padding:5px 12px 5px 5px;border-radius:999px;
+  background:var(--surface-2);border:1px solid var(--line-2);color:var(--text)!important;
+  font-weight:600;font-size:13px}
+.userchip .av{width:26px;height:26px;border-radius:50%;background:var(--gold);color:#000;
+  display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:14px}
+
+/* your-turn bar: follows you around the whole site */
+.turnbar{display:none;background:linear-gradient(90deg,#c79e57,#ffe6ba 55%,#c79e57);
+  color:#0a0a0a;font-family:var(--display);font-weight:800;letter-spacing:.08em;
+  text-transform:uppercase;text-align:center;padding:9px 16px;font-size:16px}
+.turnbar.on{display:block;animation:glow 1.6s ease-in-out infinite}
+.turnbar a{color:#000;text-decoration:underline}
+@keyframes glow{50%{filter:brightness(1.12)}}
+
+/* ── layout ─────────────────────────────────────────────────────────────── */
+.wrap{max-width:1240px;margin:0 auto;
+  padding:28px calc(20px + env(safe-area-inset-right,0px)) 90px calc(20px + env(safe-area-inset-left,0px))}
+.grid{display:grid;gap:18px}
+.g-main{grid-template-columns:minmax(0,1fr) 360px}
+.g-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g-teams{grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.stack{display:flex;flex-direction:column;gap:18px}
+.row{display:flex;align-items:center;gap:10px}
+.spacer{flex:1}
+
+/* ── hero ───────────────────────────────────────────────────────────────── */
+.hero{position:relative;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+  padding:30px 30px 26px;margin-bottom:22px;
+  background:
+    linear-gradient(120deg,rgba(199,158,87,.16),transparent 40%),
+    linear-gradient(0deg,var(--surface),var(--bg-2))}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(115deg,transparent 0 22px,rgba(255,255,255,.018) 22px 23px)}
+.hero h1{font-size:46px;margin-top:6px}
+.hero .sub{color:var(--muted);margin-top:8px;font-size:15px}
+.hero-stats{display:flex;gap:34px;margin-top:22px;flex-wrap:wrap;position:relative;z-index:1}
+.hero-stats .k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);
+  margin-top:4px;font-weight:600}
+.hero .cta{position:absolute;right:28px;top:50%;transform:translateY(-50%);z-index:1}
+.hero .bgimg{position:absolute;right:-30px;bottom:-40px;height:240px;opacity:.10;
+  filter:grayscale(1)}
+
+/* ── cards & tables ─────────────────────────────────────────────────────── */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.card-h{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.card-h h2{font-size:19px}
+.card-h .r{margin-left:auto;color:var(--muted);font-size:12px}
+.card-b{padding:14px 16px}
+table{width:100%;border-collapse:collapse}
+th{font-size:11px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--dim);
+  text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+tbody tr{transition:background .12s}
+tr.click{cursor:pointer}
+tr.click:hover td{background:var(--surface-2)}
+tr.me td{background:var(--gold-soft)}
+tr.me td:first-child{box-shadow:inset 3px 0 0 var(--gold)}
+.rank{width:44px;font-family:var(--display);font-weight:700;font-size:20px;color:var(--dim)}
+.rank.r1{color:var(--gold)} .rank.r2{color:#c9ced6} .rank.r3{color:#b97a4b}
+.pts{font-weight:700;font-variant-numeric:tabular-nums}
+.empty{color:var(--dim);padding:26px 16px;text-align:center}
+
+/* ── chips, pills, buttons ──────────────────────────────────────────────── */
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:600;
+  padding:2px 8px;border-radius:999px;background:var(--surface-3);color:var(--muted);
+  white-space:nowrap}
+.pill.gold{background:var(--gold-soft);color:var(--gold-hi)}
+.pill.teal{background:var(--teal-soft);color:var(--teal-hi)}
+.pill.live{background:rgba(255,46,59,.14);color:#ff8b92}
+.role{display:inline-block;min-width:34px;text-align:center;font-family:var(--display);
+  font-weight:700;font-size:12px;letter-spacing:.06em;padding:1px 5px;border-radius:3px;
+  background:var(--surface-3);color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;
+  font:600 13px var(--font);padding:9px 16px;border-radius:var(--r);border:1px solid var(--line-2);
+  background:var(--surface-2);color:var(--text);transition:all .12s;white-space:nowrap}
+.btn:hover:not(:disabled){border-color:var(--teal);color:var(--text)}
+.btn:disabled{opacity:.35;cursor:not-allowed}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#0a0a0a;font-weight:700}
+.btn.gold:hover:not(:disabled){background:var(--gold-hi);border-color:var(--gold-hi)}
+.btn.sm{padding:5px 11px;font-size:12px}
+.btn.lg{padding:13px 24px;font-size:15px;font-family:var(--display);letter-spacing:.08em;
+  text-transform:uppercase}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{cursor:pointer;font:600 12px var(--font);padding:6px 13px;border-radius:999px;
+  border:1px solid var(--line-2);background:transparent;color:var(--muted)}
+.chip:hover{color:var(--text)}
+.chip.on{background:var(--text);border-color:var(--text);color:#000}
+input[type=checkbox],input[type=radio]{accent-color:var(--gold);width:16px;height:16px}
+/* 16px is not a style choice: Safari on iOS zooms the entire page in when a
+   focused field is smaller, and never zooms back out - which is what makes an
+   app added to the home screen suddenly feel like the resolution broke. */
+input,select,textarea{font:16px var(--font);background:var(--bg-2);border:1px solid var(--line-2);
+  color:var(--text);border-radius:var(--r);padding:10px 12px}
+input:focus,select:focus{outline:none;border-color:var(--teal)}
+label{display:block;font-size:12px;color:var(--muted);margin:12px 0 5px}
+.live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--live);
+  box-shadow:0 0 0 0 rgba(255,46,59,.6);animation:pulse 1.5s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(255,46,59,0)}100%{box-shadow:0 0 0 0 rgba(255,46,59,0)}}
+
+/* ── player / team bits (used by common.js) ─────────────────────────────── */
+.tlogo{vertical-align:middle;object-fit:contain}
+.tcode{display:inline-block;min-width:30px;font-size:10px;color:var(--dim)}
+.cicon{vertical-align:middle;border-radius:4px}
+.ph{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:top;
+  vertical-align:middle;margin-right:8px;background:var(--surface-3);display:inline-block;
+  border:1px solid var(--line-2)}
+.ph-none{display:inline-block}
+.pcell{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;min-width:0}
+.pcell .ph{margin-right:2px}
+.pname{font-weight:700}
+.real{color:var(--dim);font-size:12px}
+a.plink{color:inherit}
+a.plink:hover .pname{color:var(--gold-hi)}
+.avatars{display:flex}
+.avatars img{width:24px;height:24px;border-radius:50%;object-fit:cover;object-position:top;
+  border:2px solid var(--surface);margin-left:-7px;background:var(--surface-3)}
+.avatars img:first-child{margin-left:0}
+
+/* form sparkline: last games as little bars */
+.spark{display:inline-flex;align-items:flex-end;gap:2px;height:22px;vertical-align:middle}
+.spark i{display:block;width:5px;border-radius:1px;background:var(--teal);opacity:.85}
+.spark i.l{background:var(--loss);opacity:.7}
+
+/* bar chart (points per week) */
+.bars{display:flex;align-items:flex-end;gap:6px;height:130px;padding-top:10px}
+.bars .b{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;
+  justify-content:flex-end}
+.bars .b i{display:block;width:100%;max-width:38px;border-radius:3px 3px 0 0;
+  background:linear-gradient(180deg,var(--gold-hi),var(--gold))}
+.bars .b span{font-size:10px;color:var(--dim)}
+.bars .b b{font-size:11px;font-variant-numeric:tabular-nums}
+
+/* ── draft room ─────────────────────────────────────────────────────────── */
+.clock{display:flex;align-items:center;gap:18px;padding:18px 20px;border-radius:var(--r);
+  border:1px solid var(--line);background:var(--surface);margin-bottom:18px}
+.clock.mine{border-color:var(--gold);background:linear-gradient(90deg,var(--gold-soft),var(--surface) 70%)}
+.clock .who{font-family:var(--display);font-size:30px;font-weight:800;text-transform:uppercase}
+.clock .meta{color:var(--muted);font-size:13px}
+.clock .timer{margin-left:auto;text-align:right}
+.board{display:grid;gap:6px;overflow-x:auto}
+.board .hd{font-family:var(--display);font-weight:700;font-size:14px;text-transform:uppercase;
+  letter-spacing:.06em;color:var(--muted);text-align:center;padding:4px 0;white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis}
+.board .hd.me{color:var(--gold-hi)}
+.board .rd{font-family:var(--display);color:var(--dim);font-size:13px;display:grid;place-items:center}
+.slotc{min-height:62px;border:1px solid var(--line);border-radius:5px;background:var(--bg-2);
+  padding:7px 8px;display:flex;align-items:center;gap:8px;min-width:0}
+.slotc .t{min-width:0;line-height:1.2}
+.slotc .t b{display:block;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.slotc .t span{font-size:11px;color:var(--dim)}
+.slotc img.ph{width:32px;height:32px;margin:0}
+.slotc.now{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),0 0 18px rgba(199,158,87,.25);
+  animation:glow 1.6s ease-in-out infinite}
+.slotc.now .t b{color:var(--gold-hi)}
+.slotc.empty{opacity:.45}
+.pool td{padding:8px 12px}
+.pool tr.gone td{opacity:.32}
+.star{cursor:pointer;background:none;border:0;font-size:17px;color:var(--dim);padding:0 2px;line-height:1}
+.star.on{color:var(--gold)}
+.why{font-size:11px;color:var(--loss);white-space:nowrap}
+.best .r{display:flex;align-items:center;gap:8px;padding:8px 14px;border-bottom:1px solid var(--line)}
+.best .r:last-child{border-bottom:0}
+.best .rl{font-family:var(--display);font-weight:700;color:var(--gold);width:36px}
+.log div{padding:7px 14px;border-bottom:1px solid var(--line);font-size:13px;display:flex;gap:8px;align-items:center}
+.log div:last-child{border-bottom:0}
+.log .n{color:var(--dim);font-family:var(--display);width:28px}
+
+/* ── player page ────────────────────────────────────────────────────────── */
+.phero{display:flex;gap:26px;align-items:flex-end;padding:26px 28px 0;position:relative;overflow:hidden}
+.phero .photo{width:170px;height:170px;object-fit:cover;object-position:top;flex-shrink:0;
+  border-radius:var(--r) var(--r) 0 0;background:var(--surface-3)}
+.phero .info{padding-bottom:22px;min-width:0}
+.phero h1{font-size:54px}
+.phero .teamlogo{position:absolute;right:20px;top:10px;height:150px;opacity:.12}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--line)}
+.kpis>div{padding:14px 16px;border-right:1px solid var(--line);min-width:0}
+.kpis>div:last-child{border-right:0}
+.kpis .k{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);font-weight:600}
+.kpis .v{font-family:var(--display);font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}
+.wl{font-size:11px;font-weight:800;padding:2px 7px;border-radius:3px;font-family:var(--display);letter-spacing:.06em}
+.wl.w{background:rgba(74,222,128,.13);color:var(--win)}
+.wl.l{background:rgba(255,90,95,.13);color:var(--loss)}
+
+/* team cards */
+.tcard{display:block;color:var(--text)!important;transition:border-color .15s,transform .15s}
+.tcard:hover{border-color:var(--line-2);transform:translateY(-2px)}
+.tcard .top{display:flex;align-items:center;gap:14px;padding:18px}
+.tcard .top img{width:54px;height:54px;object-fit:contain}
+.tcard h3{font-size:22px}
+.tcard .foot{display:flex;justify-content:space-between;align-items:center;padding:10px 18px;
+  border-top:1px solid var(--line);background:var(--bg-2)}
+
+/* ── forms / login ──────────────────────────────────────────────────────── */
+.slotpick{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.slotpick button{all:unset;cursor:pointer;border:1px solid var(--line-2);border-radius:var(--r);
+  padding:16px;background:var(--surface-2);display:flex;flex-direction:column;gap:4px}
+.slotpick button:hover{border-color:var(--gold)}
+.slotpick b{font-family:var(--display);font-size:20px;text-transform:uppercase}
+.msg{border-radius:var(--r);padding:11px 14px;font-size:13px;margin-bottom:14px}
+.msg.err{background:rgba(255,90,95,.1);border:1px solid rgba(255,90,95,.35);color:#ffb1b3}
+.msg.ok{background:rgba(74,222,128,.08);border:1px solid rgba(74,222,128,.3);color:#9ff0bd}
+.note{border-radius:var(--r);padding:12px 15px;font-size:13px;margin-bottom:18px;
+  background:var(--teal-soft);border:1px solid rgba(0,200,200,.25);color:#b4f1f1}
+
+/* toasts */
+.toasts{position:fixed;right:18px;bottom:18px;z-index:50;display:flex;flex-direction:column;gap:8px}
+.toast{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:var(--r);
+  background:var(--surface-2);border:1px solid var(--line-2);border-left:3px solid var(--gold);
+  box-shadow:0 8px 30px rgba(0,0,0,.5);min-width:260px;max-width:360px;font-size:13px;
+  animation:tin .25s ease-out}
+.toast img.ph{width:36px;height:36px;margin:0}
+@keyframes tin{from{transform:translateY(12px);opacity:0}}
+
+/* footer */
+.footer{border-top:1px solid var(--line);color:var(--dim);font-size:12px}
+.footer-in{max-width:1240px;margin:0 auto;padding:22px 20px 30px;display:flex;gap:20px;
+  flex-wrap:wrap;justify-content:space-between}
+
+/* bottom tab bar on phones */
+.tabbar{display:none}
+@media (max-width:900px){
+  .g-main,.g-2,.g-3{grid-template-columns:1fr}
+  .kpis{grid-template-columns:repeat(3,1fr)}
+  .kpis>div:nth-child(3){border-right:0}
+  .kpis>div:nth-child(-n+3){border-bottom:1px solid var(--line)}
+}
+@media (max-width:720px){
+  .topbar-in{height:54px;gap:12px;padding:0 14px}
+  .wrap{padding:16px 12px 100px}
+  .hero{padding:22px 18px}
+  .hero h1{font-size:34px}
+  .hero .cta{position:static;transform:none;margin-top:18px}
+  .hero-stats{gap:22px}
+  .phero{flex-direction:column;align-items:flex-start;padding:18px 18px 0}
+  .phero .photo{width:120px;height:120px}
+  .phero h1{font-size:40px}
+  .hide-s{display:none}
+  th,td{padding:9px 10px}
+  .clock{flex-wrap:wrap}
+  .clock .who{font-size:24px}
+}
+
+/* ── never let a long name push numbers off-screen ──────────────────────────
+   The name column takes the leftover width and truncates with "…"; numbers
+   never wrap. Together: no horizontal scroll at any width. */
+td.fill{width:100%;max-width:0}
+td.fill .pcell,.best .pcell,.log .pcell{display:flex;max-width:100%;overflow:hidden}
+.pcell a.plink,.pcell .pname{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pcell>*{flex-shrink:0}
+.pcell>a.plink,.pcell>.pname{flex-shrink:1}
+td.num,.pts,.big-num,.wl,.pill{white-space:nowrap}
+.hero-stats>div{min-width:0;max-width:100%}
+.big-num{overflow:hidden;text-overflow:ellipsis}
+td.fill b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:inline-block;max-width:100%;vertical-align:bottom}
+.card{min-width:0}
+.stack,.grid>*{min-width:0}
+.board{-webkit-overflow-scrolling:touch}
+@media (max-width:720px){
+  .pcell .real{display:none}
+  .card-h h2{font-size:17px}
+  .rank{width:30px;font-size:17px}
+  .best .r{padding:8px 12px}
+}
+
+@media (max-width:560px){
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .kpis>div{border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)}
+  .kpis>div:nth-child(2n){border-right:0!important}
+  .kpis>div:nth-last-child(-n+2){border-bottom:0}
+  .kpis .v{font-size:22px}
+}
+
+/* dense tables (game logs): on phones every pixel of padding counts */
+@media (max-width:720px){
+  table.tight th,table.tight td{padding:9px 5px}
+  table.tight th:first-child,table.tight td:first-child{padding-left:12px}
+  table.tight th:last-child,table.tight td:last-child{padding-right:12px}
+}
+
+/* Under 900px the full top nav (7 entries + your name) no longer fits next to
+   the brand - measured: it overflowed by 43px at 768. Tablets therefore get the
+   same bottom tab bar as phones. */
+@media (max-width:900px){
+  .nav{display:none}
+  .wrap{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
+  .toasts{left:12px;right:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+  /* height + padding, not height alone: with only padding the 64px of tabs
+     get squeezed into the strip above the home indicator. */
+  .tabbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:40;
+    height:calc(64px + env(safe-area-inset-bottom,0px));
+    background:rgba(10,10,11,.95);backdrop-filter:blur(10px);border-top:1px solid var(--line);
+    padding-bottom:env(safe-area-inset-bottom,0px)}
+  .tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:3px;color:var(--dim);font-family:var(--display);font-weight:600;font-size:12px;
+    letter-spacing:.06em;text-transform:uppercase;position:relative}
+  .tabbar a.on{color:var(--gold)}
+  .tabbar svg{width:22px;height:22px}
+  .tabbar .live-dot{position:absolute;top:9px;right:calc(50% - 16px);width:7px;height:7px}
+}
+@media (max-width:420px){
+  .tabbar a{font-size:10.5px;letter-spacing:.02em}
+  .tabbar svg{width:21px;height:21px}
+}
+
+/* never wider than the space they are in (phones) */
+select, input, textarea { max-width: 100%; }
+
+/* ── special events ─────────────────────────────────────────────────────── */
+.evbg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#000;opacity:0;transition:opacity 1.2s}
+.evbg.on{opacity:1}
+.evbg iframe{position:absolute;top:50%;left:50%;width:100vw;height:56.25vw;min-height:100vh;min-width:177.78vh;transform:translate(-50%,-50%) scale(1.32);pointer-events:none;border:0}
+.evbg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.35) 40%,rgba(0,0,0,.8))}
+.evintro{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at center,rgba(0,0,0,.82),#000 70%);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:opacity .9s,background 1.2s}
+.evintro.play{background:radial-gradient(ellipse at center,rgba(0,0,0,.35),rgba(0,0,0,.85) 75%);backdrop-filter:none;-webkit-backdrop-filter:none}
+.evintro.out{opacity:0;pointer-events:none}
+.evintro-in{text-align:center;padding:24px;max-width:92vw}
+.evintro-logo{max-height:140px;max-width:70vw;object-fit:contain;filter:drop-shadow(0 0 30px var(--gold-soft))}
+.evintro-name{font-family:var(--display);font-size:clamp(24px,6vw,48px);font-weight:700;letter-spacing:.06em;color:var(--gold-hi);margin-top:14px;text-transform:uppercase}
+.evintro-sub{color:var(--muted);letter-spacing:.2em;text-transform:uppercase;font-size:12px;margin:6px 0 18px}
+.evintro-skip{display:block;margin-top:16px;color:var(--muted);font-size:13px}
+.evintro.play .evintro-go,.evintro.play .evintro-skip,.evintro.play .evintro-sub{opacity:0;transition:opacity .4s}
+.evintro.play .evintro-logo{animation:evLogo 2.6s cubic-bezier(.2,.7,.2,1) forwards}
+.evintro.play .evintro-name{animation:evName 2.6s ease forwards}
+@keyframes evLogo{0%{transform:scale(.6);opacity:0;filter:blur(8px) drop-shadow(0 0 0 transparent)}35%{transform:scale(1.05);opacity:1;filter:blur(0) drop-shadow(0 0 40px var(--gold))}75%{transform:scale(1)}100%{transform:scale(1.15);opacity:0}}
+@keyframes evName{0%{letter-spacing:.6em;opacity:0}40%{letter-spacing:.08em;opacity:1}80%{opacity:1}100%{opacity:0}}
+.ev-rise{animation:evRise .9s cubic-bezier(.2,.7,.2,1)}
+@keyframes evRise{from{transform:translateY(60px);opacity:0}to{transform:none;opacity:1}}
+body.ev-on .evhero h1{font-size:clamp(21px,6vw,44px);overflow-wrap:normal !important}
+.evbar{height:6px;border-radius:3px;background:var(--line-2);margin-top:10px;overflow:hidden}
+.evbar>div{height:100%;background:var(--gold);transition:width .3s}
+.evslots{display:grid;gap:0}
+.evslot{display:flex;align-items:center;gap:10px;padding:10px 16px;border-top:1px solid var(--line);cursor:pointer;min-width:0}
+.evslot.on{background:var(--gold-soft)}
+.evslot.empty{color:var(--muted)}
+.evslot .role{width:36px;text-align:center}
+.evslot img.ph,.evslot .ph{width:38px;height:38px;flex-shrink:0}
+@media (prefers-reduced-motion:reduce){.evintro.play .evintro-logo,.evintro.play .evintro-name,.ev-rise{animation:none}}
+
+/* video controls (event pages) */
+.evctl{position:fixed;right:16px;bottom:20px;z-index:40;display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:999px;
+  background:rgba(0,0,0,.6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.12)}
+.evctl-b{background:none;border:0;color:var(--text);font:600 13px var(--font);cursor:pointer;padding:6px 8px;border-radius:999px;min-width:36px;min-height:36px}
+.evctl-b:hover{background:rgba(255,255,255,.08)}
+.evctl.hint #evMute{background:var(--gold);color:#000;animation:evPulse 1.4s ease-in-out infinite}
+@keyframes evPulse{50%{box-shadow:0 0 0 6px var(--gold-soft)}}
+.evctl input[type=range]{-webkit-appearance:none;appearance:none;width:110px;height:6px;border-radius:3px;margin:0;padding:0;border:0;
+  background:linear-gradient(90deg,var(--gold) var(--v,70%),rgba(255,255,255,.2) var(--v,70%));touch-action:none}
+.evctl input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:var(--gold-hi);border:0;box-shadow:0 1px 4px rgba(0,0,0,.5)}
+.evctl input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--gold-hi);border:0}
+@media (max-width:899px){.evctl{bottom:calc(76px + env(safe-area-inset-bottom,0px));right:12px}.evctl input[type=range]{width:90px}}
+
+/* multi pick (event pick'em) */
+.evmulti{display:flex;flex-wrap:wrap;gap:6px}
+.evchip{display:inline-flex;align-items:center;gap:6px;padding:6px 10px 6px 6px;border-radius:999px;border:1px solid var(--line-2);background:var(--surface-2);color:var(--text);font:600 12px var(--font);cursor:pointer}
+.evchip.on{border-color:var(--gold);background:var(--gold-soft);color:var(--gold-hi)}
+
+.evfold{border-top:1px solid var(--line)}
+.evfold>summary{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;cursor:pointer;list-style:none}
+.evfold>summary::-webkit-details-marker{display:none}
+.evfold>summary::after{content:"▾";color:var(--muted);transition:transform .2s}
+.evfold[open]>summary::after{transform:rotate(180deg)}
+.evfold>summary b{flex:1}
+
+/* ── Turnier: Tabelle und Spiele als getrennte Panels ───────────────────────
+   Vorher lagen Tabelle und Spielplan in einem grid mit gap:0 direkt
+   aneinander - das sah aus wie eine kaputte Tabelle. Jetzt zwei Panels mit
+   eigener Überschrift, klarer Trennlinie und gleichmäßigem Zeilenraster. */
+.evtour{display:grid;grid-template-columns:minmax(260px,.85fr) minmax(0,1.15fr);gap:0}
+.evtour>.evpanel+.evpanel{border-left:1px solid var(--line)}
+.evpanel{min-width:0}
+.evpanel-h{padding:10px 16px;border-bottom:1px solid var(--line);
+  font-family:var(--display,inherit);font-size:11px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--muted);background:rgba(255,255,255,.015)}
+.evstand td{padding:9px 16px;border-bottom:1px solid var(--line)}
+.evstand tr:last-child td{border-bottom:none}
+.evstand .rank{width:34px;color:var(--muted);font-variant-numeric:tabular-nums}
+.evmatches{display:flex;flex-direction:column}
+
+/* one match row: fixed columns so every row lines up */
+.evm{display:grid;grid-template-columns:132px minmax(0,1fr) 54px minmax(0,1fr);
+  align-items:center;gap:8px;padding:9px 16px;border-bottom:1px solid var(--line)}
+.evm:last-child{border-bottom:none}
+.evm.done{opacity:.82}
+.evm-d{font-size:12px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.evm-t{display:flex;align-items:center;gap:7px;min-width:0;overflow:hidden}
+.evm-t.r{justify-content:flex-end}
+.evm-t.lost{opacity:.45}
+.evm-t b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.evm-t img{flex:0 0 auto}
+.evm-s{text-align:center;font-variant-numeric:tabular-nums;font-weight:700;font-size:13px}
+.evm-x{opacity:.45;margin:0 1px}
+.evm-vs{color:var(--muted);font-weight:600;font-size:11px;letter-spacing:.06em}
+.evm-live{color:var(--live,#ff5a5a);font-size:11px;font-weight:700;letter-spacing:.06em}
+
+@media(max-width:860px){
+  .evtour{grid-template-columns:1fr}
+  .evtour>.evpanel+.evpanel{border-left:none;border-top:1px solid var(--line)}
+  .evm{grid-template-columns:96px minmax(0,1fr) 46px minmax(0,1fr);gap:6px;padding:9px 12px}
+  .evm-d{font-size:11px}
+}
+@media(max-width:480px){
+  .evm{grid-template-columns:minmax(0,1fr) 46px minmax(0,1fr);row-gap:2px}
+  .evm-d{grid-column:1/-1;font-size:10px}
+}
+
+/* ── Vorschau-Modus ────────────────────────────────────────────────────────
+   Eine laufende Vorschau muss unuebersehbar sein - sonst haelt man sie fuer
+   die echte Liga. Deshalb ein fester Balken oben und ein farbiger Rahmen. */
+body.pv-on{box-shadow:inset 0 0 0 3px var(--gold,#e3b341)}
+body.pv-on .topbar{top:38px}
+.pvbar{position:fixed;left:0;right:0;top:0;z-index:60;height:38px;display:flex;
+  align-items:center;gap:10px;padding:0 14px;font-size:12px;
+  background:linear-gradient(90deg,#3a2c12,#2a2010);border-bottom:1px solid var(--gold,#e3b341);
+  color:#f5e4b8}
+.pvbar b{font-family:var(--display,inherit);letter-spacing:.1em;text-transform:uppercase;font-size:11px}
+.pvbar .pv-name{font-weight:700;color:#fff}
+.pvbar .pv-hint{color:#c9b98a;opacity:.75;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pvbar select{background:#1a1408;border:1px solid #6b5520;color:#f5e4b8;border-radius:4px;
+  padding:3px 6px;font-size:12px;font-family:inherit}
+.pvbar .btn{padding:3px 10px;font-size:11px}
+body.pv-on .tabbar{bottom:0}
+@media(max-width:620px){ .pvbar .pv-hint{display:none} }
+
+/* ── Bingo-Karte ───────────────────────────────────────────────────────────
+   5x5, quadratische Felder. Getroffene Felder leuchten, Felder die Teil einer
+   fertigen Linie sind zusaetzlich mit Goldrahmen - man soll auf einen Blick
+   sehen, wo eine Linie steht und wo noch eins fehlt. */
+.bingo{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;padding:12px 16px;max-width:470px;margin:0 auto;box-sizing:border-box}
+.bg-cell{position:relative;aspect-ratio:1;min-width:0;border:1px solid var(--line-2);border-radius:6px;
+  background:var(--surface-2);display:flex;flex-direction:column;justify-content:space-between;
+  padding:6px;overflow:hidden;transition:background .25s,border-color .25s}
+.bg-l{font-size:10.5px;line-height:1.2;font-weight:600;overflow:hidden;overflow-wrap:anywhere;hyphens:auto;
+  display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical}
+.bg-f{display:flex;justify-content:space-between;align-items:center;gap:2px}
+.bg-r{font-size:9.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.bg-w{font-size:10px;font-weight:800;color:#0b1f10;background:var(--teal,#3fb950);border-radius:3px;padding:0 5px;line-height:1.5}
+.bg-star{font-size:10px;color:var(--gold)}
+.bg-cell.rare{border-color:color-mix(in srgb,var(--gold) 45%,var(--line-2))}
+.bg-cell.on{background:linear-gradient(160deg,rgba(63,185,80,.22),rgba(63,185,80,.07));border-color:rgba(63,185,80,.55)}
+.bg-cell.on .bg-l{color:var(--text)}
+.bg-cell.line{border-color:var(--gold,#e3b341);box-shadow:0 0 0 1px var(--gold,#e3b341) inset}
+.bg-cell.line::after{content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 50% 0%,rgba(227,179,65,.18),transparent 70%);pointer-events:none}
+@media(max-width:640px){
+  .bingo{gap:3px;padding:8px}
+  .bg-cell{padding:4px;border-radius:5px}
+  .bg-l{font-size:9px;line-height:1.15;-webkit-line-clamp:4}
+  .bg-r,.bg-star,.bg-w{font-size:8.5px}
+}
+@media(max-width:370px){ .bg-l{font-size:8.5px} }
+
+/* ── Aufstellung ───────────────────────────────────────────────────────────
+   Eine Zeile je Spieler, fuer jeden dieselben Zahlen, keine Hervorhebung von
+   "guten" Werten: welche Zahl zaehlt, entscheidet der Manager. Auf dem Handy
+   bleiben Auswahl, Name und Schnitt stehen, der Rest faellt per .hide-s weg. */
+table.lineup td,table.lineup th{padding:7px 8px}
+table.lineup .lurole{width:38px;font-size:10px;letter-spacing:.08em;color:var(--muted);
+  text-transform:uppercase;vertical-align:middle;white-space:nowrap}
+table.lineup .lupick{width:26px;text-align:center}
+table.lineup .lupick input{accent-color:var(--gold,#e3b341);width:16px;height:16px;cursor:pointer}
+table.lineup tr.lur.on{background:rgba(227,179,65,.07)}
+table.lineup tr.lur:hover{background:rgba(255,255,255,.03)}
+table.lineup a:hover{text-decoration:underline!important}
+@media(max-width:720px){
+  table.lineup td,table.lineup th{padding:7px 5px;font-size:13px}
+  table.lineup .lurole{width:32px;font-size:9px}
+}
+
+/* Rift-Monopoly board */
+.mono-board{display:grid;gap:3px;padding:10px;aspect-ratio:1;max-width:620px;margin:0 auto;box-sizing:border-box}
+.mono-cell{position:relative;min-width:0;min-height:0;overflow:hidden;border:1px solid var(--line-2);border-radius:5px;background:var(--surface-2);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:2px;text-align:center}
+.mono-cell.start{background:var(--gold-soft);border-color:var(--gold)}
+.mono-cell.card{background:color-mix(in srgb,var(--teal) 10%,var(--surface-2))}
+.mono-c{font-size:9px;font-weight:700;line-height:1.05;overflow:hidden;max-width:100%;text-overflow:ellipsis;white-space:nowrap}
+.mono-p{font-size:8px;color:var(--muted)}
+.mono-i{font-size:16px;line-height:1}
+.mono-toks{position:absolute;left:1px;bottom:1px;right:1px;display:flex;flex-wrap:wrap;gap:1px}
+.mono-tok{display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;border-radius:50%;font:800 9px var(--font);color:#111;
+  box-shadow:0 0 0 1.5px rgba(0,0,0,.6);vertical-align:middle}
+.mono-center{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border-radius:8px;
+  background:radial-gradient(circle,var(--gold-soft),transparent 70%)}
+.mono-center img{width:38%;max-width:140px;object-fit:contain;opacity:.9}
+.mono-title{font-family:var(--display);font-size:clamp(14px,3.5vw,24px);color:var(--gold-hi);letter-spacing:.05em}
+@media(max-width:640px){.mono-board{gap:2px;padding:6px}.mono-cell img.tlogo{width:16px;height:16px}.mono-c{font-size:7.5px}.mono-p{display:none}
+  .mono-i{font-size:12px}.mono-tok{width:12px;height:12px;font-size:7px}}
+
+/* ── Swiss-Phase ───────────────────────────────────────────────────────────
+   Gruppiert nach Bilanz (2-0, 1-1, 0-2 ...), weil das die Information ist,
+   die in einer Swiss-Runde zaehlt: gegen wen wird man als naechstes gelost,
+   wer ist bei 3 Siegen durch, wer bei 3 Niederlagen raus. */
+.swiss{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;padding:14px 16px}
+.sw-g{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface-2)}
+.sw-h{display:flex;align-items:baseline;gap:7px;padding:8px 10px;border-bottom:1px solid var(--line);
+  background:rgba(255,255,255,.02);font-size:12px}
+.sw-h b{font-family:var(--display,inherit);letter-spacing:.04em}
+.sw-h .dim{font-size:10px;flex:1}
+.sw-n{font-variant-numeric:tabular-nums;color:var(--muted);font-size:11px}
+.sw-t{display:flex;align-items:center;gap:8px;padding:6px 10px;border-bottom:1px solid #1b1c20;font-size:12px}
+.sw-t:last-child{border-bottom:none}
+.sw-c{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sw-lg{display:flex;flex:0 0 auto}
+.sw-g.sw-in{border-color:rgba(63,185,80,.5)}
+.sw-g.sw-in .sw-h{background:rgba(63,185,80,.1)}
+.sw-g.sw-in .sw-h b{color:#8fd08a}
+.sw-g.sw-out{border-color:rgba(181,52,44,.45)}
+.sw-g.sw-out .sw-h{background:rgba(181,52,44,.1)}
+.sw-g.sw-out .sw-h b{color:#ff8a7a}
+.sw-g.sw-out .sw-t{opacity:.6}
+@media(max-width:560px){ .swiss{grid-template-columns:1fr;gap:8px;padding:10px} }
+
+/* Tippspiel */
+.tipday{padding:8px 16px 4px;font:600 11px var(--font);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border-top:1px solid var(--line)}
+.tiprow{display:grid;grid-template-columns:44px minmax(0,1fr) 64px minmax(0,1fr);align-items:center;gap:6px 8px;padding:9px 16px;border-top:1px solid var(--line)}
+.tiprow.locked{cursor:pointer}
+.tiprow.tbd{grid-template-columns:44px 1fr;opacity:.6}
+.tiptime{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tipteam{display:flex;align-items:center;justify-content:flex-end;gap:6px;min-width:0}
+.tipteam.r{justify-content:flex-start}
+.tipres{text-align:center;width:64px}
+.tipmine{grid-column:1 / -1;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tipchips{display:flex;gap:6px;flex-wrap:wrap;width:100%}
+.tipchip{flex:1;min-width:0;padding:8px 6px;border-radius:8px;border:1px solid var(--line-2);background:var(--surface-2);color:var(--text);
+  font:700 13px var(--font);display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer}
+.tipchip.on{border-color:var(--gold);background:var(--gold-soft);color:var(--gold-hi)}
+.tippts{display:inline-block;padding:1px 7px;border-radius:999px;background:var(--surface-2);font:700 12px var(--font);color:var(--muted)}
+.tippts.ok{background:rgba(63,185,80,.18);color:#7ee787}
+.tipothers{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--muted);padding-top:4px}
+
+/* Event Live */
+.lvstrip{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;margin-bottom:6px;scrollbar-width:thin}
+.lvm{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 10px;border-radius:10px;border:1px solid var(--line-2);background:var(--surface-2);color:var(--text);cursor:pointer;font:600 13px var(--font)}
+.lvm.on{border-color:var(--gold);background:var(--gold-soft)}
+.lvm-t{display:flex;align-items:center;gap:6px}
+.lvm small{font-size:10px;color:var(--muted);display:flex;align-items:center;gap:4px}
+.lvscore{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
+.lvside{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:0}
+.lvside b{font-size:16px}
+.lvmid{text-align:center}
+.lvk{font:700 34px var(--display);line-height:1;font-variant-numeric:tabular-nums}
+.lvk span{color:var(--muted);margin:0 6px}
+.lvbar{height:6px;border-radius:999px;background:#c8414b;overflow:hidden;margin:14px 0 8px}
+.lvbar span{display:block;height:100%;background:#3f8fe0}
+.lvst{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;padding:5px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.lvst span:first-child{text-align:left}.lvst span:last-child{text-align:right}
+.lvst span:nth-child(2){font-size:12px;text-align:center}
+.lvdrags{display:inline-flex;gap:3px;flex-wrap:wrap}.lvdrags.r{justify-content:flex-end}
+.lvst span:last-child .lvdrags{justify-content:flex-end}
+.lvdrag{width:12px;height:12px;border-radius:50%;display:inline-block;background:#888}
+.lvdrag.d-infernal{background:#e8603b}.lvdrag.d-ocean{background:#3fa7d6}.lvdrag.d-mountain{background:#b5895b}.lvdrag.d-cloud{background:#c9d3e3}
+.lvdrag.d-hextech{background:#2ee6d6}.lvdrag.d-chemtech{background:#9bd23a}.lvdrag.d-elder{background:#c9a8ff;box-shadow:0 0 6px #c9a8ff}
+.lvbans span:first-child,.lvbans span:last-child{display:flex;gap:3px;flex-wrap:wrap}
+.lvbans span:last-child{justify-content:flex-end}
+.lvban{display:inline-block;position:relative;line-height:0}
+.lvban img{filter:grayscale(1) brightness(.7);border-radius:4px}
+.lvban::after{content:'';position:absolute;left:-2px;right:-2px;top:50%;height:2px;background:#ff5c66;transform:rotate(-45deg)}
+.lvp{display:grid;grid-template-columns:40px 1fr auto;gap:4px 10px;align-items:center;padding:9px 16px;border-top:1px solid var(--line)}
+.lvc{position:relative;line-height:0}
+.lvc img{border-radius:8px}
+.lvlvl{position:absolute;right:-4px;bottom:-4px;min-width:16px;height:16px;padding:0 3px;border-radius:8px;background:var(--bg,#000);border:1px solid var(--line-2);font:700 10px/14px var(--font);text-align:center;color:var(--text)}
+.lvn{display:flex;flex-direction:column;min-width:0}.lvn b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lvkda{display:flex;flex-direction:column;align-items:flex-end;font-variant-numeric:tabular-nums}.lvkda small{font-size:11px;white-space:nowrap}
+.lvitems{grid-column:2 / -1;display:flex;gap:3px;flex-wrap:wrap;line-height:0}
+.lvitems img{border-radius:4px;background:var(--surface-2)}
+
+/* Admin: Tippspiel-Kontrolle */
+.tlm{padding:9px 16px;border-top:1px solid var(--line)}
+.tlt{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;margin-top:4px;color:var(--muted)}
+.tlt b{color:var(--text)}
+.tlt .miss b{color:#ff8b92}
+.tllog{max-height:420px;overflow-y:auto;padding:0 16px 12px;font-size:12px;line-height:1.6}
+.tllog>div{padding:3px 0;border-bottom:1px solid var(--line)}
+
+/* Bingo caller */
+.bgcall{display:flex;gap:10px;padding:9px 16px;border-top:1px solid var(--line);align-items:flex-start}
+.bgcall.bingo{background:var(--gold-soft)}
+.bgnum{flex:0 0 30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font:700 13px var(--font);background:var(--surface-2);border:1px solid var(--line-2)}
+.bgnum.rare{border-color:var(--gold);color:var(--gold-hi)}
+.bgme{color:var(--gold-hi);font-weight:700}
+
+/* winners */
+.tipteam.w b{color:var(--gold-hi)}
+.tipteam.l{opacity:.55}
+.tipwin{font:700 12px var(--font);color:var(--gold)}
+
+/* folded finished phases */
+.evstage-s{cursor:pointer;padding:12px 16px;font:600 13px var(--font);color:var(--gold);list-style:none}
+.evstage-s::-webkit-details-marker{display:none}
+.evstage-s::before{content:'▸ ';display:inline-block}
+details[open]>.evstage-s::before{content:'▾ '}
+details[open]>.evstage-s{border-bottom:1px solid var(--line)}
+
+/* ── Als App auf dem Homescreen ────────────────────────────────────────────
+   Nur im Standalone-Modus, im Browser aendert sich nichts. */
+@media (display-mode: standalone) {
+  /* Kein Gummiband-Scrollen ueber den Rand hinaus - das ist das, was eine
+     Webseite im Vollbild sofort als Webseite verraet. */
+  html, body { overscroll-behavior-y: none; }
+  /* Blaues Aufblitzen beim Antippen weg, aber Text weiter markierbar. */
+  a, button, .chip, .tg, .ic, .bg-cell, .tabbar a { -webkit-tap-highlight-color: transparent; }
+}
+/* Langes Tippen auf Bedienelemente soll nicht die Textauswahl oeffnen. */
+.tabbar a, .chip, .btn, .bg-cell { -webkit-touch-callout: none; user-select: none; }
+
+/* Tippspiel: one tab per match day */
+.tipdays{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px;margin:0 0 6px;scrollbar-width:thin;scroll-behavior:smooth}
+.tipdaybtn{flex:0 0 auto;min-width:64px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 9px;border-radius:10px;border:1px solid var(--line-2);background:var(--surface-2);color:var(--text);font:600 12px var(--font);cursor:pointer}
+.tipdaybtn small{font-size:10px;color:var(--muted);display:flex;align-items:center;gap:4px;min-height:14px}
+.tipdaybtn.on{border-color:var(--gold);background:var(--gold-soft);color:var(--gold-hi)}
+.tipdaybtn.done:not(.on){opacity:.6}
+.tipdue{background:#c8414b;color:#fff;border-radius:999px;padding:0 6px;font-weight:700}
+.tipdone>summary{cursor:pointer;padding:10px 16px;font:600 12px var(--font);color:var(--gold);list-style:none;border-top:1px solid var(--line)}
+.tipdone>summary::-webkit-details-marker{display:none}
+.tipdone>summary::before{content:'▸ '}
+.tipdone[open]>summary::before{content:'▾ '}
+
+/* ── transfer ticker (LEC tab) ──────────────────────────────────────────── */
+.ticker{display:flex;align-items:stretch;margin:0 0 14px;border:1px solid var(--line-2);border-radius:var(--r);
+  background:var(--surface);overflow:hidden;min-width:0}
+.tk-lbl{flex:none;cursor:pointer;border:0;padding:0 12px;background:var(--gold);color:#000;
+  font:700 11px var(--font);letter-spacing:.08em;text-transform:uppercase}
+.tk-vp{flex:1;min-width:0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+.tk-track{display:flex;width:max-content;animation:tkRun linear infinite}
+.ticker:hover .tk-track,.ticker:focus-within .tk-track{animation-play-state:paused}
+.tk-run{display:flex;align-items:center;white-space:nowrap;padding:9px 0}
+.tk-i{display:inline-flex;align-items:center;gap:5px;color:var(--text);padding:0 4px;border-radius:4px}
+.tk-i:hover{color:var(--text);background:var(--surface-2)}
+.tk-i .tlogo{vertical-align:middle}
+.tk-i.mine b{color:var(--gold-hi)}
+.tk-d{color:var(--dim);font-variant-numeric:tabular-nums;font-size:12px}
+.tk-sep{color:var(--dim);padding:0 12px}
+.tk-sheep{font-size:11px;font-weight:600;color:var(--teal);border:1px solid var(--teal-soft);border-radius:999px;padding:1px 7px}
+.tk-row{padding:9px 16px;border-bottom:1px solid var(--line)}
+.tk-row .tk-i{display:block;white-space:normal;padding:0}
+.tk-row.mine{background:var(--gold-soft)}
+@keyframes tkRun{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tk-track{animation:none}.tk-vp{overflow-x:auto}.tk-run[aria-hidden]{display:none}}
+
+/* ── Transferfenster ───────────────────────────────────────────────────── */
+.tk-pill{font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:1px 7px;border:1px solid var(--line-2);color:var(--muted);white-space:nowrap}
+.tk-pill.rum{color:#f5b942;border-color:rgba(245,185,66,.35)}
+.tk-pill.conf,.tk-pill.in{color:var(--win);border-color:rgba(74,222,128,.35)}
+.tk-pill.dis{color:var(--dim);text-decoration:line-through}
+.tk-pill.out{color:var(--loss);border-color:rgba(255,90,95,.35)}
+.tk-pill.mv{color:var(--teal);border-color:var(--teal-soft)}
+.tw-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.tw-stats>div{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;display:flex;flex-direction:column;min-width:0}
+.tw-stats b{font:700 24px var(--display);color:var(--gold-hi)}
+.tw-stats span{color:var(--muted);font-size:12px}
+.tb-legend{padding:10px 16px 0;line-height:2.1}
+.tb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;padding:12px 16px 16px}
+.tb-grid.one{grid-template-columns:1fr}
+.tb-card{border:1px solid var(--line);border-radius:var(--r);background:var(--surface-2);padding:8px 10px;min-width:0}
+.tb-h{all:unset;cursor:pointer;display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.tb-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:5px 0;border-top:1px solid var(--line)}
+.tb-role{width:34px;font-size:10px;font-weight:700;color:var(--dim)}
+.tb-cur,.tb-in{display:flex;flex-wrap:wrap;gap:4px}
+.tb-arrow{color:var(--dim)}
+.tb-p{font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--surface-3);white-space:nowrap}
+.tb-p.gone{text-decoration:line-through;color:var(--loss);background:rgba(255,90,95,.08)}
+.tb-p.out{color:#f5b942;background:rgba(245,185,66,.08)}
+.tb-p.out::after{content:' ?'}
+.tb-p.stay{color:var(--win)}
+.tb-p.in{color:#000;background:var(--win)}
+.tb-p.rum{color:#f5b942;border:1px dashed rgba(245,185,66,.6);background:transparent}
+.tb-p.rum.conf{color:var(--win);border-color:rgba(74,222,128,.6)}
+.tb-staff{margin-top:4px}
+.tw-feed{display:flex;flex-direction:column}
+.tw-card{padding:12px 16px;border-bottom:1px solid var(--line);min-width:0}
+.tw-card.mine{background:var(--gold-soft)}
+.tw-card.rumor.dis{opacity:.55}
+.tw-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.tw-m .tlogo{vertical-align:middle}
+.tw-post{margin:10px 0 0;padding:10px 12px;border:1px solid var(--line-2);border-left:3px solid var(--teal);border-radius:var(--r);background:var(--bg-2)}
+.tw-ph{font-size:13px;margin-bottom:4px}
+.tw-pt{overflow-wrap:anywhere;color:var(--text)}
+.tw-tag{color:var(--teal)}
+.tw-media{font-size:12px;margin-top:6px}
+.tw-pl{display:inline-block;margin-top:6px;font-size:12px}
+.tw-sheep{display:flex;flex-direction:column;gap:2px;margin-top:10px;padding:10px 12px;border:1px solid var(--line-2);border-left:3px solid #f5b942;border-radius:var(--r);background:var(--bg-2);color:var(--text)}
+.tw-sheep:hover{color:var(--text);border-color:#f5b942}
+.tw-sq{font-weight:600;overflow-wrap:anywhere}
+@media (max-width:520px){.tw-stats{gap:6px}.tw-stats>div{padding:10px}.tw-stats b{font-size:20px}.tb-grid{grid-template-columns:1fr;padding:10px}}
+
+/* Ligen: league switcher above the page head, sortable stats columns */
+.league-switch { margin-bottom: 16px; }
+th.sortable { cursor: pointer; user-select: none; }
+th.sortable.on { color: var(--gold-hi, var(--gold)); }
+th.sortable.on::after { content: ' ▾'; }
+
+.league-wait { margin-bottom: 14px; }
+
+/* Dota 2 Hub: shown only where .hide-s hides (phones) */
+.only-s{display:none}
+@media (max-width:720px){.only-s{display:inline}}

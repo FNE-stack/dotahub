@@ -1,0 +1,4106 @@
+{
+ "updated": "2026-12-10T12:41:14+00:00",
+ "source": "Liquipedia (CC BY-SA 3.0) · Steam",
+ "sourceUrl": "https://liquipedia.net/dota2/",
+ "matches": [
+  {
+   "id": "1796480700-Team Spirit-LGD Gaming",
+   "ts": 1796480700,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Team Spirit",
+     "short": "TSpirit",
+     "logo": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
+     "page": "Team Spirit",
+     "score": "0"
+    },
+    {
+     "name": "LGD Gaming",
+     "short": "LGD",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/15.png",
+     "page": "LGD Gaming",
+     "score": "2"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
+  },
+  {
+   "id": "1796480700-Team Yandex-Natus Vincere",
+   "ts": 1796480700,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Team Yandex",
+     "short": "Yandex",
+     "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
+     "page": "Team Yandex",
+     "score": "2"
+    },
+    {
+     "name": "Natus Vincere",
+     "short": "NAVI",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
+     "page": "Natus Vincere",
+     "score": "0"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "1796480700-Team Nemesis-Team Tidebound",
+   "ts": 1796480700,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Team Nemesis",
+     "short": "Nem",
+     "logo": "https://cdn.steamusercontent.com/ugc/16578975333650734744/040492179D9E0E83DA0559848D88CFC17A1EFCAC/",
+     "page": "Team Nemesis",
+     "score": "2"
+    },
+    {
+     "name": "Team Tidebound",
+     "short": "Tidebd",
+     "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
+     "page": "Team Tidebound",
+     "score": "0"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "1796480700-Team Resilience-Team Lynx",
+   "ts": 1796480700,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Team Resilience",
+     "short": "TR",
+     "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
+     "page": "Team Resilience",
+     "score": "1"
+    },
+    {
+     "name": "Team Lynx",
+     "short": "Lynx",
+     "logo": "",
+     "page": "Team Lynx",
+     "score": "2"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
+  },
+  {
+   "id": "1796493300-DO KONCA-IC x Insanity",
+   "ts": 1796493300,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "DO KONCA",
+     "short": "KONCA",
+     "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
+     "page": "DO KONCA",
+     "score": "2"
+    },
+    {
+     "name": "IC x Insanity",
+     "short": "ICxI",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "page": "Inner Circle x Insanity",
+     "score": "0"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "1796493300-Yellow Submarine-CyberHero",
+   "ts": 1796493300,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
+     "score": "1"
+    },
+    {
+     "name": "CyberHero",
+     "short": "CHero",
+     "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
+     "page": "CyberHero",
+     "score": "2"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
+  },
+  {
+   "id": "1796493600-PARIVISION-1w Team",
+   "ts": 1796493600,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "PARIVISION",
+     "short": "PARI",
+     "logo": "https://cdn.steamusercontent.com/ugc/11751543457229798134/1569CC553CB72963C8EC4C3F807EE50DA925BDC2/",
+     "page": "PARIVISION",
+     "score": "1"
+    },
+    {
+     "name": "1w Team",
+     "short": "1w",
+     "logo": "",
+     "page": "1w Team",
+     "score": "2"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
+  },
+  {
+   "id": "1796494200-GamerLegion-Froglings",
+   "ts": 1796494200,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "GamerLegion",
+     "short": "GL",
+     "logo": "https://cdn.steamusercontent.com/ugc/13245379764580870318/1048428BEFAC87EC1C64E15706A4758A173B5BFB/",
+     "page": "GamerLegion",
+     "score": "2"
+    },
+    {
+     "name": "Froglings",
+     "short": "Frogs",
+     "logo": "",
+     "page": "Froglings",
+     "score": "1"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "ID_KEIRjpo7YQ_R03-M001",
+   "ts": 1796533200,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Cloud Dawning",
+     "short": "CD",
+     "logo": "",
+     "page": "Cloud Dawning",
+     "score": "1"
+    },
+    {
+     "name": "Novus Gaming",
+     "short": "Novus",
+     "logo": "",
+     "page": "Novus Gaming",
+     "score": "2"
+    }
+   ],
+   "tour": "ESL/Challenger China/4/Open Qualifier 1",
+   "tourName": "ESL Challenger CN S4 OQ1",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": 1
+  },
+  {
+   "id": "ID_KEIRjpo7YQ_R03-M002",
+   "ts": 1796533200,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Yakult Brothers.QuestionMark",
+     "short": "YB.QM",
+     "logo": "",
+     "page": "Yakult Brothers.QuestionMark",
+     "score": "0"
+    },
+    {
+     "name": "Resp Gaming",
+     "short": "Resp",
+     "logo": "",
+     "page": "Resp Gaming",
+     "score": "2"
+    }
+   ],
+   "tour": "ESL/Challenger China/4/Open Qualifier 1",
+   "tourName": "ESL Challenger CN S4 OQ1",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": 1
+  },
+  {
+   "id": "ID_KEIRjpo7YQ_R04-M001",
+   "ts": 1796548500,
+   "bo": 1,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Novus Gaming",
+     "short": "Novus",
+     "logo": "",
+     "page": "Novus Gaming",
+     "score": "1"
+    },
+    {
+     "name": "Resp Gaming",
+     "short": "Resp",
+     "logo": "",
+     "page": "Resp Gaming",
+     "score": "0"
+    }
+   ],
+   "tour": "ESL/Challenger China/4/Open Qualifier 1",
+   "tourName": "ESL Challenger CN S4 OQ1",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": 0
+  },
+  {
+   "id": "1796554500-Natus Vincere-Xtreme Gaming",
+   "ts": 1796554500,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Natus Vincere",
+     "short": "NAVI",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
+     "page": "Natus Vincere",
+     "score": "2"
+    },
+    {
+     "name": "Xtreme Gaming",
+     "short": "XG",
+     "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
+     "page": "Xtreme Gaming",
+     "score": "0"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "1796554500-Team Liquid-Team Yandex",
+   "ts": 1796554500,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Team Liquid",
+     "short": "Liquid",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
+     "page": "Team Liquid",
+     "score": "0"
+    },
+    {
+     "name": "Team Yandex",
+     "short": "Yandex",
+     "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
+     "page": "Team Yandex",
+     "score": "2"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
+  },
+  {
+   "id": "1796554500-PlayTime-Team Nemesis",
+   "ts": 1796554500,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "PlayTime",
+     "short": "PTime",
+     "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+     "page": "PlayTime",
+     "score": "2"
+    },
+    {
+     "name": "Team Nemesis",
+     "short": "Nem",
+     "logo": "https://cdn.steamusercontent.com/ugc/16578975333650734744/040492179D9E0E83DA0559848D88CFC17A1EFCAC/",
+     "page": "Team Nemesis",
+     "score": "0"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "1796554500-RISE-Team Tidebound",
+   "ts": 1796554500,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "RISE",
+     "short": "RISE",
+     "logo": "https://cdn.steamusercontent.com/ugc/17962831887479274263/36E9886B8A32CC0CF29B87C307FF7E6FA25D88A8/",
+     "page": "RISE (team)",
+     "score": "2"
+    },
+    {
+     "name": "Team Tidebound",
+     "short": "Tidebd",
+     "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
+     "page": "Team Tidebound",
+     "score": "1"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "1796567100-PARIVISION-Aurora Gaming",
+   "ts": 1796567100,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "PARIVISION",
+     "short": "PARI",
+     "logo": "https://cdn.steamusercontent.com/ugc/11751543457229798134/1569CC553CB72963C8EC4C3F807EE50DA925BDC2/",
+     "page": "PARIVISION",
+     "score": "2"
+    },
+    {
+     "name": "Aurora Gaming",
+     "short": "Aurora",
+     "logo": "https://cdn.steamusercontent.com/ugc/12718684494192239317/812E31EF22D232EFE1F1F147940F3D3BEE55D40D/",
+     "page": "Aurora Gaming",
+     "score": "0"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "1796567100-OG-1w Team",
+   "ts": 1796567100,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "OG",
+     "short": "OG",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2586976.png",
+     "page": "OG",
+     "score": "1"
+    },
+    {
+     "name": "1w Team",
+     "short": "1w",
+     "logo": "",
+     "page": "1w Team",
+     "score": "2"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
+  },
+  {
+   "id": "1796567100-DO KONCA-HULIGANI",
+   "ts": 1796567100,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "DO KONCA",
+     "short": "KONCA",
+     "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
+     "page": "DO KONCA",
+     "score": "2"
+    },
+    {
+     "name": "HULIGANI",
+     "short": "HULI",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
+     "page": "HULIGANI",
+     "score": "0"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "1796567400-Yellow Submarine-Team Lynx",
+   "ts": 1796567400,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
+     "score": "2"
+    },
+    {
+     "name": "Team Lynx",
+     "short": "Lynx",
+     "logo": "",
+     "page": "Team Lynx",
+     "score": "1"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "1796579700-Team Spirit-LEGION",
+   "ts": 1796579700,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Team Spirit",
+     "short": "TSpirit",
+     "logo": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
+     "page": "Team Spirit",
+     "score": "2"
+    },
+    {
+     "name": "LEGION",
+     "short": "LEGION",
+     "logo": "https://cdn.steamusercontent.com/ugc/13029747532764537483/51432AE9B0B47F121AF64AE681E3C92ACC35831F/",
+     "page": "LEGION (team)",
+     "score": "0"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "1796579700-GamerLegion-IC x Insanity",
+   "ts": 1796579700,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "GamerLegion",
+     "short": "GL",
+     "logo": "https://cdn.steamusercontent.com/ugc/13245379764580870318/1048428BEFAC87EC1C64E15706A4758A173B5BFB/",
+     "page": "GamerLegion",
+     "score": "2"
+    },
+    {
+     "name": "IC x Insanity",
+     "short": "ICxI",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "page": "Inner Circle x Insanity",
+     "score": "0"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "1796580600-LGD Gaming-CyberHero",
+   "ts": 1796580600,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "LGD Gaming",
+     "short": "LGD",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/15.png",
+     "page": "LGD Gaming",
+     "score": "0"
+    },
+    {
+     "name": "CyberHero",
+     "short": "CHero",
+     "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
+     "page": "CyberHero",
+     "score": "2"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
+  },
+  {
+   "id": "1796583600-Team Resilience-Froglings",
+   "ts": 1796583600,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Team Resilience",
+     "short": "TR",
+     "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
+     "page": "Team Resilience",
+     "score": "0"
+    },
+    {
+     "name": "Froglings",
+     "short": "Frogs",
+     "logo": "",
+     "page": "Froglings",
+     "score": "2"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
+  },
+  {
+   "id": "1796640900-Natus Vincere-Team Liquid",
+   "ts": 1796640900,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Natus Vincere",
+     "short": "NAVI",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
+     "page": "Natus Vincere",
+     "score": "1"
+    },
+    {
+     "name": "Team Liquid",
+     "short": "Liquid",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
+     "page": "Team Liquid",
+     "score": "2"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
+  },
+  {
+   "id": "1796640900-Team Yandex-1w Team",
+   "ts": 1796640900,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Team Yandex",
+     "short": "Yandex",
+     "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
+     "page": "Team Yandex",
+     "score": "2"
+    },
+    {
+     "name": "1w Team",
+     "short": "1w",
+     "logo": "",
+     "page": "1w Team",
+     "score": "0"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "1796640900-PlayTime-DO KONCA",
+   "ts": 1796640900,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "PlayTime",
+     "short": "PTime",
+     "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+     "page": "PlayTime",
+     "score": "0"
+    },
+    {
+     "name": "DO KONCA",
+     "short": "KONCA",
+     "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
+     "page": "DO KONCA",
+     "score": "2"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
+  },
+  {
+   "id": "1796640900-RISE-Team Lynx",
+   "ts": 1796640900,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "RISE",
+     "short": "RISE",
+     "logo": "https://cdn.steamusercontent.com/ugc/17962831887479274263/36E9886B8A32CC0CF29B87C307FF7E6FA25D88A8/",
+     "page": "RISE (team)",
+     "score": "2"
+    },
+    {
+     "name": "Team Lynx",
+     "short": "Lynx",
+     "logo": "",
+     "page": "Team Lynx",
+     "score": "0"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "1796653500-OG-Team Spirit",
+   "ts": 1796653500,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "OG",
+     "short": "OG",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2586976.png",
+     "page": "OG",
+     "score": "0"
+    },
+    {
+     "name": "Team Spirit",
+     "short": "TSpirit",
+     "logo": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
+     "page": "Team Spirit",
+     "score": "2"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
+  },
+  {
+   "id": "1796653500-GamerLegion-Team Nemesis",
+   "ts": 1796653500,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "GamerLegion",
+     "short": "GL",
+     "logo": "https://cdn.steamusercontent.com/ugc/13245379764580870318/1048428BEFAC87EC1C64E15706A4758A173B5BFB/",
+     "page": "GamerLegion",
+     "score": "1"
+    },
+    {
+     "name": "Team Nemesis",
+     "short": "Nem",
+     "logo": "https://cdn.steamusercontent.com/ugc/16578975333650734744/040492179D9E0E83DA0559848D88CFC17A1EFCAC/",
+     "page": "Team Nemesis",
+     "score": "2"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
+  },
+  {
+   "id": "1796653500-Aurora Gaming-Yellow Submarine",
+   "ts": 1796653500,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Aurora Gaming",
+     "short": "Aurora",
+     "logo": "https://cdn.steamusercontent.com/ugc/12718684494192239317/812E31EF22D232EFE1F1F147940F3D3BEE55D40D/",
+     "page": "Aurora Gaming",
+     "score": "0"
+    },
+    {
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
+     "score": "2"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
+  },
+  {
+   "id": "1796653500-Team Tidebound-Team Resilience",
+   "ts": 1796653500,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Team Tidebound",
+     "short": "Tidebd",
+     "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
+     "page": "Team Tidebound",
+     "score": "2"
+    },
+    {
+     "name": "Team Resilience",
+     "short": "TR",
+     "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
+     "page": "Team Resilience",
+     "score": "1"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "1796666100-PARIVISION-LGD Gaming",
+   "ts": 1796666100,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "PARIVISION",
+     "short": "PARI",
+     "logo": "https://cdn.steamusercontent.com/ugc/11751543457229798134/1569CC553CB72963C8EC4C3F807EE50DA925BDC2/",
+     "page": "PARIVISION",
+     "score": "1"
+    },
+    {
+     "name": "LGD Gaming",
+     "short": "LGD",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/15.png",
+     "page": "LGD Gaming",
+     "score": "2"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
+  },
+  {
+   "id": "1796666100-HULIGANI-LEGION",
+   "ts": 1796666100,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "HULIGANI",
+     "short": "HULI",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
+     "page": "HULIGANI",
+     "score": "0"
+    },
+    {
+     "name": "LEGION",
+     "short": "LEGION",
+     "logo": "https://cdn.steamusercontent.com/ugc/13029747532764537483/51432AE9B0B47F121AF64AE681E3C92ACC35831F/",
+     "page": "LEGION (team)",
+     "score": "2"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
+  },
+  {
+   "id": "1796667300-IC x Insanity-Froglings",
+   "ts": 1796667300,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "IC x Insanity",
+     "short": "ICxI",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "page": "Inner Circle x Insanity",
+     "score": "0"
+    },
+    {
+     "name": "Froglings",
+     "short": "Frogs",
+     "logo": "",
+     "page": "Froglings",
+     "score": "2"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
+  },
+  {
+   "id": "1796667600-Xtreme Gaming-CyberHero",
+   "ts": 1796667600,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Xtreme Gaming",
+     "short": "XG",
+     "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
+     "page": "Xtreme Gaming",
+     "score": "2"
+    },
+    {
+     "name": "CyberHero",
+     "short": "CHero",
+     "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
+     "page": "CyberHero",
+     "score": "0"
+    }
+   ],
+   "tour": "DreamLeague/30/Group Stage Round 4-6",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "ID_tVIGsxoa0A_0001",
+   "ts": 1796703600,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Su4 Gaming",
+     "short": "Su4",
+     "logo": "",
+     "page": "Su4 Gaming",
+     "score": "1"
+    },
+    {
+     "name": "Yangon Galacticos",
+     "short": "YG",
+     "logo": "",
+     "page": "Yangon Galacticos",
+     "score": "2"
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 1
+  },
+  {
+   "id": "ID_SsDBmUKhKV_0001",
+   "ts": 1796724600,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Team Spirit Academy",
+     "short": "Spirit.A",
+     "logo": "",
+     "page": "Team Spirit Academy",
+     "score": "2"
+    },
+    {
+     "name": "PuckChamp",
+     "short": "PC",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
+     "page": "PuckChamp",
+     "score": "0"
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 0
+  },
+  {
+   "id": "ID_SsDBmUKhKV_0002",
+   "ts": 1796735400,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Team Lynx",
+     "short": "Lynx",
+     "logo": "",
+     "page": "Team Lynx",
+     "score": "0"
+    },
+    {
+     "name": "Team Synapse",
+     "short": "Synapse",
+     "logo": "",
+     "page": "Team Synapse",
+     "score": "2"
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 1
+  },
+  {
+   "id": "ID_SsDBmUKhKV_0003",
+   "ts": 1796745600,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "",
+     "page": "Zero Tenacity",
+     "score": "1"
+    },
+    {
+     "name": "V",
+     "short": "V",
+     "logo": "",
+     "page": "V (team)",
+     "score": "2"
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 1
+  },
+  {
+   "id": "ID_SsDBmUKhKV_0004",
+   "ts": 1796756400,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "",
+     "page": "Zero Tenacity",
+     "score": "2"
+    },
+    {
+     "name": "Red John",
+     "short": "RJohn",
+     "logo": "",
+     "page": "Red John",
+     "score": "0"
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 0
+  },
+  {
+   "id": "ID_0vSPm6PShF_0001",
+   "ts": 1796810400,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Kalmychata",
+     "short": "Kalm",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
+     "page": "Kalmychata",
+     "score": "2"
+    },
+    {
+     "name": "InterActive Philippines",
+     "short": "IAP",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/469813240175223130/ECEF2CE7A335DE8C62F99CE219E166A2F5C78493/",
+     "page": "InterActive Philippines",
+     "score": "0"
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 0
+  },
+  {
+   "id": "ID_tVIGsxoa0B_0001",
+   "ts": 1796811000,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Direborn Esports",
+     "short": "Db",
+     "logo": "",
+     "page": "Direborn Esports",
+     "score": "2"
+    },
+    {
+     "name": "Resp Gaming",
+     "short": "Resp",
+     "logo": "",
+     "page": "Resp Gaming",
+     "score": "0"
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 0
+  },
+  {
+   "id": "1796813700-1w Team-Xtreme Gaming",
+   "ts": 1796813700,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "1w Team",
+     "short": "1w",
+     "logo": "",
+     "page": "1w Team",
+     "score": "2"
+    },
+    {
+     "name": "Xtreme Gaming",
+     "short": "XG",
+     "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
+     "page": "Xtreme Gaming",
+     "score": "0"
+    }
+   ],
+   "tour": "DreamLeague/30",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "ID_0vSPm6PShF_0002",
+   "ts": 1796821800,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "",
+     "page": "Legends Gaming",
+     "score": "1"
+    },
+    {
+     "name": "Team Spirit Academy",
+     "short": "Spirit.A",
+     "logo": "",
+     "page": "Team Spirit Academy",
+     "score": "2"
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 1
+  },
+  {
+   "id": "1796826300-Team Yandex-DO KONCA",
+   "ts": 1796826300,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Team Yandex",
+     "short": "Yandex",
+     "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
+     "page": "Team Yandex",
+     "score": "2"
+    },
+    {
+     "name": "DO KONCA",
+     "short": "KONCA",
+     "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
+     "page": "DO KONCA",
+     "score": "0"
+    }
+   ],
+   "tour": "DreamLeague/30",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "ID_0vSPm6PShF_0003",
+   "ts": 1796835600,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "PuckChamp",
+     "short": "PC",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
+     "page": "PuckChamp",
+     "score": "0"
+    },
+    {
+     "name": "Team Lynx",
+     "short": "Lynx",
+     "logo": "",
+     "page": "Team Lynx",
+     "score": "2"
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 1
+  },
+  {
+   "id": "1796838900-Natus Vincere-Team Spirit",
+   "ts": 1796838900,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Natus Vincere",
+     "short": "NAVI",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
+     "page": "Natus Vincere",
+     "score": "2"
+    },
+    {
+     "name": "Team Spirit",
+     "short": "TSpirit",
+     "logo": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
+     "page": "Team Spirit",
+     "score": "0"
+    }
+   ],
+   "tour": "DreamLeague/30",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 0
+  },
+  {
+   "id": "ID_0vSPm6PShF_0004",
+   "ts": 1796844600,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "MODUS",
+     "short": "MODUS",
+     "logo": "",
+     "page": "MODUS",
+     "score": "0"
+    },
+    {
+     "name": "Team Synapse",
+     "short": "Synapse",
+     "logo": "",
+     "page": "Team Synapse",
+     "score": "2"
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 1
+  },
+  {
+   "id": "ID_tVIGsxoa0C_0001",
+   "ts": 1796886600,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Su4 Gaming",
+     "short": "Su4",
+     "logo": "",
+     "page": "Su4 Gaming",
+     "score": "0"
+    },
+    {
+     "name": "Direborn Esports",
+     "short": "Db",
+     "logo": "",
+     "page": "Direborn Esports",
+     "score": "2"
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 1
+  },
+  {
+   "id": "ID_tVIGsxoa0C_0002",
+   "ts": 1796896800,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Resp Gaming",
+     "short": "Resp",
+     "logo": "",
+     "page": "Resp Gaming",
+     "score": "0"
+    },
+    {
+     "name": "Yangon Galacticos",
+     "short": "YG",
+     "logo": "",
+     "page": "Yangon Galacticos",
+     "score": "2"
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 1
+  },
+  {
+   "id": "ID_qs6OGXLJLx_0001",
+   "ts": 1796897100,
+   "bo": 3,
+   "state": "live",
+   "teams": [
+    {
+     "name": "InterActive Philippines",
+     "short": "IAP",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/469813240175223130/ECEF2CE7A335DE8C62F99CE219E166A2F5C78493/",
+     "page": "InterActive Philippines",
+     "score": "1"
+    },
+    {
+     "name": "V",
+     "short": "V",
+     "logo": "",
+     "page": "V (team)",
+     "score": "1"
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_DrLS30Play_R01-M004",
+   "ts": 1796900100,
+   "bo": 3,
+   "state": "live",
+   "teams": [
+    {
+     "name": "Team Liquid",
+     "short": "Liquid",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
+     "page": "Team Liquid",
+     "score": "1"
+    },
+    {
+     "name": "LGD Gaming",
+     "short": "LGD",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/15.png",
+     "page": "LGD Gaming",
+     "score": "0"
+    }
+   ],
+   "tour": "DreamLeague/30",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "tier": 1,
+   "win": null
+  },
+  {
+   "id": "ID_qs6OGXLJLx_0002",
+   "ts": 1796907600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "MODUS",
+     "short": "MODUS",
+     "logo": "",
+     "page": "MODUS",
+     "score": ""
+    },
+    {
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "",
+     "page": "Legends Gaming",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_DrLS30Play_R02-M001",
+   "ts": 1796913000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Team Yandex",
+     "short": "Yandex",
+     "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
+     "page": "Team Yandex",
+     "score": ""
+    },
+    {
+     "name": "1w Team",
+     "short": "1w",
+     "logo": "",
+     "page": "1w Team",
+     "score": ""
+    }
+   ],
+   "tour": "DreamLeague/30",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "tier": 1,
+   "win": null
+  },
+  {
+   "id": "ID_qs6OGXLJLx_0003",
+   "ts": 1796918400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Team Spirit Academy",
+     "short": "Spirit.A",
+     "logo": "",
+     "page": "Team Spirit Academy",
+     "score": ""
+    },
+    {
+     "name": "Team Lynx",
+     "short": "Lynx",
+     "logo": "",
+     "page": "Team Lynx",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_DrLS30Play_R02-M002",
+   "ts": 1796925600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Natus Vincere",
+     "short": "NAVI",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
+     "page": "Natus Vincere",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "DreamLeague/30",
+     "score": ""
+    }
+   ],
+   "tour": "DreamLeague/30",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "tier": 1,
+   "win": null
+  },
+  {
+   "id": "ID_qs6OGXLJLx_0004",
+   "ts": 1796929200,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Red John",
+     "short": "RJohn",
+     "logo": "",
+     "page": "Red John",
+     "score": ""
+    },
+    {
+     "name": "Kalmychata",
+     "short": "Kalm",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
+     "page": "Kalmychata",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0D_0001",
+   "ts": 1796961600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Direborn Esports",
+     "short": "Db",
+     "logo": "",
+     "page": "Direborn Esports",
+     "score": ""
+    },
+    {
+     "name": "Team Nemesis Academy",
+     "short": "Nem.A",
+     "logo": "",
+     "page": "Team Nemesis Academy",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_LEXAeq6zkr_R01-M001",
+   "ts": 1796965200,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "CNZS",
+     "short": "CNZS",
+     "logo": "",
+     "page": "CNZS",
+     "score": ""
+    },
+    {
+     "name": "Jokerface Gaming",
+     "short": "Jokerface",
+     "logo": "",
+     "page": "Jokerface Gaming",
+     "score": ""
+    }
+   ],
+   "tour": "ESL/Challenger China/4/Open Qualifier 2",
+   "tourName": "ESL Challenger CN S4 OQ2",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_LEXAeq6zkr_R02-M001",
+   "ts": 1796970600,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Cloud Rising",
+     "short": "CR",
+     "logo": "",
+     "page": "Cloud Rising",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "ESL/Challenger China/4/Open Qualifier 2",
+     "score": ""
+    }
+   ],
+   "tour": "ESL/Challenger China/4/Open Qualifier 2",
+   "tourName": "ESL Challenger CN S4 OQ2",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0D_0002",
+   "ts": 1796972400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "RyVex Esports",
+     "short": "RyVex",
+     "logo": "",
+     "page": "RyVex Esports",
+     "score": ""
+    },
+    {
+     "name": "Execration",
+     "short": "XctN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
+     "page": "Execration",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_LEXAeq6zkr_R02-M002",
+   "ts": 1796976000,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Team Frost",
+     "short": "Frost",
+     "logo": "",
+     "page": "Team Frost",
+     "score": ""
+    },
+    {
+     "name": "Cloud of Hope",
+     "short": "CHope",
+     "logo": "",
+     "page": "Cloud of Hope",
+     "score": ""
+    }
+   ],
+   "tour": "ESL/Challenger China/4/Open Qualifier 2",
+   "tourName": "ESL Challenger CN S4 OQ2",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_CtjKE9zaGe_0001",
+   "ts": 1796983200,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Team Lynx",
+     "short": "Lynx",
+     "logo": "",
+     "page": "Team Lynx",
+     "score": ""
+    },
+    {
+     "name": "MODUS",
+     "short": "MODUS",
+     "logo": "",
+     "page": "MODUS",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_DrLS30Play_R01-M005",
+   "ts": 1796986800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "DO KONCA",
+     "short": "KONCA",
+     "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
+     "page": "DO KONCA",
+     "score": ""
+    },
+    {
+     "name": "Xtreme Gaming",
+     "short": "XG",
+     "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
+     "page": "Xtreme Gaming",
+     "score": ""
+    }
+   ],
+   "tour": "DreamLeague/30",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "tier": 1,
+   "win": null
+  },
+  {
+   "id": "ID_CtjKE9zaGe_0002",
+   "ts": 1796994000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "IC x Insanity",
+     "short": "ICxI",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "page": "Inner Circle x Insanity",
+     "score": ""
+    },
+    {
+     "name": "Kalmychata",
+     "short": "Kalm",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
+     "page": "Kalmychata",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_DrLS30Play_R01-M006",
+   "ts": 1796999400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Team Spirit",
+     "short": "TSpirit",
+     "logo": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
+     "page": "Team Spirit",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "DreamLeague/30",
+     "score": ""
+    }
+   ],
+   "tour": "DreamLeague/30",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "tier": 1,
+   "win": null
+  },
+  {
+   "id": "ID_CtjKE9zaGe_0003",
+   "ts": 1797004800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Team Synapse",
+     "short": "Synapse",
+     "logo": "",
+     "page": "Team Synapse",
+     "score": ""
+    },
+    {
+     "name": "Team Spirit Academy",
+     "short": "Spirit.A",
+     "logo": "",
+     "page": "Team Spirit Academy",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_DrLS30Play_R02-M003",
+   "ts": 1797012000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "DreamLeague/30",
+     "score": ""
+    }
+   ],
+   "tour": "DreamLeague/30",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "tier": 1,
+   "win": null
+  },
+  {
+   "id": "ID_CtjKE9zaGe_0004",
+   "ts": 1797015600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "IC x Insanity",
+     "short": "ICxI",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "page": "Inner Circle x Insanity",
+     "score": ""
+    },
+    {
+     "name": "Red John",
+     "short": "RJohn",
+     "logo": "",
+     "page": "Red John",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0E_0001",
+   "ts": 1797048000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Team Nemesis Academy",
+     "short": "Nem.A",
+     "logo": "",
+     "page": "Team Nemesis Academy",
+     "score": ""
+    },
+    {
+     "name": "Cloud Rising",
+     "short": "CR",
+     "logo": "",
+     "page": "Cloud Rising",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_LEXAeq6zkr_R01-M002",
+   "ts": 1797051600,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Animal Now",
+     "short": "AN",
+     "logo": "",
+     "page": "Animal Now",
+     "score": ""
+    },
+    {
+     "name": "The goal of all life is death",
+     "short": "death",
+     "logo": "",
+     "page": "The goal of all life is death",
+     "score": ""
+    }
+   ],
+   "tour": "ESL/Challenger China/4/Open Qualifier 2",
+   "tourName": "ESL Challenger CN S4 OQ2",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_LEXAeq6zkr_R01-M003",
+   "ts": 1797057000,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Team Scz",
+     "short": "Scz",
+     "logo": "",
+     "page": "Team Scz",
+     "score": ""
+    },
+    {
+     "name": "Su4 Esport",
+     "short": "Su4",
+     "logo": "",
+     "page": "Su4 Esport",
+     "score": ""
+    }
+   ],
+   "tour": "ESL/Challenger China/4/Open Qualifier 2",
+   "tourName": "ESL Challenger CN S4 OQ2",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0E_0002",
+   "ts": 1797058800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "RyVex Esports",
+     "short": "RyVex",
+     "logo": "",
+     "page": "RyVex Esports",
+     "score": ""
+    },
+    {
+     "name": "Su4 Gaming",
+     "short": "Su4",
+     "logo": "",
+     "page": "Su4 Gaming",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_LEXAeq6zkr_R02-M003",
+   "ts": 1797062400,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Yakult Brothers.QuestionMark",
+     "short": "YB.QM",
+     "logo": "",
+     "page": "Yakult Brothers.QuestionMark",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "ESL/Challenger China/4/Open Qualifier 2",
+     "score": ""
+    }
+   ],
+   "tour": "ESL/Challenger China/4/Open Qualifier 2",
+   "tourName": "ESL Challenger CN S4 OQ2",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_LEXAeq6zkr_R02-M004",
+   "ts": 1797067800,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Cloud Dawning",
+     "short": "CD",
+     "logo": "",
+     "page": "Cloud Dawning",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "ESL/Challenger China/4/Open Qualifier 2",
+     "score": ""
+    }
+   ],
+   "tour": "ESL/Challenger China/4/Open Qualifier 2",
+   "tourName": "ESL Challenger CN S4 OQ2",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_jjP1OTC7wI_0001",
+   "ts": 1797069600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "",
+     "page": "Legends Gaming",
+     "score": ""
+    },
+    {
+     "name": "Team Lynx",
+     "short": "Lynx",
+     "logo": "",
+     "page": "Team Lynx",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0E_0003",
+   "ts": 1797069600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Execration",
+     "short": "XctN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
+     "page": "Execration",
+     "score": ""
+    },
+    {
+     "name": "Direborn Esports",
+     "short": "Db",
+     "logo": "",
+     "page": "Direborn Esports",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_DrLS30Play_R02-M004",
+   "ts": 1797073200,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "DreamLeague/30",
+     "score": ""
+    }
+   ],
+   "tour": "DreamLeague/30",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "tier": 1,
+   "win": null
+  },
+  {
+   "id": "ID_jjP1OTC7wI_0002",
+   "ts": 1797080400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "InterActive Philippines",
+     "short": "IAP",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/469813240175223130/ECEF2CE7A335DE8C62F99CE219E166A2F5C78493/",
+     "page": "InterActive Philippines",
+     "score": ""
+    },
+    {
+     "name": "IC x Insanity",
+     "short": "ICxI",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "page": "Inner Circle x Insanity",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_DrLS30Play_R04-M001",
+   "ts": 1797085800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "DreamLeague/30",
+     "score": ""
+    }
+   ],
+   "tour": "DreamLeague/30",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "tier": 1,
+   "win": null
+  },
+  {
+   "id": "ID_jjP1OTC7wI_0003",
+   "ts": 1797091200,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "",
+     "page": "Zero Tenacity",
+     "score": ""
+    },
+    {
+     "name": "Kalmychata",
+     "short": "Kalm",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
+     "page": "Kalmychata",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_DrLS30Play_R03-M001",
+   "ts": 1797098400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "DreamLeague/30",
+     "score": ""
+    }
+   ],
+   "tour": "DreamLeague/30",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "tier": 1,
+   "win": null
+  },
+  {
+   "id": "ID_jjP1OTC7wI_0004",
+   "ts": 1797102000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Team Synapse",
+     "short": "Synapse",
+     "logo": "",
+     "page": "Team Synapse",
+     "score": ""
+    },
+    {
+     "name": "PuckChamp",
+     "short": "PC",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
+     "page": "PuckChamp",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0F_0001",
+   "ts": 1797134400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Cloud Rising",
+     "short": "CR",
+     "logo": "",
+     "page": "Cloud Rising",
+     "score": ""
+    },
+    {
+     "name": "Execration",
+     "short": "XctN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
+     "page": "Execration",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_LEXAeq6zkr_R03-M001",
+   "ts": 1797138000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "ESL/Challenger China/4/Open Qualifier 2",
+     "score": ""
+    }
+   ],
+   "tour": "ESL/Challenger China/4/Open Qualifier 2",
+   "tourName": "ESL Challenger CN S4 OQ2",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_LEXAeq6zkr_R03-M002",
+   "ts": 1797138000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "ESL/Challenger China/4/Open Qualifier 2",
+     "score": ""
+    }
+   ],
+   "tour": "ESL/Challenger China/4/Open Qualifier 2",
+   "tourName": "ESL Challenger CN S4 OQ2",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0F_0002",
+   "ts": 1797145200,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Su4 Gaming",
+     "short": "Su4",
+     "logo": "",
+     "page": "Su4 Gaming",
+     "score": ""
+    },
+    {
+     "name": "Resp Gaming",
+     "short": "Resp",
+     "logo": "",
+     "page": "Resp Gaming",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_LEXAeq6zkr_R04-M001",
+   "ts": 1797152400,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "ESL/Challenger China/4/Open Qualifier 2",
+     "score": ""
+    }
+   ],
+   "tour": "ESL/Challenger China/4/Open Qualifier 2",
+   "tourName": "ESL Challenger CN S4 OQ2",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_OQ5WMDQbOg_0001",
+   "ts": 1797156000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "IC x Insanity",
+     "short": "ICxI",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "page": "Inner Circle x Insanity",
+     "score": ""
+    },
+    {
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "",
+     "page": "Zero Tenacity",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0F_0003",
+   "ts": 1797156000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Execration",
+     "short": "XctN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
+     "page": "Execration",
+     "score": ""
+    },
+    {
+     "name": "Yangon Galacticos",
+     "short": "YG",
+     "logo": "",
+     "page": "Yangon Galacticos",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_DrLS30Play_R04-M002",
+   "ts": 1797159600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "DreamLeague/30",
+     "score": ""
+    }
+   ],
+   "tour": "DreamLeague/30",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "tier": 1,
+   "win": null
+  },
+  {
+   "id": "ID_OQ5WMDQbOg_0002",
+   "ts": 1797166800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Team Synapse",
+     "short": "Synapse",
+     "logo": "",
+     "page": "Team Synapse",
+     "score": ""
+    },
+    {
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "",
+     "page": "Legends Gaming",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_DrLS30Play_R05-M001",
+   "ts": 1797174000,
+   "bo": 5,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "DreamLeague/30",
+     "score": ""
+    }
+   ],
+   "tour": "DreamLeague/30",
+   "tourName": "DreamLeague S30",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "tier": 1,
+   "win": null
+  },
+  {
+   "id": "ID_OQ5WMDQbOg_0003",
+   "ts": 1797177600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "MODUS",
+     "short": "MODUS",
+     "logo": "",
+     "page": "MODUS",
+     "score": ""
+    },
+    {
+     "name": "PuckChamp",
+     "short": "PC",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
+     "page": "PuckChamp",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_OQ5WMDQbOg_0004",
+   "ts": 1797188400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Kalmychata",
+     "short": "Kalm",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
+     "page": "Kalmychata",
+     "score": ""
+    },
+    {
+     "name": "V",
+     "short": "V",
+     "logo": "",
+     "page": "V (team)",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0G_0001",
+   "ts": 1797220800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Direborn Esports",
+     "short": "Db",
+     "logo": "",
+     "page": "Direborn Esports",
+     "score": ""
+    },
+    {
+     "name": "Yangon Galacticos",
+     "short": "YG",
+     "logo": "",
+     "page": "Yangon Galacticos",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0G_0002",
+   "ts": 1797231600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Team Nemesis Academy",
+     "short": "Nem.A",
+     "logo": "",
+     "page": "Team Nemesis Academy",
+     "score": ""
+    },
+    {
+     "name": "RyVex Esports",
+     "short": "RyVex",
+     "logo": "",
+     "page": "RyVex Esports",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_eBRF4vOVHM_0001",
+   "ts": 1797242400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "InterActive Philippines",
+     "short": "IAP",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/469813240175223130/ECEF2CE7A335DE8C62F99CE219E166A2F5C78493/",
+     "page": "InterActive Philippines",
+     "score": ""
+    },
+    {
+     "name": "Red John",
+     "short": "RJohn",
+     "logo": "",
+     "page": "Red John",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0G_0003",
+   "ts": 1797242400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Execration",
+     "short": "XctN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
+     "page": "Execration",
+     "score": ""
+    },
+    {
+     "name": "Su4 Gaming",
+     "short": "Su4",
+     "logo": "",
+     "page": "Su4 Gaming",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_eBRF4vOVHM_0002",
+   "ts": 1797253200,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "PuckChamp",
+     "short": "PC",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
+     "page": "PuckChamp",
+     "score": ""
+    },
+    {
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "",
+     "page": "Legends Gaming",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  }
+ ],
+ "tournaments": {
+  "DreamLeague/30": {
+   "tier": 1,
+   "type": "",
+   "name": "DreamLeague Season 30",
+   "start": "2026-12-02",
+   "end": "2026-12-13",
+   "prize": 750000,
+   "main": "DreamLeague/30"
+  },
+  "EPL/World Series/Southeast Asia/21": {
+   "tier": 3,
+   "type": "",
+   "name": "EPL World Series: Southeast Asia Season 21",
+   "start": "2026-12-08",
+   "end": "2026-12-27",
+   "prize": 10000,
+   "main": "EPL/World Series/Southeast Asia/21"
+  },
+  "ESL/Challenger China/4/Open Qualifier 1": {
+   "tier": 2,
+   "type": "Qualifier",
+   "name": "ESL Challenger China Season 4: Open Qualifier 1",
+   "start": "2026-12-04",
+   "end": "2026-12-06",
+   "prize": 8000,
+   "main": "ESL/Challenger China/4/Open Qualifier 1"
+  },
+  "ESL/Challenger China/4/Open Qualifier 2": {
+   "tier": 2,
+   "type": "Qualifier",
+   "name": "ESL Challenger China Season 4: Open Qualifier 2",
+   "start": "2026-12-11",
+   "end": "2026-12-13",
+   "prize": 8000,
+   "main": "ESL/Challenger China/4/Open Qualifier 2"
+  },
+  "DreamLeague/30/Group Stage Round 4-6": {
+   "tier": 1,
+   "type": "",
+   "name": "DreamLeague Season 30",
+   "start": "2026-12-02",
+   "end": "2026-12-13",
+   "prize": 750000,
+   "main": "DreamLeague/30"
+  },
+  "EPL/Masters/4/Play-In": {
+   "tier": 3,
+   "type": "Qualifier",
+   "name": "EPL Masters IV: Play-In",
+   "start": "2026-12-08",
+   "end": "2026-12-15",
+   "prize": null,
+   "main": "EPL/Masters/4/Play-In"
+  }
+ },
+ "transfers": [
+  {
+   "date": "2026-12-02",
+   "players": [
+    "FILIP FILIPSOV"
+   ],
+   "flags": [
+    "Belarus"
+   ],
+   "from": {
+    "name": "Team Yandex",
+    "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
+    "note": "Manager"
+   },
+   "to": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://x.com/filipsovdota2/status/2128114967543177689"
+  },
+  {
+   "date": "2026-12-01",
+   "players": [
+    "Ghost",
+    "MidOne",
+    "Raven",
+    "TIMS",
+    "xNova"
+   ],
+   "flags": [
+    "Malaysia",
+    "Malaysia",
+    "Philippines",
+    "Philippines",
+    "Malaysia"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "RISE",
+    "logo": "https://cdn.steamusercontent.com/ugc/17962831887479274263/36E9886B8A32CC0CF29B87C307FF7E6FA25D88A8/",
+    "note": ""
+   },
+   "ref": "https://www.instagram.com/p/DgaBXD_y2mD/"
+  },
+  {
+   "date": "2026-12-01",
+   "players": [
+    "Yakult"
+   ],
+   "flags": [
+    "China"
+   ],
+   "from": {
+    "name": "Yakult Brothers",
+    "logo": "",
+    "note": "Manager"
+   },
+   "to": {
+    "name": "Yakult Brothers",
+    "logo": "",
+    "note": "Manager/Manager"
+   },
+   "ref": "https://weibo.com/1790051304/RtU5SAPZh"
+  },
+  {
+   "date": "2026-12-01",
+   "players": [
+    "Dust",
+    "qyqx"
+   ],
+   "flags": [
+    "China",
+    "China"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Yakult Brothers.QuestionMark",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://weibo.com/1790051304/RtU5SAPZh"
+  },
+  {
+   "date": "2026-12-01",
+   "players": [
+    "poloson"
+   ],
+   "flags": [
+    "Singapore"
+   ],
+   "from": {
+    "name": "Team Refuser",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Yakult Brothers.QuestionMark",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://weibo.com/1790051304/RtU5SAPZh"
+  },
+  {
+   "date": "2026-12-01",
+   "players": [
+    "Emo",
+    "Beyond"
+   ],
+   "flags": [
+    "China",
+    "China"
+   ],
+   "from": {
+    "name": "Yakult Brothers",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Yakult Brothers.QuestionMark",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://weibo.com/1790051304/RtU5SAPZh"
+  },
+  {
+   "date": "2026-12-01",
+   "players": [
+    "Setsu",
+    "Inflame"
+   ],
+   "flags": [
+    "China",
+    "China"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Yakult Brothers",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://weibo.com/1790051304/RtU5SAPZh"
+  },
+  {
+   "date": "2026-11-30",
+   "players": [
+    "Bonkers"
+   ],
+   "flags": [
+    "United Kingdom"
+   ],
+   "from": {
+    "name": "Team Falcons",
+    "logo": "https://cdn.steamusercontent.com/ugc/2314350571781870059/2B5C9FE9BA0A2DC303A13261444532AA08352843/",
+    "note": "Analyst"
+   },
+   "to": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://x.com/thisisallencook/status/2115755757773951449"
+  },
+  {
+   "date": "2026-11-28",
+   "players": [
+    "marceline"
+   ],
+   "flags": [
+    "Russia"
+   ],
+   "from": {
+    "name": "Power Rangers",
+    "logo": "",
+    "note": "Analyst"
+   },
+   "to": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://t.me/marceline3x6/309"
+  },
+  {
+   "date": "2026-11-28",
+   "players": [
+    "j4"
+   ],
+   "flags": [
+    "Belarus"
+   ],
+   "from": {
+    "name": "Power Rangers",
+    "logo": "",
+    "note": "Coach"
+   },
+   "to": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://t.me/j4m34dota/26"
+  },
+  {
+   "date": "2026-11-28",
+   "players": [
+    "Nicky`Cool",
+    "alberkaaa",
+    "Immersion"
+   ],
+   "flags": [
+    "Kazakhstan",
+    "Russia",
+    "Russia"
+   ],
+   "from": {
+    "name": "Power Rangers",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://t.me/alberkaaa/899"
+  },
+  {
+   "date": "2026-11-12",
+   "players": [
+    "sematary"
+   ],
+   "flags": [
+    "Russia"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "CyberHero",
+    "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
+    "note": ""
+   },
+   "ref": "https://t.me/cyberherodota/198"
+  },
+  {
+   "date": "2026-11-10",
+   "players": [
+    "Op"
+   ],
+   "flags": [
+    "China"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Novus Gaming",
+    "logo": "",
+    "note": "Coach"
+   },
+   "ref": "https://weibo.com/9093707783/RqMB0jqhV"
+  },
+  {
+   "date": "2026-11-10",
+   "players": [
+    "JT-"
+   ],
+   "flags": [
+    "Malaysia"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Novus Gaming",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://weibo.com/9093707783/RqMB0jqhV"
+  },
+  {
+   "date": "2026-11-10",
+   "players": [
+    "Monet"
+   ],
+   "flags": [
+    "China"
+   ],
+   "from": {
+    "name": "Team Refuser",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Novus Gaming",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://weibo.com/9093707783/RqMB0jqhV"
+  },
+  {
+   "date": "2026-11-09",
+   "players": [
+    "panto"
+   ],
+   "flags": [
+    "Belarus"
+   ],
+   "from": {
+    "name": "Team Spirit",
+    "logo": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
+    "note": "Inactive"
+   },
+   "to": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://x.com/TSpirit_Dota2/status/2119796219039916381"
+  },
+  {
+   "date": "2026-11-03",
+   "players": [
+    "TA2000",
+    "elmo^^",
+    "queezy",
+    "Rein"
+   ],
+   "flags": [
+    "Kazakhstan",
+    "Kazakhstan",
+    "Russia",
+    "Russia"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "HULIGANI",
+    "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
+    "note": ""
+   },
+   "ref": "https://t.me/L1GATEAM/4013"
+  },
+  {
+   "date": "2026-11-03",
+   "players": [
+    "ssnovv1",
+    "Vazya",
+    "sayuw",
+    "RESPECT"
+   ],
+   "flags": [
+    "Russia",
+    "Russia",
+    "Russia",
+    "Belarus"
+   ],
+   "from": {
+    "name": "HULIGANI",
+    "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
+    "note": ""
+   },
+   "to": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://t.me/L1GATEAM/4013"
+  },
+  {
+   "date": "2026-11-03",
+   "players": [
+    "TORONTOTOKYO"
+   ],
+   "flags": [
+    "Russia"
+   ],
+   "from": {
+    "name": "BetBoom Team",
+    "logo": "https://cdn.steamusercontent.com/ugc/9995426432403529725/51E13136D4CCC8C7D8062861541A1D13B8ED87E0/",
+    "note": "Coach"
+   },
+   "to": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://cyber.sports.ru/dota2/1117424801-torontotokyo-o-betboom-team-prosto-chely-reshili-chto-ne-xotyat-bolshe.html"
+  },
+  {
+   "date": "2026-11-02",
+   "players": [
+    "Kiritych",
+    "Save-",
+    "MieRo",
+    "swedenstrong",
+    "Kataomi"
+   ],
+   "flags": [
+    "Russia",
+    "Moldova",
+    "Russia",
+    "Russia",
+    "Russia"
+   ],
+   "from": {
+    "name": "BetBoom Team",
+    "logo": "https://cdn.steamusercontent.com/ugc/9995426432403529725/51E13136D4CCC8C7D8062861541A1D13B8ED87E0/",
+    "note": ""
+   },
+   "to": {
+    "name": "BetBoom Team",
+    "logo": "https://cdn.steamusercontent.com/ugc/9995426432403529725/51E13136D4CCC8C7D8062861541A1D13B8ED87E0/",
+    "note": "Inactive"
+   },
+   "ref": "https://x.com/BetBoomTeam/status/2117270691300954244"
+  },
+  {
+   "date": "2026-10-30",
+   "players": [
+    "Shad",
+    "No!ob",
+    "Xibbe",
+    "yamich",
+    "Kidaro"
+   ],
+   "flags": [
+    "Netherlands",
+    "Lebanon",
+    "Sweden",
+    "Russia",
+    "Ukraine"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "PlayTime",
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": ""
+   },
+   "ref": "https://www.facebook.com/61587580225453/posts/122134689009252674"
+  },
+  {
+   "date": "2026-10-30",
+   "players": [
+    "ArtStyle"
+   ],
+   "flags": [
+    "Ukraine"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "IC x Insanity",
+    "logo": "",
+    "note": "Coach"
+   },
+   "ref": "https://t.me/incircle_dota2/280"
+  },
+  {
+   "date": "2026-10-30",
+   "players": [
+    "yowaai",
+    "Ethereal",
+    "Norma",
+    "Fernans"
+   ],
+   "flags": [
+    "Ukraine",
+    "Kazakhstan",
+    "Ukraine",
+    "Ukraine"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "IC x Insanity",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://x.com/incircle_dota2/status/2116155660370932152"
+  },
+  {
+   "date": "2026-10-30",
+   "players": [
+    "Abed",
+    "fcr",
+    "Elmisho"
+   ],
+   "flags": [
+    "Philippines",
+    "Brazil",
+    "Peru"
+   ],
+   "from": {
+    "name": "PlayTime",
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": ""
+   },
+   "to": {
+    "name": "PlayTime",
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": "Inactive"
+   },
+   "ref": "https://www.facebook.com/61587580225453/posts/122134657323252674"
+  },
+  {
+   "date": "2026-10-24",
+   "players": [
+    "bottega"
+   ],
+   "flags": [
+    "Russia"
+   ],
+   "from": {
+    "name": "PlayTime",
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": "Loan/Inactive"
+   },
+   "to": {
+    "name": "BetBoom Team",
+    "logo": "https://cdn.steamusercontent.com/ugc/9995426432403529725/51E13136D4CCC8C7D8062861541A1D13B8ED87E0/",
+    "note": "Inactive"
+   },
+   "ref": "https://www.facebook.com/61587580225453/posts/122134145613252674"
+  },
+  {
+   "date": "2026-10-24",
+   "players": [
+    "KJ"
+   ],
+   "flags": [
+    "Brazil"
+   ],
+   "from": {
+    "name": "PlayTime",
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": ""
+   },
+   "to": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://www.facebook.com/61587580225453/posts/122134145613252674"
+  },
+  {
+   "date": "2026-10-22",
+   "players": [
+    "Astini"
+   ],
+   "flags": [
+    "Brazil"
+   ],
+   "from": {
+    "name": "PlayTime",
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": "Coach"
+   },
+   "to": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://x.com/astinidota/status/2113217247216885834"
+  },
+  {
+   "date": "2026-10-19",
+   "players": [
+    "TA2000"
+   ],
+   "flags": [
+    "Kazakhstan"
+   ],
+   "from": {
+    "name": "Team Synapse",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://x.com/TEAMSYNAPSwxv/status/2112155345321869660"
+  },
+  {
+   "date": "2026-10-18",
+   "players": [
+    "Stoic"
+   ],
+   "flags": [
+    "Turkey"
+   ],
+   "from": {
+    "name": "Team Synapse",
+    "logo": "",
+    "note": "Inactive"
+   },
+   "to": {
+    "name": "Team Synapse",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://x.com/TEAMSYNAPSwxv/status/2111775982302732438"
+  },
+  {
+   "date": "2026-10-18",
+   "players": [
+    "Bengan"
+   ],
+   "flags": [
+    "Sweden"
+   ],
+   "from": {
+    "name": "Team Synapse",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Team Synapse",
+    "logo": "",
+    "note": "Inactive"
+   },
+   "ref": "https://x.com/TEAMSYNAPSwxv/status/2111775982302732438"
+  },
+  {
+   "date": "2026-10-15",
+   "players": [
+    "Malr1ne"
+   ],
+   "flags": [
+    "Russia"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Team Liquid",
+    "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
+    "note": ""
+   },
+   "ref": "https://x.com/teamliquiddota/status/2110701942750187720"
+  },
+  {
+   "date": "2026-10-14",
+   "players": [
+    "Sundabule"
+   ],
+   "flags": [
+    "Indonesia"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Team Nemesis",
+    "logo": "https://cdn.steamusercontent.com/ugc/16578975333650734744/040492179D9E0E83DA0559848D88CFC17A1EFCAC/",
+    "note": "Analyst"
+   },
+   "ref": "https://x.com/nmss_gg/status/2110354944792641613"
+  },
+  {
+   "date": "2026-10-13",
+   "players": [
+    "Lilian"
+   ],
+   "flags": [
+    "China"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Team Resilience",
+    "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
+    "note": "Leader/Analyst"
+   },
+   "ref": "https://weibo.com/9109197546/RmovCcNjI"
+  },
+  {
+   "date": "2026-10-13",
+   "players": [
+    "Galahad"
+   ],
+   "flags": [
+    "China"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Team Resilience",
+    "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
+    "note": "Manager"
+   },
+   "ref": "https://weibo.com/9109197546/RmovCcNjI"
+  },
+  {
+   "date": "2026-10-12",
+   "players": [
+    "v1olent`"
+   ],
+   "flags": [
+    "Kazakhstan"
+   ],
+   "from": {
+    "name": "Team Lynx",
+    "logo": "",
+    "note": "Stand-in"
+   },
+   "to": {
+    "name": "Team Lynx",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://t.me/teamlynxua/1643"
+  },
+  {
+   "date": "2026-10-12",
+   "players": [
+    "Astini"
+   ],
+   "flags": [
+    "Brazil"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "PlayTime",
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": "Coach"
+   },
+   "ref": "https://www.facebook.com/61587580225453/posts/122133153441252674"
+  },
+  {
+   "date": "2026-10-12",
+   "players": [
+    "fcr",
+    "KJ"
+   ],
+   "flags": [
+    "Brazil",
+    "Brazil"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "PlayTime",
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": ""
+   },
+   "ref": "https://www.facebook.com/61587580225453/posts/122133153441252674"
+  },
+  {
+   "date": "2026-10-11",
+   "players": [
+    "bottega"
+   ],
+   "flags": [
+    "Russia"
+   ],
+   "from": {
+    "name": "BetBoom Team",
+    "logo": "https://cdn.steamusercontent.com/ugc/9995426432403529725/51E13136D4CCC8C7D8062861541A1D13B8ED87E0/",
+    "note": "Inactive"
+   },
+   "to": {
+    "name": "PlayTime",
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": "Loan/Inactive"
+   },
+   "ref": "https://www.facebook.com/61587580225453/posts/122133057747252674"
+  },
+  {
+   "date": "2026-10-10",
+   "players": [
+    "xiao8"
+   ],
+   "flags": [
+    "China"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Team Tidebound",
+    "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
+    "note": "Coach"
+   },
+   "ref": "https://weibo.com/7926918436/Rm3n14BIT"
+  },
+  {
+   "date": "2026-10-10",
+   "players": [
+    "Yang"
+   ],
+   "flags": [
+    "China"
+   ],
+   "from": {
+    "name": "Team Refuser",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Team Tidebound",
+    "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
+    "note": ""
+   },
+   "ref": "https://weibo.com/7926918436/Rm3n14BIT"
+  },
+  {
+   "date": "2026-10-10",
+   "players": [
+    "shiro",
+    "NothingToSay",
+    "planet",
+    "y`"
+   ],
+   "flags": [
+    "China",
+    "Malaysia",
+    "China",
+    "China"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Team Tidebound",
+    "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
+    "note": ""
+   },
+   "ref": "https://weibo.com/7926918436/Rm3n14BIT"
+  },
+  {
+   "date": "2026-10-10",
+   "players": [
+    "343"
+   ],
+   "flags": [
+    "Malaysia"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Xipto Esports",
+    "logo": "",
+    "note": "Coach"
+   },
+   "ref": "https://x.com/XiptoEsports/status/2108875264080142561"
+  },
+  {
+   "date": "2026-10-09",
+   "players": [
+    "Yuragi"
+   ],
+   "flags": [
+    "Ukraine"
+   ],
+   "from": {
+    "name": "PuckChamp",
+    "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
+    "note": ""
+   },
+   "to": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://t.me/radiactive_baby/4587"
+  },
+  {
+   "date": "2026-10-09",
+   "players": [
+    "Hyuga"
+   ],
+   "flags": [
+    "Ukraine"
+   ],
+   "from": {
+    "name": "PuckChamp",
+    "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
+    "note": ""
+   },
+   "to": {
+    "name": "IC x Insanity",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://t.me/radiactive_baby/4587"
+  },
+  {
+   "date": "2026-10-05",
+   "players": [
+    "Xakoda"
+   ],
+   "flags": [
+    "Russia"
+   ],
+   "from": {
+    "name": "Yellow Submarine",
+    "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+    "note": ""
+   },
+   "to": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://t.me/Xakoda74/1125"
+  },
+  {
+   "date": "2026-10-03",
+   "players": [
+    "Kaeioet",
+    "diman4ig",
+    "qute",
+    "Akamu"
+   ],
+   "flags": [
+    "Ukraine",
+    "Ukraine",
+    "Ukraine",
+    "Ukraine"
+   ],
+   "from": {
+    "name": "Balu Team",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://t.me/balu_esports/434"
+  },
+  {
+   "date": "2026-10-03",
+   "players": [
+    "chipikao"
+   ],
+   "flags": [
+    "Ukraine"
+   ],
+   "from": {
+    "name": "Balu Team",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Balu Team",
+    "logo": "",
+    "note": "Inactive"
+   },
+   "ref": "https://t.me/balu_esports/434"
+  },
+  {
+   "date": "2026-10-03",
+   "players": [
+    "Rakuzan"
+   ],
+   "flags": [
+    "Ukraine"
+   ],
+   "from": {
+    "name": "Balu Team",
+    "logo": "",
+    "note": "Coach"
+   },
+   "to": {
+    "name": "Balu Team",
+    "logo": "",
+    "note": "Ambassador"
+   },
+   "ref": "https://t.me/balu_esports/434"
+  },
+  {
+   "date": "2026-10-03",
+   "players": [
+    "pan",
+    "kasta",
+    "tonywho",
+    "asfreed",
+    "stat3r"
+   ],
+   "flags": [
+    "Uzbekistan",
+    "Russia",
+    "Moldova",
+    "Russia",
+    "Russia"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Level Up Academy",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://t.me/lvlupggwp/1659"
+  },
+  {
+   "date": "2026-10-01",
+   "players": [
+    "Frank-"
+   ],
+   "flags": [
+    "Russia"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "CyberHero",
+    "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
+    "note": "Manager"
+   },
+   "ref": "https://t.me/cyberherodota/3"
+  }
+ ],
+ "news": [
+  {
+   "date": 1796854132,
+   "title": "NEW HERO: BEX & BOGG",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137112094",
+   "text": "Her whole life, everyone's told Bex (junior witch second class) not to summon Bogg Shuggoth (the World Devourer) into our world, even though he always seemed really nice when he whispered to her in the dark to summon him into our world. Well, it turns out Bex was right and everyone else was wrong. A",
+   "patch": false
+  },
+  {
+   "date": 1796687563,
+   "title": "Dota 2 Update - 12/7/2026",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567589435",
+   "text": "Over the past few days we've made various bug fixes and improvements: Midway of Madness Games now award Seeing Stones for playing and half a candyworks reroll if Cogliacci is defeated Cogs earned now scale by 10% for each difficulty level above Difficulty 1 Cooldowns are now refreshed after boss rou",
+   "patch": true
+  },
+  {
+   "date": 1796257501,
+   "title": "The Dark Carnival Returns: Cosmic Chaos is Here",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570780",
+   "text": "You've all waited patiently -- most of you, anyway, not you, yes you, we see you, stop fidgeting -- and now you can finally stop all that patient waiting and begin the considerably less pleasant business of QUESTIONING YOUR OWN SANITY. Are you going mad? Or was it all a dream? But if it was, what ar",
+   "patch": false
+  },
+  {
+   "date": 1795563544,
+   "title": "7.42a Gameplay Patch",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852979142",
+   "text": "Patch 7.42a is out now and you can check out the patch notes here. In addition, we've recently addressed the following issues: Fixed a server crash related to the Tormentor dying Fixed a crash that sometimes occurred when building Ristul's Devotion Fixed a server crash that could happen when Kez's G",
+   "patch": true
+  },
+  {
+   "date": 1795032046,
+   "title": "7.42 Gameplay Update",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110425804",
+   "text": "Patch 7.42 is out now and you can check out the patch notes here. In addition, we've made the following improvements and bug fixes: Added functionality to bind hotkeys for individual abilities on Invoker's Invoked Spells, Largo's songs, and Kez's Sai abilities Added unit ability hotkey settings for ",
+   "patch": true
+  },
+  {
+   "date": 1791332561,
+   "title": "Inside the Trove of Terror",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067924633",
+   "text": "Some time ago, a time now none of us can quite recall, we began to set our minds on matters of the monstrous. Our work has always concerned itself with the manufacture of frightening things, so there was no reason at that time for alarm.Until we began to fill a new treasure chest with item sets them",
+   "patch": false
+  },
+  {
+   "date": 1789497865,
+   "title": "7.41f Gameplay Patch",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1843481262705400",
+   "text": "Patch 7.41f is out now and you can check out the patch notes here. In addition, we've recently addressed the following issues: Fixed spot on map near the top Roshan Pit where a hero could hide within the geometry of the cave Fixed being able to mark items for sale that are normally unsellable during",
+   "patch": true
+  },
+  {
+   "date": 1787792862,
+   "title": "The International 2026 Grand Champions",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842212951298513",
+   "text": "Congratulations to Team Spirit, Grand Champions at The International 2026. After enduring a challenging year, Team Spirit regained their ultimate form just in time to take a five-game Grand Finals slugfest and claim the Aegis of Champions in Shanghai.Spirit's Group Stage started strong, with 2-0 vic",
+   "patch": false
+  },
+  {
+   "date": 1787107564,
+   "title": "The International Main Event",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228661427",
+   "text": "The sixteen best Dota teams in the world spent the last week battling through an intense Group Stage, and now only eight contenders remain. In a matter of hours Team Vision, Team Liquid, Nigma Galaxy, Team Falcons, BoomBoys, Team Spirit, Iron Wing, and Team Yandex will begin the final push to claim ",
+   "patch": false
+  },
+  {
+   "date": 1786494519,
+   "title": "The International: Streams, Secret Shop, and More",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840944183772671",
+   "text": "It's the final countdown: Players and talent have landed, and all of the pieces are falling into place to make Shanghai the center of the Dota universe for the next two weeks. It's time to finish crafting your fantasy rosters, lock in your first round of predictions, and get ready to tune in because",
+   "patch": false
+  },
+  {
+   "date": 1785455895,
+   "title": "Gameplay Patch 7.41e and Summer Scrub",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839676055886687",
+   "text": "The International approaches and we've just released an update that includes predictions, fantasy, supporter bundles, and a chance to prove your skills and win new Immortals and unlock terrains. But that's not all. Today we're also releasing patch 7.41e. Even that's not everything, though. Dota is a",
+   "patch": true
+  },
+  {
+   "date": 1785455868,
+   "title": "The International: Predictions, Fantasy, and Supporter Bundles",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839676055886685",
+   "text": "Nearly a year has passed since Team Falcons hoisted the Aegis of Champions as the final team standing in Hamburg. But that was last year's story, and the time has come to turn our thoughts to Shanghai and the crop of competitors who vie to write the tale of this year. All of their battles have broug",
+   "patch": false
+  },
+  {
+   "date": 1782948361,
+   "title": "Dota 2 Update - 7/1/2026",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165566626",
+   "text": "Over the past few days we've made various bug fixes and improvements: Dark Carnival Playing Regular and Turbo games now reward Scrap tickets. 6 Scrap can be traded for a Hero ticket of your choice. Regular games reward 2, Turbo games reward 1. Scrap is rewarded regardless of winning or losing. Seein",
+   "patch": true
+  },
+  {
+   "date": 1782417351,
+   "title": "The Dark Carnival",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165551627",
+   "text": "Don't you hate it when you wake up in a prison car with no memory of how you got there and, worse, no way to escape, only to discover you've been captured by an evil puppet-man as part of some dark bargain with an ancient world-conquering evil? We've all been there. We're pulling back the curtain on",
+   "patch": false
+  },
+  {
+   "date": 1780620314,
+   "title": "7.41d Gameplay Patch",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1834602721189111",
+   "text": "Patch 7.41d is out now and you can check out the patch notes here. In addition, we've recently addressed the following issues: Fixed Greevils not spawning their equipped effects Fixed Earthshaker's Planetfall Arcana not tracking combos and combo damage properly Fixed right click on Dota Labs Overlay",
+   "patch": true
+  },
+  {
+   "date": 1779768568,
+   "title": "The International 2026 Ticket Sales",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833334318578495",
+   "text": "In just a few short months, the finest Dota teams in the world will gather in Shanghai to battle for the Aegis of Champions in front of thousands of cheering fans. We've announced the official team invitations, and now we'd like to extend one to you. If you want to be one of those fans cheering live",
+   "patch": false
+  },
+  {
+   "date": 1779766203,
+   "title": "The International 2026 Invitations and Qualifiers",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833334318578465",
+   "text": "Throughout the year, Dota teams around the world battle to prove themselves worthy of direct invitation to The International — and a chance to compete for the Aegis of Champions on the world's biggest stage. Teams that secure invites can begin to focus on their final preparations, while the remainin",
+   "patch": false
+  },
+  {
+   "date": 1778105875,
+   "title": "7.41c Gameplay Patch",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832065502810383",
+   "text": "Patch 7.41c is out now and you can check out the patch notes here. In addition, over the last few days we've addressed the following issues: Fixed illusions not duplicating the correct level of neutral item enchantment Fixed Bloodstone's Bloodpact having a superfluous stack counter Fixed Conjurer's ",
+   "patch": true
+  },
+  {
+   "date": 1777932735,
+   "title": "The International Team Registration",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1831432155578766",
+   "text": "The International is getting closer. After many years, Dota's ultimate proving ground is returning to China and returning to August, which is now just a few short months away. In preparation, we've updated the registration process for any teams interested in participating in The International this y",
+   "patch": false
+  },
+  {
+   "date": 1775593486,
+   "title": "7.41b Gameplay Patch",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1828894815568310",
+   "text": "Patch 7.41b is out now and you can check out the patch notes here.",
+   "patch": true
+  },
+  {
+   "date": 1774997526,
+   "title": "Dota 2 Update - 3/31/2026",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1828894815553165",
+   "text": "Over the past few days we've addressed the following issues: Fixed Meepo being able to create potions (and other stackable, nonshareable items) Fixed Meepo clones not benefitting Abyssal Blade or Disperser Fixed Meepo and Divine Rapier interaction Fixed Meepo and Radiance interaction Fixed Meepo del",
+   "patch": true
+  },
+  {
+   "date": 1774649721,
+   "title": "7.41a Gameplay Patch",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1828441623105709",
+   "text": "Patch 7.41a is out now and you can check out the patch notes here. In addition, over the last few days we've addressed the following issues: Fixed a number of miscellaneous client and server crashes Option for displaying Hero Facet Names above health bar has been removed Spectator options and hotkey",
+   "patch": true
+  },
+  {
+   "date": 1774395824,
+   "title": "7.41 Gameplay Patch",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1827626365766968",
+   "text": "Patch 7.41 is out now and you can check out the patch notes here. In addition, we've made the following improvements and bug fixes: Added an overhead indicator when a consumable item is being used on an ally or given to one within 1200 units (e.g., Tango) Added an option in Settings to show your her",
+   "patch": true
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dota 2 Hub</title>
+<meta name="description" content="Dota 2 Pro-Szene: Spielplan, Ergebnisse, Turniere, Transfers und News an einem Ort.">
+<meta name="theme-color" content="#070708">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="theme.css?v=1">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#/"><img src="icon.svg" alt=""><span class="word">DOTA 2 <b>HUB</b></span></a>
+    <nav class="nav" id="nav"></nav>
+  </div>
+</header>
+<main class="wrap" id="view"><div class="empty">lädt …</div></main>
+<footer class="footer">
+  <div class="footer-in">
+    <div>Dota 2 Hub ist ein privates Fanprojekt und steht in keiner Verbindung zu Valve.
+      Dota 2 ist eine Marke der Valve Corporation.</div>
+    <div id="footmeta"></div>
+  </div>
+</footer>
+<nav class="tabbar" id="tabbar"></nav>
+<div class="toasts" id="toasts"></div>
+
+<script src="dota-ui.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
