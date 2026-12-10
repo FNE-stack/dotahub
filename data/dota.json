@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:41:55+00:00",
+ "updated": "2026-12-10T16:18:31+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -1568,7 +1568,7 @@
      "short": "Yandex",
      "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
      "page": "Team Yandex",
-     "score": "0",
+     "score": "1",
      "od": 9823272
     },
     {
@@ -1590,7 +1590,7 @@
    "id": "ID_qs6OGXLJLx_0003",
    "ts": 1796918400,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Spirit Academy",
@@ -2228,10 +2228,10 @@
      "od": 7408845
     },
     {
-     "name": "Direborn Esports",
-     "short": "Db",
+     "name": "RyVex Esports",
+     "short": "RyVex",
      "logo": "",
-     "page": "Direborn Esports",
+     "page": "RyVex Esports",
      "score": ""
     }
    ],
@@ -2506,10 +2506,10 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "Su4 Gaming",
-     "short": "Su4",
+     "name": "RyVex Esports",
+     "short": "RyVex",
      "logo": "",
-     "page": "Su4 Gaming",
+     "page": "RyVex Esports",
      "score": ""
     },
     {
@@ -2962,10 +2962,10 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "RyVex Esports",
-     "short": "RyVex",
+     "name": "Su4 Gaming",
+     "short": "Su4",
      "logo": "",
-     "page": "RyVex Esports",
+     "page": "Su4 Gaming",
      "score": ""
     },
     {
@@ -2980,6 +2980,63 @@
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0H_0002",
+   "ts": 1797318000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "RyVex Esports",
+     "short": "RyVex",
+     "logo": "",
+     "page": "RyVex Esports",
+     "score": ""
+    },
+    {
+     "name": "Direborn Esports",
+     "short": "Db",
+     "logo": "",
+     "page": "Direborn Esports",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_wzTeclezAQ_0001",
+   "ts": 1797328800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "",
+     "page": "Zero Tenacity",
+     "score": ""
+    },
+    {
+     "name": "InterActive Philippines",
+     "short": "IAP",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/469813240175223130/ECEF2CE7A335DE8C62F99CE219E166A2F5C78493/",
+     "page": "InterActive Philippines",
+     "score": "",
+     "od": 1648005
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   }
