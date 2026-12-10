@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:18:31+00:00",
+ "updated": "2026-12-10T16:42:45+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -1561,14 +1561,14 @@
    "id": "ID_DrLS30Play_R02-M001",
    "ts": 1796912700,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Team Yandex",
      "short": "Yandex",
      "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
      "page": "Team Yandex",
-     "score": "1",
+     "score": "2",
      "od": 9823272
     },
     {
@@ -1582,9 +1582,9 @@
    "tour": "DreamLeague/30",
    "tourName": "DreamLeague S30",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "stream": "",
    "tier": 1,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_qs6OGXLJLx_0003",
@@ -1597,14 +1597,14 @@
      "short": "Spirit.A",
      "logo": "",
      "page": "Team Spirit Academy",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Team Lynx",
      "short": "Lynx",
      "logo": "",
      "page": "Team Lynx",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -2249,10 +2249,10 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "1w Team",
+     "short": "1w",
      "logo": "",
-     "page": "",
+     "page": "1w Team",
      "score": ""
     },
     {
@@ -2307,11 +2307,12 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "Team Yandex",
+     "short": "Yandex",
+     "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
+     "page": "Team Yandex",
+     "score": "",
+     "od": 9823272
     },
     {
      "name": "TBD",
@@ -3037,6 +3038,34 @@
    "tourName": "EPL Masters IV: Play-In",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0H_0003",
+   "ts": 1797328800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Yangon Galacticos",
+     "short": "YG",
+     "logo": "",
+     "page": "Yangon Galacticos",
+     "score": ""
+    },
+    {
+     "name": "Team Nemesis Academy",
+     "short": "Nem.A",
+     "logo": "",
+     "page": "Team Nemesis Academy",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
    "tier": 3,
    "win": null
   }
