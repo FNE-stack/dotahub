@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:41:43+00:00",
+ "updated": "2026-12-10T21:41:37+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -1618,7 +1618,7 @@
    "id": "ID_DrLS30Play_R02-M002",
    "ts": 1796925300,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Natus Vincere",
@@ -1633,22 +1633,22 @@
      "short": "Liquid",
      "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
      "page": "Team Liquid",
-     "score": "1",
+     "score": "2",
      "od": 2163
     }
    ],
    "tour": "DreamLeague/30",
    "tourName": "DreamLeague S30",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "stream": "",
    "tier": 1,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_qs6OGXLJLx_0004",
    "ts": 1796929200,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Red John",
@@ -1662,16 +1662,16 @@
      "short": "Kalm",
      "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
      "page": "Kalmychata",
-     "score": "1",
+     "score": "2",
      "od": 9850944
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
    "tourName": "EPL Masters IV: Play-In",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_tVIGsxoa0D_0001",
@@ -1967,11 +1967,12 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "Natus Vincere",
+     "short": "NAVI",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
+     "page": "Natus Vincere",
+     "score": "",
+     "od": 36
     },
     {
      "name": "TBD",
@@ -2315,11 +2316,12 @@
      "od": 9823272
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "DreamLeague/30",
-     "score": ""
+     "name": "Team Liquid",
+     "short": "Liquid",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
+     "page": "Team Liquid",
+     "score": "",
+     "od": 2163
     }
    ],
    "tour": "DreamLeague/30",
@@ -3096,6 +3098,64 @@
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN1_0001",
+   "ts": 1797390000,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Indonesia",
+     "short": "IDN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
+     "page": "Indonesia",
+     "score": "",
+     "od": 8936382
+    },
+    {
+     "name": "Mongolia",
+     "short": "MGL",
+     "logo": "",
+     "page": "Mongolia",
+     "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN1_0002",
+   "ts": 1797390000,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Kazakhstan",
+     "short": "KAZ",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/1675864183830585234/AF697455A1538465B35C265CFF2C2F8874EE12EB/",
+     "page": "Kazakhstan",
+     "score": "",
+     "od": 8195590
+    },
+    {
+     "name": "Egypt",
+     "short": "EGY",
+     "logo": "",
+     "page": "Egypt",
+     "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
   }
  ],
  "tournaments": {
@@ -3152,6 +3212,15 @@
    "end": "2026-12-15",
    "prize": null,
    "main": "EPL/Masters/4/Play-In"
+  },
+  "IESF World Championship/2026": {
+   "tier": 2,
+   "type": "National",
+   "name": "IESF World Esports Championship 2026",
+   "start": "2026-12-16",
+   "end": "2026-12-20",
+   "prize": 100000,
+   "main": "IESF World Championship/2026"
   }
  },
  "transfers": [
