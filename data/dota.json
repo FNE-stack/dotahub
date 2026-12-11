@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:17:59+00:00",
+ "updated": "2026-12-11T12:24:59+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -1395,10 +1395,9 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
+     "logo": "",
      "page": "MODUS",
-     "score": "0",
-     "od": 7299465
+     "score": "0"
     },
     {
      "name": "Team Synapse",
@@ -1539,10 +1538,9 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
+     "logo": "",
      "page": "MODUS",
-     "score": "2",
-     "od": 7299465
+     "score": "2"
     },
     {
      "name": "Legends Gaming",
@@ -1790,7 +1788,7 @@
   },
   {
    "id": "ID_CtjKE9zaGe_0001",
-   "ts": 1796983500,
+   "ts": 1796983200,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -1799,15 +1797,14 @@
      "short": "Lynx",
      "logo": "",
      "page": "Team Lynx",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
+     "logo": "",
      "page": "MODUS",
-     "score": "1",
-     "od": 7299465
+     "score": "1"
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -1849,7 +1846,7 @@
   },
   {
    "id": "ID_CtjKE9zaGe_0002",
-   "ts": 1796994000,
+   "ts": 1796994900,
    "bo": 3,
    "state": "upcoming",
    "teams": [
@@ -2684,10 +2681,9 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
+     "logo": "",
      "page": "MODUS",
-     "score": "",
-     "od": 7299465
+     "score": ""
     },
     {
      "name": "PuckChamp",
@@ -2922,10 +2918,9 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
+     "logo": "",
      "page": "MODUS",
-     "score": "",
-     "od": 7299465
+     "score": ""
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
