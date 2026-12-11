@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:17:54+00:00",
+ "updated": "2026-12-11T22:41:44+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -139,10 +139,9 @@
     {
      "name": "IC x Insanity",
      "short": "ICxI",
-     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "logo": "",
      "page": "Inner Circle x Insanity",
-     "score": "0",
-     "od": 10251974
+     "score": "0"
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -610,10 +609,9 @@
     {
      "name": "IC x Insanity",
      "short": "ICxI",
-     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "logo": "",
      "page": "Inner Circle x Insanity",
-     "score": "0",
-     "od": 10251974
+     "score": "0"
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -990,10 +988,9 @@
     {
      "name": "IC x Insanity",
      "short": "ICxI",
-     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "logo": "",
      "page": "Inner Circle x Insanity",
-     "score": "0",
-     "od": 10251974
+     "score": "0"
     },
     {
      "name": "Froglings",
@@ -1827,10 +1824,9 @@
     {
      "name": "IC x Insanity",
      "short": "ICxI",
-     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "logo": "",
      "page": "Inner Circle x Insanity",
-     "score": "1",
-     "od": 10251974
+     "score": "1"
     },
     {
      "name": "Kalmychata",
@@ -1945,17 +1941,16 @@
     {
      "name": "IC x Insanity",
      "short": "ICxI",
-     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "logo": "",
      "page": "Inner Circle x Insanity",
-     "score": "0",
-     "od": 10251974
+     "score": "0"
     },
     {
      "name": "Red John",
      "short": "RJohn",
      "logo": "",
      "page": "Red John",
-     "score": "0"
+     "score": "1"
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -2208,10 +2203,9 @@
     {
      "name": "IC x Insanity",
      "short": "ICxI",
-     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "logo": "",
      "page": "Inner Circle x Insanity",
-     "score": "",
-     "od": 10251974
+     "score": ""
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -2488,10 +2482,9 @@
     {
      "name": "IC x Insanity",
      "short": "ICxI",
-     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "logo": "",
      "page": "Inner Circle x Insanity",
-     "score": "",
-     "od": 10251974
+     "score": ""
     },
     {
      "name": "Zero Tenacity",
@@ -2839,10 +2832,9 @@
     {
      "name": "IC x Insanity",
      "short": "ICxI",
-     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "logo": "",
      "page": "Inner Circle x Insanity",
-     "score": "",
-     "od": 10251974
+     "score": ""
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
