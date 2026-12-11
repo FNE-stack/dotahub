@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:41:37+00:00",
+ "updated": "2026-12-11T05:20:28+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -1705,7 +1705,7 @@
    "id": "ID_LEXAeq6zkr_R01-M001",
    "ts": 1796965200,
    "bo": 1,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "CNZS",
