@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:43:37+00:00",
+ "updated": "2026-12-11T14:20:05+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -1789,17 +1789,17 @@
    "win": 1
   },
   {
-   "id": "ID_DrLS30Play_R01-M005",
+   "id": "1796986500-DO KONCA-Xtreme Gaming",
    "ts": 1796986500,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "DO KONCA",
      "short": "KONCA",
      "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
      "page": "DO KONCA",
-     "score": "1",
+     "score": "2",
      "od": 10331139
     },
     {
@@ -1814,9 +1814,9 @@
    "tour": "DreamLeague/30",
    "tourName": "DreamLeague S30",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "stream": "",
    "tier": 1,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_CtjKE9zaGe_0002",
@@ -1829,7 +1829,7 @@
      "short": "ICxI",
      "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
      "page": "Inner Circle x Insanity",
-     "score": "",
+     "score": "0",
      "od": 10251974
     },
     {
@@ -1837,7 +1837,7 @@
      "short": "Kalm",
      "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
      "page": "Kalmychata",
-     "score": "",
+     "score": "0",
      "od": 9850944
     }
    ],
@@ -1921,11 +1921,12 @@
      "od": 36
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "DreamLeague/30",
-     "score": ""
+     "name": "DO KONCA",
+     "short": "KONCA",
+     "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
+     "page": "DO KONCA",
+     "score": "",
+     "od": 10331139
     }
    ],
    "tour": "DreamLeague/30",
@@ -3219,6 +3220,34 @@
    "tourName": "IESF WEC 2026",
    "tourIcon": "",
    "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN1_0006",
+   "ts": 1797395400,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Venezuela",
+     "short": "VEN",
+     "logo": "",
+     "page": "Venezuela",
+     "score": ""
+    },
+    {
+     "name": "Egypt",
+     "short": "EGY",
+     "logo": "",
+     "page": "Egypt",
+     "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
    "tier": 2,
    "win": null
   }
