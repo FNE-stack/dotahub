@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:44:09+00:00",
+ "updated": "2026-12-11T16:20:39+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -1829,7 +1829,7 @@
      "short": "ICxI",
      "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
      "page": "Inner Circle x Insanity",
-     "score": "0",
+     "score": "1",
      "od": 10251974
     },
     {
@@ -1880,7 +1880,7 @@
   },
   {
    "id": "ID_CtjKE9zaGe_0003",
-   "ts": 1797004800,
+   "ts": 1797007500,
    "bo": 3,
    "state": "upcoming",
    "teams": [
@@ -2050,34 +2050,6 @@
    "win": null
   },
   {
-   "id": "ID_tVIGsxoa0E_0002",
-   "ts": 1797058800,
-   "bo": 3,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "RyVex Esports",
-     "short": "RyVex",
-     "logo": "",
-     "page": "RyVex Esports",
-     "score": ""
-    },
-    {
-     "name": "Su4 Gaming",
-     "short": "Su4",
-     "logo": "",
-     "page": "Su4 Gaming",
-     "score": ""
-    }
-   ],
-   "tour": "EPL/World Series/Southeast Asia/21",
-   "tourName": "EPL World SEA S21",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_LEXAeq6zkr_R02-M003",
    "ts": 1797062400,
    "bo": 1,
@@ -2134,35 +2106,7 @@
    "win": null
   },
   {
-   "id": "ID_jjP1OTC7wI_0001",
-   "ts": 1797069600,
-   "bo": 3,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "Legends Gaming",
-     "short": "Legends",
-     "logo": "",
-     "page": "Legends Gaming",
-     "score": ""
-    },
-    {
-     "name": "Team Lynx",
-     "short": "Lynx",
-     "logo": "",
-     "page": "Team Lynx",
-     "score": ""
-    }
-   ],
-   "tour": "EPL/Masters/4/Play-In",
-   "tourName": "EPL Masters IV: Play-In",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
-   "tier": 3,
-   "win": null
-  },
-  {
-   "id": "ID_tVIGsxoa0E_0003",
+   "id": "ID_tVIGsxoa0E_0002",
    "ts": 1797069600,
    "bo": 3,
    "state": "upcoming",
@@ -2187,6 +2131,34 @@
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_jjP1OTC7wI_0001",
+   "ts": 1797069600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "",
+     "page": "Legends Gaming",
+     "score": ""
+    },
+    {
+     "name": "Team Lynx",
+     "short": "Lynx",
+     "logo": "",
+     "page": "Team Lynx",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   },
@@ -3241,6 +3213,34 @@
      "short": "EGY",
      "logo": "",
      "page": "Egypt",
+     "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN2_0001",
+   "ts": 1797400800,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Greece",
+     "short": "GRC",
+     "logo": "",
+     "page": "Greece",
+     "score": ""
+    },
+    {
+     "name": "Iran",
+     "short": "IRN",
+     "logo": "",
+     "page": "Iran",
      "score": ""
     }
    ],
