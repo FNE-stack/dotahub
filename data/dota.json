@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:19:07+00:00",
+ "updated": "2026-12-11T11:17:59+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -1395,9 +1395,10 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "0"
+     "score": "0",
+     "od": 7299465
     },
     {
      "name": "Team Synapse",
@@ -1538,9 +1539,10 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "2"
+     "score": "2",
+     "od": 7299465
     },
     {
      "name": "Legends Gaming",
@@ -1676,22 +1678,22 @@
   {
    "id": "ID_LEXAeq6zkr_R01-M001",
    "ts": 1796965200,
-   "bo": 1,
-   "state": "live",
+   "bo": null,
+   "state": "done",
    "teams": [
     {
      "name": "CNZS",
      "short": "CNZS",
      "logo": "",
      "page": "CNZS",
-     "score": ""
+     "score": "W"
     },
     {
      "name": "Jokerface Gaming",
      "short": "Jokerface",
      "logo": "",
      "page": "Jokerface Gaming",
-     "score": ""
+     "score": "FF"
     }
    ],
    "tour": "ESL/Challenger China/4/Open Qualifier 2",
@@ -1704,22 +1706,22 @@
   {
    "id": "ID_LEXAeq6zkr_R02-M001",
    "ts": 1796970600,
-   "bo": 1,
-   "state": "live",
+   "bo": null,
+   "state": "done",
    "teams": [
     {
      "name": "Cloud Rising",
      "short": "CR",
      "logo": "",
      "page": "Cloud Rising",
-     "score": ""
+     "score": "W"
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "CNZS",
+     "short": "CNZS",
      "logo": "",
-     "page": "ESL/Challenger China/4/Open Qualifier 2",
-     "score": ""
+     "page": "CNZS",
+     "score": "FF"
     }
    ],
    "tour": "ESL/Challenger China/4/Open Qualifier 2",
@@ -1760,23 +1762,23 @@
   },
   {
    "id": "ID_LEXAeq6zkr_R02-M002",
-   "ts": 1796976000,
+   "ts": 1796975700,
    "bo": 1,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Team Frost",
      "short": "Frost",
      "logo": "",
      "page": "Team Frost",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Cloud of Hope",
      "short": "CHope",
      "logo": "",
      "page": "Cloud of Hope",
-     "score": ""
+     "score": "1"
     }
    ],
    "tour": "ESL/Challenger China/4/Open Qualifier 2",
@@ -1784,11 +1786,11 @@
    "tourIcon": "",
    "stream": "",
    "tier": 2,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_CtjKE9zaGe_0001",
-   "ts": 1796983200,
+   "ts": 1796983500,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -1797,14 +1799,15 @@
      "short": "Lynx",
      "logo": "",
      "page": "Team Lynx",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": ""
+     "score": "1",
+     "od": 7299465
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -1816,16 +1819,16 @@
   },
   {
    "id": "ID_DrLS30Play_R01-M005",
-   "ts": 1796986800,
+   "ts": 1796986500,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "DO KONCA",
      "short": "KONCA",
      "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
      "page": "DO KONCA",
-     "score": "",
+     "score": "0",
      "od": 10331139
     },
     {
@@ -1833,7 +1836,7 @@
      "short": "XG",
      "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
      "page": "Xtreme Gaming",
-     "score": "",
+     "score": "0",
      "od": 8261500
     }
    ],
@@ -2425,17 +2428,17 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Cloud Rising",
+     "short": "CR",
      "logo": "",
-     "page": "",
+     "page": "Cloud Rising",
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Cloud of Hope",
+     "short": "CHope",
      "logo": "",
-     "page": "ESL/Challenger China/4/Open Qualifier 2",
+     "page": "Cloud of Hope",
      "score": ""
     }
    ],
@@ -2681,9 +2684,10 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": ""
+     "score": "",
+     "od": 7299465
     },
     {
      "name": "PuckChamp",
@@ -2918,9 +2922,10 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": ""
+     "score": "",
+     "od": 7299465
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -3120,6 +3125,94 @@
      "logo": "",
      "page": "Egypt",
      "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN1_0003",
+   "ts": 1797390000,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "North Macedonia",
+     "short": "MKD",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/2510275718584745129/3663E6EA51B0F86201DD4CF9A59062C59577FCFA/",
+     "page": "North Macedonia",
+     "score": "",
+     "od": 9162109
+    },
+    {
+     "name": "Venezuela",
+     "short": "VEN",
+     "logo": "",
+     "page": "Venezuela",
+     "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0I_0001",
+   "ts": 1797393600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Execration",
+     "short": "XctN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
+     "page": "Execration",
+     "score": "",
+     "od": 7408845
+    },
+    {
+     "name": "Resp Gaming",
+     "short": "Resp",
+     "logo": "",
+     "page": "Resp Gaming",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN1_0004",
+   "ts": 1797395400,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Indonesia",
+     "short": "IDN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
+     "page": "Indonesia",
+     "score": "",
+     "od": 8936382
+    },
+    {
+     "name": "Kazakhstan",
+     "short": "KAZ",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/1675864183830585234/AF697455A1538465B35C265CFF2C2F8874EE12EB/",
+     "page": "Kazakhstan",
+     "score": "",
+     "od": 8195590
     }
    ],
    "tour": "IESF World Championship/2026",
