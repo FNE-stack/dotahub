@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:55:24+00:00",
+ "updated": "2026-12-11T08:23:21+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -1790,7 +1790,7 @@
    "id": "ID_LEXAeq6zkr_R02-M002",
    "ts": 1796976000,
    "bo": 1,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Frost",
