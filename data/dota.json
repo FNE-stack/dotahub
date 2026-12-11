@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:20:05+00:00",
+ "updated": "2026-12-11T14:44:09+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -1837,7 +1837,7 @@
      "short": "Kalm",
      "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
      "page": "Kalmychata",
-     "score": "0",
+     "score": "1",
      "od": 9850944
     }
    ],
@@ -1850,16 +1850,16 @@
   },
   {
    "id": "ID_DrLS30Play_R01-M006",
-   "ts": 1796999400,
+   "ts": 1796999100,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Spirit",
      "short": "TSpirit",
      "logo": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
      "page": "Team Spirit",
-     "score": "",
+     "score": "0",
      "od": 7119388
     },
     {
@@ -1867,7 +1867,7 @@
      "short": "LGD",
      "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/15.png",
      "page": "LGD Gaming",
-     "score": "",
+     "score": "0",
      "od": 15
     }
    ],
