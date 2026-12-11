@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:22:10+00:00",
+ "updated": "2026-12-11T19:17:45+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -1849,17 +1849,17 @@
    "win": 1
   },
   {
-   "id": "ID_DrLS30Play_R01-M006",
+   "id": "1796999100-Team Spirit-LGD Gaming",
    "ts": 1796999100,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Team Spirit",
      "short": "TSpirit",
      "logo": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
      "page": "Team Spirit",
-     "score": "1",
+     "score": "2",
      "od": 7119388
     },
     {
@@ -1874,9 +1874,9 @@
    "tour": "DreamLeague/30",
    "tourName": "DreamLeague S30",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "stream": "",
    "tier": 1,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_CtjKE9zaGe_0003",
@@ -1896,7 +1896,7 @@
      "short": "Spirit.A",
      "logo": "",
      "page": "Team Spirit Academy",
-     "score": "0"
+     "score": "1"
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -1908,7 +1908,7 @@
   },
   {
    "id": "ID_DrLS30Play_R02-M003",
-   "ts": 1797012000,
+   "ts": 1797013500,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -1917,7 +1917,7 @@
      "short": "NAVI",
      "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
      "page": "Natus Vincere",
-     "score": "",
+     "score": "0",
      "od": 36
     },
     {
@@ -1925,7 +1925,7 @@
      "short": "KONCA",
      "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
      "page": "DO KONCA",
-     "score": "",
+     "score": "0",
      "od": 10331139
     }
    ],
@@ -1938,7 +1938,7 @@
   },
   {
    "id": "ID_CtjKE9zaGe_0004",
-   "ts": 1797017400,
+   "ts": 1797018300,
    "bo": 3,
    "state": "upcoming",
    "teams": [
@@ -2176,11 +2176,12 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "DreamLeague/30",
-     "score": ""
+     "name": "Team Spirit",
+     "short": "TSpirit",
+     "logo": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
+     "page": "Team Spirit",
+     "score": "",
+     "od": 7119388
     }
    ],
    "tour": "DreamLeague/30",
@@ -3269,6 +3270,35 @@
      "short": "ZAF",
      "logo": "",
      "page": "South Africa",
+     "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN2_0003",
+   "ts": 1797400800,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Belarus",
+     "short": "BLR",
+     "logo": "https://cdn.steamusercontent.com/ugc/2050860821377863997/BAE16F709F0AE46642FAD3366C78FD92FD2FD741/",
+     "page": "Belarus",
+     "score": "",
+     "od": 8668460
+    },
+    {
+     "name": "Argentina",
+     "short": "ARG",
+     "logo": "",
+     "page": "Argentina",
      "score": ""
     }
    ],
