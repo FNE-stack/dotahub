@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:23:21+00:00",
+ "updated": "2026-12-11T10:19:07+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -1674,34 +1674,6 @@
    "win": 1
   },
   {
-   "id": "ID_tVIGsxoa0D_0001",
-   "ts": 1796961600,
-   "bo": 3,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "Direborn Esports",
-     "short": "Db",
-     "logo": "",
-     "page": "Direborn Esports",
-     "score": ""
-    },
-    {
-     "name": "Team Nemesis Academy",
-     "short": "Nem.A",
-     "logo": "",
-     "page": "Team Nemesis Academy",
-     "score": ""
-    }
-   ],
-   "tour": "EPL/World Series/Southeast Asia/21",
-   "tourName": "EPL World SEA S21",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_LEXAeq6zkr_R01-M001",
    "ts": 1796965200,
    "bo": 1,
@@ -1818,7 +1790,7 @@
    "id": "ID_CtjKE9zaGe_0001",
    "ts": 1796983200,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Lynx",
