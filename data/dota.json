@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:17:45+00:00",
+ "updated": "2026-12-11T20:18:32+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -1889,7 +1889,7 @@
      "short": "Synapse",
      "logo": "",
      "page": "Team Synapse",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "Team Spirit Academy",
@@ -1925,7 +1925,7 @@
      "short": "KONCA",
      "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
      "page": "DO KONCA",
-     "score": "0",
+     "score": "1",
      "od": 10331139
     }
    ],
@@ -1938,7 +1938,7 @@
   },
   {
    "id": "ID_CtjKE9zaGe_0004",
-   "ts": 1797018300,
+   "ts": 1797023700,
    "bo": 3,
    "state": "upcoming",
    "teams": [
