@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:43:12+00:00",
+ "updated": "2026-12-12T15:16:18+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2163,17 +2163,17 @@
    "win": 1
   },
   {
-   "id": "ID_DrLS30Play_R02-M004",
+   "id": "1797072900-1w Team-Team Spirit",
    "ts": 1797072900,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "1w Team",
      "short": "1w",
      "logo": "",
      "page": "1w Team",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Team Spirit",
@@ -2187,13 +2187,13 @@
    "tour": "DreamLeague/30",
    "tourName": "DreamLeague S30",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "stream": "",
    "tier": 1,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_jjP1OTC7wI_0002",
-   "ts": 1797080700,
+   "ts": 1797080400,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -2202,7 +2202,7 @@
      "short": "Z10",
      "logo": "",
      "page": "Zero Tenacity",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "IC x Insanity",
@@ -2222,16 +2222,16 @@
   },
   {
    "id": "ID_DrLS30Play_R04-M001",
-   "ts": 1797086700,
+   "ts": 1797087600,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Yandex",
      "short": "Yandex",
      "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
      "page": "Team Yandex",
-     "score": "",
+     "score": "0",
      "od": 9823272
     },
     {
@@ -2239,7 +2239,7 @@
      "short": "Liquid",
      "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
      "page": "Team Liquid",
-     "score": "",
+     "score": "0",
      "od": 2163
     }
    ],
@@ -2294,10 +2294,10 @@
      "od": 10331139
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "1w Team",
+     "short": "1w",
      "logo": "",
-     "page": "DreamLeague/30",
+     "page": "1w Team",
      "score": ""
     }
    ],
@@ -2750,10 +2750,10 @@
      "score": ""
     },
     {
-     "name": "Christmas Pirates",
-     "short": "CPirates",
+     "name": "4Pirates",
+     "short": "4Pirates",
      "logo": "",
-     "page": "Christmas Pirates",
+     "page": "4Pirates",
      "score": ""
     }
    ],
@@ -2837,10 +2837,10 @@
      "od": 9256405
     },
     {
-     "name": "Christmas Pirates",
-     "short": "CPirates",
+     "name": "4Pirates",
+     "short": "4Pirates",
      "logo": "",
-     "page": "Christmas Pirates",
+     "page": "4Pirates",
      "score": ""
     }
    ],
@@ -3212,10 +3212,10 @@
      "od": 7299465
     },
     {
-     "name": "Christmas Pirates",
-     "short": "CPirates",
+     "name": "4Pirates",
+     "short": "4Pirates",
      "logo": "",
-     "page": "Christmas Pirates",
+     "page": "4Pirates",
      "score": ""
     }
    ],
