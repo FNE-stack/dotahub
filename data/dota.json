@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:20:40+00:00",
+ "updated": "2026-12-12T18:44:36+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2215,17 +2215,17 @@
    "win": 0
   },
   {
-   "id": "ID_DrLS30Play_R04-M001",
+   "id": "1797087600-Team Yandex-Team Liquid",
    "ts": 1797087600,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Team Yandex",
      "short": "Yandex",
      "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
      "page": "Team Yandex",
-     "score": "1",
+     "score": "2",
      "od": 9823272
     },
     {
@@ -2240,9 +2240,9 @@
    "tour": "DreamLeague/30",
    "tourName": "DreamLeague S30",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "stream": "",
    "tier": 1,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_jjP1OTC7wI_0003",
@@ -2275,7 +2275,7 @@
   },
   {
    "id": "ID_DrLS30Play_R03-M001",
-   "ts": 1797098400,
+   "ts": 1797100200,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -2537,11 +2537,12 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "Team Liquid",
+     "short": "Liquid",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
+     "page": "Team Liquid",
+     "score": "",
+     "od": 2163
     },
     {
      "name": "TBD",
@@ -2593,11 +2594,12 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "Team Yandex",
+     "short": "Yandex",
+     "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
+     "page": "Team Yandex",
+     "score": "",
+     "od": 9823272
     },
     {
      "name": "TBD",
@@ -3646,6 +3648,34 @@
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
    "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIC_0001",
+   "ts": 1797408000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Team Spirit Academy",
+     "short": "Spirit.A",
+     "logo": "",
+     "page": "Team Spirit Academy",
+     "score": ""
+    },
+    {
+     "name": "Monaspa",
+     "short": "Mnsp",
+     "logo": "",
+     "page": "Monaspa",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
    "win": null
   },
   {
