@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:16:53+00:00",
+ "updated": "2026-12-12T11:16:14+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2166,7 +2166,7 @@
    "id": "ID_DrLS30Play_R02-M004",
    "ts": 1797073200,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "1w Team",
