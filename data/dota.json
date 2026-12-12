@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:22:13+00:00",
+ "updated": "2026-12-12T09:18:56+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -1969,77 +1969,49 @@
    "id": "ID_tVIGsxoa0E_0001",
    "ts": 1797048000,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Team Nemesis Academy",
      "short": "Nem.A",
      "logo": "",
      "page": "Team Nemesis Academy",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Cloud Rising",
      "short": "CR",
      "logo": "",
      "page": "Cloud Rising",
-     "score": ""
+     "score": "2"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_LEXAeq6zkr_R01-M002",
    "ts": 1797051600,
-   "bo": 1,
-   "state": "live",
+   "bo": null,
+   "state": "done",
    "teams": [
     {
      "name": "Animal Now",
      "short": "AN",
      "logo": "",
      "page": "Animal Now",
-     "score": ""
+     "score": "W"
     },
     {
      "name": "The goal of all life is death",
      "short": "death",
      "logo": "",
      "page": "The goal of all life is death",
-     "score": ""
-    }
-   ],
-   "tour": "ESL/Challenger China/4/Open Qualifier 2",
-   "tourName": "ESL Challenger CN S4 OQ2",
-   "tourIcon": "",
-   "stream": "",
-   "tier": 2,
-   "win": null
-  },
-  {
-   "id": "ID_LEXAeq6zkr_R01-M003",
-   "ts": 1797057000,
-   "bo": 1,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Team Scz",
-     "short": "Scz",
-     "logo": "",
-     "page": "Team Scz",
-     "score": ""
-    },
-    {
-     "name": "Su4 Esport",
-     "short": "Su4",
-     "logo": "",
-     "page": "Su4 Esport",
-     "score": ""
+     "score": "FF"
     }
    ],
    "tour": "ESL/Challenger China/4/Open Qualifier 2",
@@ -2051,23 +2023,23 @@
   },
   {
    "id": "ID_LEXAeq6zkr_R02-M003",
-   "ts": 1797062400,
+   "ts": 1797051900,
    "bo": 1,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Yakult Brothers.QuestionMark",
      "short": "YB.QM",
      "logo": "",
      "page": "Yakult Brothers.QuestionMark",
-     "score": ""
+     "score": "1"
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Animal Now",
+     "short": "AN",
      "logo": "",
-     "page": "ESL/Challenger China/4/Open Qualifier 2",
-     "score": ""
+     "page": "Animal Now",
+     "score": "0"
     }
    ],
    "tour": "ESL/Challenger China/4/Open Qualifier 2",
@@ -2075,7 +2047,35 @@
    "tourIcon": "",
    "stream": "",
    "tier": 2,
-   "win": null
+   "win": 0
+  },
+  {
+   "id": "ID_LEXAeq6zkr_R01-M003",
+   "ts": 1797057300,
+   "bo": 1,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Team Scz",
+     "short": "Scz",
+     "logo": "",
+     "page": "Team Scz",
+     "score": "1"
+    },
+    {
+     "name": "Su4 Esport",
+     "short": "Su4",
+     "logo": "",
+     "page": "Su4 Esport",
+     "score": "0"
+    }
+   ],
+   "tour": "ESL/Challenger China/4/Open Qualifier 2",
+   "tourName": "ESL Challenger CN S4 OQ2",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": 0
   },
   {
    "id": "ID_LEXAeq6zkr_R02-M004",
@@ -2091,10 +2091,10 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Team Scz",
+     "short": "Scz",
      "logo": "",
-     "page": "ESL/Challenger China/4/Open Qualifier 2",
+     "page": "Team Scz",
      "score": ""
     }
    ],
@@ -2402,10 +2402,10 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Yakult Brothers.QuestionMark",
+     "short": "YB.QM",
      "logo": "",
-     "page": "",
+     "page": "Yakult Brothers.QuestionMark",
      "score": ""
     },
     {
@@ -3394,6 +3394,118 @@
    "stream": "",
    "tier": 2,
    "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN2_0006",
+   "ts": 1797406200,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Argentina",
+     "short": "ARG",
+     "logo": "",
+     "page": "Argentina",
+     "score": ""
+    },
+    {
+     "name": "South Africa",
+     "short": "ZAF",
+     "logo": "",
+     "page": "South Africa",
+     "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_7yTGuiOo3A_0001",
+   "ts": 1797415200,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "1win Streamers League/4",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0I_0003",
+   "ts": 1797415200,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Su4 Gaming",
+     "short": "Su4",
+     "logo": "",
+     "page": "Su4 Gaming",
+     "score": ""
+    },
+    {
+     "name": "Team Nemesis Academy",
+     "short": "Nem.A",
+     "logo": "",
+     "page": "Team Nemesis Academy",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_7yTGuiOo3A_0002",
+   "ts": 1797426000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "1win Streamers League/4",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "tier": 3,
+   "win": null
   }
  ],
  "tournaments": {
@@ -3459,6 +3571,15 @@
    "end": "2026-12-20",
    "prize": 100000,
    "main": "IESF World Championship/2026"
+  },
+  "1win Streamers League/4": {
+   "tier": 3,
+   "type": "showmatch",
+   "name": "1win Streamers League #4",
+   "start": "2026-12-16",
+   "end": "2026-12-22",
+   "prize": 60000,
+   "main": "1win Streamers League/4"
   }
  },
  "transfers": [
