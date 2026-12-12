@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:16:14+00:00",
+ "updated": "2026-12-12T11:41:39+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2107,7 +2107,7 @@
   },
   {
    "id": "ID_tVIGsxoa0E_0002",
-   "ts": 1797069600,
+   "ts": 1797069900,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -2116,15 +2116,15 @@
      "short": "XctN",
      "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
      "page": "Execration",
-     "score": "",
+     "score": "0",
      "od": 7408845
     },
     {
-     "name": "RyVex Esports",
-     "short": "RyVex",
+     "name": "Yangon Galacticos",
+     "short": "YG",
      "logo": "",
-     "page": "RyVex Esports",
-     "score": ""
+     "page": "Yangon Galacticos",
+     "score": "1"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
@@ -2136,7 +2136,7 @@
   },
   {
    "id": "ID_jjP1OTC7wI_0001",
-   "ts": 1797069600,
+   "ts": 1797069900,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -2145,14 +2145,14 @@
      "short": "Legends",
      "logo": "",
      "page": "Legends Gaming",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Team Lynx",
      "short": "Lynx",
      "logo": "",
      "page": "Team Lynx",
-     "score": ""
+     "score": "1"
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -2523,10 +2523,10 @@
      "od": 7408845
     },
     {
-     "name": "Yangon Galacticos",
-     "short": "YG",
+     "name": "RyVex Esports",
+     "short": "RyVex",
      "logo": "",
-     "page": "Yangon Galacticos",
+     "page": "RyVex Esports",
      "score": ""
     }
    ],
