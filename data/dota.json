@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:17:01+00:00",
+ "updated": "2026-12-12T13:41:51+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2193,7 +2193,7 @@
   },
   {
    "id": "ID_jjP1OTC7wI_0002",
-   "ts": 1797080400,
+   "ts": 1797080700,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -2202,7 +2202,7 @@
      "short": "IAP",
      "logo": "https://steamusercontent-a.akamaihd.net/ugc/469813240175223130/ECEF2CE7A335DE8C62F99CE219E166A2F5C78493/",
      "page": "InterActive Philippines",
-     "score": "",
+     "score": "0",
      "od": 1648005
     },
     {
@@ -2210,7 +2210,7 @@
      "short": "ICxI",
      "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
      "page": "Inner Circle x Insanity",
-     "score": "",
+     "score": "0",
      "od": 10251974
     }
    ],
