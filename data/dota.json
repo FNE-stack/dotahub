@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:18:56+00:00",
+ "updated": "2026-12-12T09:42:37+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2081,7 +2081,7 @@
    "id": "ID_LEXAeq6zkr_R02-M004",
    "ts": 1797067800,
    "bo": 1,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Cloud Dawning",
