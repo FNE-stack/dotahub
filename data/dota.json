@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:41:12+00:00",
+ "updated": "2026-12-12T01:23:30+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -139,9 +139,10 @@
     {
      "name": "IC x Insanity",
      "short": "ICxI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
      "page": "Inner Circle x Insanity",
-     "score": "0"
+     "score": "0",
+     "od": 10251974
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -609,9 +610,10 @@
     {
      "name": "IC x Insanity",
      "short": "ICxI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
      "page": "Inner Circle x Insanity",
-     "score": "0"
+     "score": "0",
+     "od": 10251974
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -988,9 +990,10 @@
     {
      "name": "IC x Insanity",
      "short": "ICxI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
      "page": "Inner Circle x Insanity",
-     "score": "0"
+     "score": "0",
+     "od": 10251974
     },
     {
      "name": "Froglings",
@@ -1824,9 +1827,10 @@
     {
      "name": "IC x Insanity",
      "short": "ICxI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
      "page": "Inner Circle x Insanity",
-     "score": "1"
+     "score": "1",
+     "od": 10251974
     },
     {
      "name": "Kalmychata",
@@ -1936,14 +1940,15 @@
    "id": "ID_CtjKE9zaGe_0004",
    "ts": 1797025200,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "IC x Insanity",
      "short": "ICxI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
      "page": "Inner Circle x Insanity",
-     "score": "1"
+     "score": "2",
+     "od": 10251974
     },
     {
      "name": "Red John",
@@ -1956,9 +1961,9 @@
    "tour": "EPL/Masters/4/Play-In",
    "tourName": "EPL Masters IV: Play-In",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_tVIGsxoa0E_0001",
@@ -2203,9 +2208,10 @@
     {
      "name": "IC x Insanity",
      "short": "ICxI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
      "page": "Inner Circle x Insanity",
-     "score": ""
+     "score": "",
+     "od": 10251974
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -2482,9 +2488,10 @@
     {
      "name": "IC x Insanity",
      "short": "ICxI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
      "page": "Inner Circle x Insanity",
-     "score": ""
+     "score": "",
+     "od": 10251974
     },
     {
      "name": "Zero Tenacity",
@@ -2832,9 +2839,10 @@
     {
      "name": "IC x Insanity",
      "short": "ICxI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
      "page": "Inner Circle x Insanity",
-     "score": ""
+     "score": "",
+     "od": 10251974
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -3349,6 +3357,35 @@
      "logo": "",
      "page": "New Zealand",
      "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN2_0005",
+   "ts": 1797406200,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Iran",
+     "short": "IRN",
+     "logo": "",
+     "page": "Iran",
+     "score": ""
+    },
+    {
+     "name": "Belarus",
+     "short": "BLR",
+     "logo": "https://cdn.steamusercontent.com/ugc/2050860821377863997/BAE16F709F0AE46642FAD3366C78FD92FD2FD741/",
+     "page": "Belarus",
+     "score": "",
+     "od": 8668460
     }
    ],
    "tour": "IESF World Championship/2026",
