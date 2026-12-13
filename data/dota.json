@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:17:14+00:00",
+ "updated": "2026-12-13T10:41:44+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2392,14 +2392,14 @@
    "id": "ID_tVIGsxoa0F_0001",
    "ts": 1797145200,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "RyVex Esports",
      "short": "RyVex",
      "logo": "",
      "page": "RyVex Esports",
-     "score": "0"
+     "score": "2"
     },
     {
      "name": "Resp Gaming",
@@ -2412,9 +2412,9 @@
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_LEXAeq6zkr_R04-M001",
@@ -2445,35 +2445,6 @@
    "win": 0
   },
   {
-   "id": "ID_tVIGsxoa0F_0002",
-   "ts": 1797156000,
-   "bo": 3,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Execration",
-     "short": "XctN",
-     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
-     "page": "Execration",
-     "score": "",
-     "od": 7408845
-    },
-    {
-     "name": "RyVex Esports",
-     "short": "RyVex",
-     "logo": "",
-     "page": "RyVex Esports",
-     "score": ""
-    }
-   ],
-   "tour": "EPL/World Series/Southeast Asia/21",
-   "tourName": "EPL World SEA S21",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_OQ5WMDQbOg_0001",
    "ts": 1797156000,
    "bo": 3,
@@ -2499,6 +2470,35 @@
    "tourName": "EPL Masters IV: Play-In",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0F_0002",
+   "ts": 1797156300,
+   "bo": 3,
+   "state": "live",
+   "teams": [
+    {
+     "name": "Execration",
+     "short": "XctN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
+     "page": "Execration",
+     "score": "0",
+     "od": 7408845
+    },
+    {
+     "name": "RyVex Esports",
+     "short": "RyVex",
+     "logo": "",
+     "page": "RyVex Esports",
+     "score": "0"
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
    "tier": 3,
    "win": null
   },
