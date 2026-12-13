@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:43:59+00:00",
+ "updated": "2026-12-13T10:17:14+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2336,21 +2336,21 @@
    "id": "ID_LEXAeq6zkr_R03-M001",
    "ts": 1797138000,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Cloud Rising",
      "short": "CR",
      "logo": "",
      "page": "Cloud Rising",
-     "score": ""
+     "score": "2"
     },
     {
      "name": "Cloud of Hope",
      "short": "CHope",
      "logo": "",
      "page": "Cloud of Hope",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "ESL/Challenger China/4/Open Qualifier 2",
@@ -2358,27 +2358,27 @@
    "tourIcon": "",
    "stream": "",
    "tier": 2,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_LEXAeq6zkr_R03-M002",
-   "ts": 1797138000,
+   "ts": 1797138300,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Yakult Brothers.QuestionMark",
      "short": "YB.QM",
      "logo": "",
      "page": "Yakult Brothers.QuestionMark",
-     "score": ""
+     "score": "2"
     },
     {
      "name": "Team Scz",
      "short": "Scz",
      "logo": "",
      "page": "Team Scz",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "ESL/Challenger China/4/Open Qualifier 2",
@@ -2386,7 +2386,7 @@
    "tourIcon": "",
    "stream": "",
    "tier": 2,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_tVIGsxoa0F_0001",
@@ -2418,23 +2418,23 @@
   },
   {
    "id": "ID_LEXAeq6zkr_R04-M001",
-   "ts": 1797152400,
+   "ts": 1797146700,
    "bo": 1,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Cloud Rising",
+     "short": "CR",
      "logo": "",
-     "page": "",
-     "score": ""
+     "page": "Cloud Rising",
+     "score": "1"
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Yakult Brothers.QuestionMark",
+     "short": "YB.QM",
      "logo": "",
-     "page": "ESL/Challenger China/4/Open Qualifier 2",
-     "score": ""
+     "page": "Yakult Brothers.QuestionMark",
+     "score": "0"
     }
    ],
    "tour": "ESL/Challenger China/4/Open Qualifier 2",
@@ -2442,13 +2442,13 @@
    "tourIcon": "",
    "stream": "",
    "tier": 2,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_tVIGsxoa0F_0002",
    "ts": 1797156000,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Execration",
@@ -2477,7 +2477,7 @@
    "id": "ID_OQ5WMDQbOg_0001",
    "ts": 1797156000,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "IC x Insanity",
@@ -3763,6 +3763,36 @@
    "win": null
   },
   {
+   "id": "ID_FiEX6qWyIC_0003",
+   "ts": 1797429600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
+     "score": "",
+     "od": 2576071
+    },
+    {
+     "name": "Level UP",
+     "short": "LVLUP",
+     "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
+     "page": "Level UP",
+     "score": "",
+     "od": 9256405
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_7yTGuiOo3A_0003",
    "ts": 1797436800,
    "bo": 3,
@@ -3787,6 +3817,35 @@
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIC_0004",
+   "ts": 1797440400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Kalmychata",
+     "short": "Kalm",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
+     "page": "Kalmychata",
+     "score": "",
+     "od": 9850944
+    },
+    {
+     "name": "4Pirates",
+     "short": "4Pirates",
+     "logo": "",
+     "page": "4Pirates",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
    "tier": 3,
    "win": null
   },
