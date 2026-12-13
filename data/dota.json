@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:41:44+00:00",
+ "updated": "2026-12-13T11:16:26+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2446,7 +2446,7 @@
   },
   {
    "id": "ID_OQ5WMDQbOg_0001",
-   "ts": 1797156000,
+   "ts": 1797156300,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -2455,14 +2455,14 @@
      "short": "ICxI",
      "logo": "",
      "page": "Inner Circle x Insanity",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "InterActive Philippines",
      "short": "IAP",
      "logo": "https://steamusercontent-a.akamaihd.net/ugc/469813240175223130/ECEF2CE7A335DE8C62F99CE219E166A2F5C78493/",
      "page": "InterActive Philippines",
-     "score": "",
+     "score": "0",
      "od": 1648005
     }
    ],
@@ -2506,7 +2506,7 @@
    "id": "ID_DrLS30Play_R04-M002",
    "ts": 1797159600,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Liquid",
