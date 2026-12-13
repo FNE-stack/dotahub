@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:43:15+00:00",
+ "updated": "2026-12-13T07:43:14+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2392,7 +2392,7 @@
    "id": "ID_tVIGsxoa0F_0001",
    "ts": 1797145200,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "RyVex Esports",
