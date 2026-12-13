@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T03:47:23+00:00",
+ "updated": "2026-12-13T05:43:15+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2336,7 +2336,7 @@
    "id": "ID_LEXAeq6zkr_R03-M001",
    "ts": 1797138000,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Cloud Rising",
@@ -2364,7 +2364,7 @@
    "id": "ID_LEXAeq6zkr_R03-M002",
    "ts": 1797138000,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Yakult Brothers.QuestionMark",
