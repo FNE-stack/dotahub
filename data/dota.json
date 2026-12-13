@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:17:09+00:00",
+ "updated": "2026-12-13T15:16:41+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2571,7 +2571,7 @@
    "id": "ID_DrLS30Play_R05-M001",
    "ts": 1797174000,
    "bo": 5,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Yandex",
