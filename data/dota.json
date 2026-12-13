@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:23:16+00:00",
+ "updated": "2026-12-13T03:47:23+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2333,35 +2333,6 @@
    "win": 0
   },
   {
-   "id": "ID_tVIGsxoa0F_0001",
-   "ts": 1797134400,
-   "bo": 3,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "Cloud Rising",
-     "short": "CR",
-     "logo": "",
-     "page": "Cloud Rising",
-     "score": ""
-    },
-    {
-     "name": "Execration",
-     "short": "XctN",
-     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
-     "page": "Execration",
-     "score": "",
-     "od": 7408845
-    }
-   ],
-   "tour": "EPL/World Series/Southeast Asia/21",
-   "tourName": "EPL World SEA S21",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_LEXAeq6zkr_R03-M001",
    "ts": 1797138000,
    "bo": 3,
@@ -2418,7 +2389,7 @@
    "win": null
   },
   {
-   "id": "ID_tVIGsxoa0F_0002",
+   "id": "ID_tVIGsxoa0F_0001",
    "ts": 1797145200,
    "bo": 3,
    "state": "upcoming",
@@ -2474,6 +2445,35 @@
    "win": null
   },
   {
+   "id": "ID_tVIGsxoa0F_0002",
+   "ts": 1797156000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Execration",
+     "short": "XctN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
+     "page": "Execration",
+     "score": "",
+     "od": 7408845
+    },
+    {
+     "name": "RyVex Esports",
+     "short": "RyVex",
+     "logo": "",
+     "page": "RyVex Esports",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_OQ5WMDQbOg_0001",
    "ts": 1797156000,
    "bo": 3,
@@ -2499,35 +2499,6 @@
    "tourName": "EPL Masters IV: Play-In",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
-   "tier": 3,
-   "win": null
-  },
-  {
-   "id": "ID_tVIGsxoa0F_0003",
-   "ts": 1797156000,
-   "bo": 3,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "Execration",
-     "short": "XctN",
-     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
-     "page": "Execration",
-     "score": "",
-     "od": 7408845
-    },
-    {
-     "name": "RyVex Esports",
-     "short": "RyVex",
-     "logo": "",
-     "page": "RyVex Esports",
-     "score": ""
-    }
-   ],
-   "tour": "EPL/World Series/Southeast Asia/21",
-   "tourName": "EPL World SEA S21",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
    "tier": 3,
    "win": null
   },
