@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:47:34+00:00",
+ "updated": "2026-12-13T13:16:39+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2535,14 +2535,14 @@
    "id": "ID_OQ5WMDQbOg_0002",
    "ts": 1797166800,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Synapse",
      "short": "Synapse",
      "logo": "https://cdn.steamusercontent.com/ugc/14176785811446421230/E9FC96999431CDA69AD21FB9FF85FC022E8338BB/",
      "page": "Team Synapse",
-     "score": "",
+     "score": "0",
      "od": 10212329
     },
     {
@@ -2550,7 +2550,7 @@
      "short": "Legends",
      "logo": "",
      "page": "Legends Gaming",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
