@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:16:26+00:00",
+ "updated": "2026-12-13T12:23:47+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2455,7 +2455,7 @@
      "short": "ICxI",
      "logo": "",
      "page": "Inner Circle x Insanity",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "InterActive Philippines",
@@ -2477,7 +2477,7 @@
    "id": "ID_tVIGsxoa0F_0002",
    "ts": 1797156300,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Execration",
@@ -2492,19 +2492,19 @@
      "short": "RyVex",
      "logo": "",
      "page": "RyVex Esports",
-     "score": "0"
+     "score": "2"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_DrLS30Play_R04-M002",
-   "ts": 1797159600,
+   "ts": 1797159300,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -2513,7 +2513,7 @@
      "short": "Liquid",
      "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
      "page": "Team Liquid",
-     "score": "",
+     "score": "0",
      "od": 2163
     },
     {
@@ -2521,7 +2521,7 @@
      "short": "1w",
      "logo": "",
      "page": "1w Team",
-     "score": ""
+     "score": "1"
     }
    ],
    "tour": "DreamLeague/30",
