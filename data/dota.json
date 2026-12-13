@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:16:41+00:00",
+ "updated": "2026-12-13T15:41:56+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2510,17 +2510,17 @@
    "win": 1
   },
   {
-   "id": "ID_DrLS30Play_R04-M002",
+   "id": "1797159300-Team Liquid-1w Team",
    "ts": 1797159300,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Team Liquid",
      "short": "Liquid",
      "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
      "page": "Team Liquid",
-     "score": "1",
+     "score": "2",
      "od": 2163
     },
     {
@@ -2534,9 +2534,9 @@
    "tour": "DreamLeague/30",
    "tourName": "DreamLeague S30",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/ESL_Dota_2",
+   "stream": "",
    "tier": 1,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_OQ5WMDQbOg_0002",
@@ -2569,9 +2569,9 @@
   },
   {
    "id": "ID_DrLS30Play_R05-M001",
-   "ts": 1797174000,
+   "ts": 1797176700,
    "bo": 5,
-   "state": "live",
+   "state": "upcoming",
    "teams": [
     {
      "name": "Team Yandex",
@@ -2582,11 +2582,12 @@
      "od": 9823272
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "DreamLeague/30",
-     "score": ""
+     "name": "Team Liquid",
+     "short": "Liquid",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
+     "page": "Team Liquid",
+     "score": "",
+     "od": 2163
     }
    ],
    "tour": "DreamLeague/30",
@@ -3967,6 +3968,35 @@
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
    "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN3_0004",
+   "ts": 1797481800,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Indonesia",
+     "short": "IDN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
+     "page": "Indonesia",
+     "score": "",
+     "od": 8936382
+    },
+    {
+     "name": "Venezuela",
+     "short": "VEN",
+     "logo": "",
+     "page": "Venezuela",
+     "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
    "win": null
   }
  ],
