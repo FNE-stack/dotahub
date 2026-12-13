@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:19:56+00:00",
+ "updated": "2026-12-13T16:42:17+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2569,7 +2569,7 @@
   },
   {
    "id": "ID_DrLS30Play_R05-M001",
-   "ts": 1797176700,
+   "ts": 1797175800,
    "bo": 5,
    "state": "live",
    "teams": [
@@ -2578,7 +2578,7 @@
      "short": "Yandex",
      "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
      "page": "Team Yandex",
-     "score": "",
+     "score": "1",
      "od": 9823272
     },
     {
@@ -2586,7 +2586,7 @@
      "short": "Liquid",
      "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
      "page": "Team Liquid",
-     "score": "",
+     "score": "0",
      "od": 2163
     }
    ],
@@ -2599,7 +2599,7 @@
   },
   {
    "id": "ID_OQ5WMDQbOg_0003",
-   "ts": 1797177600,
+   "ts": 1797178200,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -2608,14 +2608,14 @@
      "short": "MODUS",
      "logo": "",
      "page": "MODUS",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "PuckChamp",
      "short": "PC",
      "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
      "page": "PuckChamp",
-     "score": "",
+     "score": "0",
      "od": 9594647
     }
    ],
