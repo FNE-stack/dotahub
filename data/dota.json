@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:17:21+00:00",
+ "updated": "2026-12-13T01:23:16+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3459,9 +3459,10 @@
     {
      "name": "Greece",
      "short": "GRC",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2434851666336573037/56775F3075FCAD586514FC28BD540C2A294B920F/",
      "page": "Greece",
-     "score": ""
+     "score": "",
+     "od": 9409263
     },
     {
      "name": "Iran",
@@ -3572,9 +3573,10 @@
     {
      "name": "Greece",
      "short": "GRC",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2434851666336573037/56775F3075FCAD586514FC28BD540C2A294B920F/",
      "page": "Greece",
-     "score": ""
+     "score": "",
+     "od": 9409263
     },
     {
      "name": "New Zealand",
