@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:18:30+00:00",
+ "updated": "2026-12-13T21:16:16+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2634,14 +2634,14 @@
    "id": "ID_OQ5WMDQbOg_0004",
    "ts": 1797188400,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Kalmychata",
      "short": "Kalm",
      "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
      "page": "Kalmychata",
-     "score": "1",
+     "score": "2",
      "od": 9850944
     },
     {
@@ -2655,9 +2655,9 @@
    "tour": "EPL/Masters/4/Play-In",
    "tourName": "EPL Masters IV: Play-In",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_tVIGsxoa0G_0001",
@@ -4034,6 +4034,35 @@
    "tourName": "IESF WEC 2026",
    "tourIcon": "",
    "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN3_0006",
+   "ts": 1797481800,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Mongolia",
+     "short": "MGL",
+     "logo": "",
+     "page": "Mongolia",
+     "score": ""
+    },
+    {
+     "name": "Kazakhstan",
+     "short": "KAZ",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/1675864183830585234/AF697455A1538465B35C265CFF2C2F8874EE12EB/",
+     "page": "Kazakhstan",
+     "score": "",
+     "od": 8195590
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
    "tier": 2,
    "win": null
   }
