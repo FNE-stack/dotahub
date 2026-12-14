@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:18:44+00:00",
+ "updated": "2026-12-14T10:42:44+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2656,63 +2656,63 @@
   },
   {
    "id": "ID_tVIGsxoa0G_0001",
-   "ts": 1797220800,
+   "ts": 1797221400,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Direborn Esports",
      "short": "Db",
      "logo": "",
      "page": "Direborn Esports",
-     "score": ""
+     "score": "2"
     },
     {
      "name": "Yangon Galacticos",
      "short": "YG",
      "logo": "",
      "page": "Yangon Galacticos",
-     "score": ""
+     "score": "1"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_tVIGsxoa0G_0002",
-   "ts": 1797231600,
+   "ts": 1797234300,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Team Nemesis Academy",
      "short": "Nem.A",
      "logo": "",
      "page": "Team Nemesis Academy",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "RyVex Esports",
      "short": "RyVex",
      "logo": "",
      "page": "RyVex Esports",
-     "score": ""
+     "score": "2"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_FiEX6qWyIA_0001",
-   "ts": 1797235200,
+   "ts": 1797236400,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -2721,14 +2721,14 @@
      "short": "Synapse",
      "logo": "",
      "page": "Team Synapse",
-     "score": ""
+     "score": "1"
     },
     {
      "name": "4Pirates",
      "short": "4Pirates",
      "logo": "",
      "page": "4Pirates",
-     "score": ""
+     "score": "1"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -2740,7 +2740,7 @@
   },
   {
    "id": "ID_eBRF4vOVHM_0001",
-   "ts": 1797242400,
+   "ts": 1797242700,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -2749,7 +2749,7 @@
      "short": "IAP",
      "logo": "https://steamusercontent-a.akamaihd.net/ugc/469813240175223130/ECEF2CE7A335DE8C62F99CE219E166A2F5C78493/",
      "page": "InterActive Philippines",
-     "score": "",
+     "score": "0",
      "od": 1648005
     },
     {
@@ -2757,7 +2757,7 @@
      "short": "RJohn",
      "logo": "",
      "page": "Red John",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -2769,24 +2769,23 @@
   },
   {
    "id": "ID_tVIGsxoa0G_0003",
-   "ts": 1797242400,
+   "ts": 1797242700,
    "bo": 3,
    "state": "live",
    "teams": [
     {
-     "name": "Execration",
-     "short": "XctN",
-     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
-     "page": "Execration",
-     "score": "",
-     "od": 7408845
+     "name": "RyVex Esports",
+     "short": "RyVex",
+     "logo": "",
+     "page": "RyVex Esports",
+     "score": "1"
     },
     {
      "name": "Su4 Gaming",
      "short": "Su4",
      "logo": "",
      "page": "Su4 Gaming",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
@@ -4087,6 +4086,62 @@
    "tourName": "IESF WEC 2026",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN4_0002",
+   "ts": 1797487200,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "New Zealand",
+     "short": "NZL",
+     "logo": "",
+     "page": "New Zealand",
+     "score": ""
+    },
+    {
+     "name": "Argentina",
+     "short": "ARG",
+     "logo": "",
+     "page": "Argentina",
+     "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN4_0003",
+   "ts": 1797487200,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Iran",
+     "short": "IRN",
+     "logo": "",
+     "page": "Iran",
+     "score": ""
+    },
+    {
+     "name": "South Africa",
+     "short": "ZAF",
+     "logo": "",
+     "page": "South Africa",
+     "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
    "tier": 2,
    "win": null
   }
