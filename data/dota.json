@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:43:23+00:00",
+ "updated": "2026-12-14T14:20:46+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2799,7 +2799,7 @@
    "id": "ID_FiEX6qWyIA_0002",
    "ts": 1797249000,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Level UP",
@@ -2814,15 +2814,15 @@
      "short": "4Pirates",
      "logo": "",
      "page": "4Pirates",
-     "score": "1"
+     "score": "2"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_eBRF4vOVHM_0002",
@@ -2855,23 +2855,23 @@
   },
   {
    "id": "ID_FiEX6qWyIA_0003",
-   "ts": 1797256800,
+   "ts": 1797257400,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Spirit Academy",
      "short": "Spirit.A",
      "logo": "",
      "page": "Team Spirit Academy",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "MODUS",
      "short": "MODUS",
      "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "",
+     "score": "0",
      "od": 7299465
     }
    ],
@@ -2879,35 +2879,6 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
-   "tier": 3,
-   "win": null
-  },
-  {
-   "id": "ID_eBRF4vOVHM_0003",
-   "ts": 1797264000,
-   "bo": 3,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "V",
-     "short": "V",
-     "logo": "",
-     "page": "V (team)",
-     "score": ""
-    },
-    {
-     "name": "IC x Insanity",
-     "short": "ICxI",
-     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
-     "page": "Inner Circle x Insanity",
-     "score": "",
-     "od": 10251974
-    }
-   ],
-   "tour": "EPL/Masters/4/Play-In",
-   "tourName": "EPL Masters IV: Play-In",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   },
@@ -2941,7 +2912,7 @@
    "win": null
   },
   {
-   "id": "ID_eBRF4vOVHM_0004",
+   "id": "ID_eBRF4vOVHM_0003",
    "ts": 1797274800,
    "bo": 3,
    "state": "upcoming",
@@ -3194,6 +3165,35 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_wzTeclezAQ_0003",
+   "ts": 1797350400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "V",
+     "short": "V",
+     "logo": "",
+     "page": "V (team)",
+     "score": ""
+    },
+    {
+     "name": "IC x Insanity",
+     "short": "ICxI",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "page": "Inner Circle x Insanity",
+     "score": "",
+     "od": 10251974
+    }
+   ],
+   "tour": "EPL/Masters/4/Play-In",
+   "tourName": "EPL Masters IV: Play-In",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   },
@@ -4228,6 +4228,34 @@
    "tourName": "IESF WEC 2026",
    "tourIcon": "",
    "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN4_0006",
+   "ts": 1797492600,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Iran",
+     "short": "IRN",
+     "logo": "",
+     "page": "Iran",
+     "score": ""
+    },
+    {
+     "name": "New Zealand",
+     "short": "NZL",
+     "logo": "",
+     "page": "New Zealand",
+     "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
    "tier": 2,
    "win": null
   }
