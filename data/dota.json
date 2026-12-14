@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:19:15+00:00",
+ "updated": "2026-12-14T13:20:10+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2135,7 +2135,7 @@
   },
   {
    "id": "ID_tVIGsxoa0E_0002",
-   "ts": 1797069900,
+   "ts": 1797069600,
    "bo": 3,
    "state": "done",
    "teams": [
@@ -2481,7 +2481,7 @@
   },
   {
    "id": "ID_tVIGsxoa0F_0002",
-   "ts": 1797156300,
+   "ts": 1797156000,
    "bo": 3,
    "state": "done",
    "teams": [
@@ -2656,7 +2656,7 @@
   },
   {
    "id": "ID_tVIGsxoa0G_0001",
-   "ts": 1797221400,
+   "ts": 1797220800,
    "bo": 3,
    "state": "done",
    "teams": [
@@ -2714,7 +2714,7 @@
    "id": "ID_FiEX6qWyIA_0001",
    "ts": 1797236400,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Team Synapse",
@@ -2728,28 +2728,28 @@
      "short": "4Pirates",
      "logo": "",
      "page": "4Pirates",
-     "score": "1"
+     "score": "2"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_eBRF4vOVHM_0001",
-   "ts": 1797242700,
+   "ts": 1797242400,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "InterActive Philippines",
      "short": "IAP",
      "logo": "https://steamusercontent-a.akamaihd.net/ugc/469813240175223130/ECEF2CE7A335DE8C62F99CE219E166A2F5C78493/",
      "page": "InterActive Philippines",
-     "score": "1",
+     "score": "2",
      "od": 1648005
     },
     {
@@ -2763,22 +2763,22 @@
    "tour": "EPL/Masters/4/Play-In",
    "tourName": "EPL Masters IV: Play-In",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_tVIGsxoa0G_0003",
-   "ts": 1797242700,
+   "ts": 1797242400,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "RyVex Esports",
      "short": "RyVex",
      "logo": "",
      "page": "RyVex Esports",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Su4 Gaming",
@@ -2791,13 +2791,13 @@
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_FiEX6qWyIA_0002",
-   "ts": 1797246000,
+   "ts": 1797249000,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -2806,7 +2806,7 @@
      "short": "LVLUP",
      "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
      "page": "Level UP",
-     "score": "",
+     "score": "0",
      "od": 9256405
     },
     {
@@ -2814,7 +2814,7 @@
      "short": "4Pirates",
      "logo": "",
      "page": "4Pirates",
-     "score": ""
+     "score": "1"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -2828,14 +2828,14 @@
    "id": "ID_eBRF4vOVHM_0002",
    "ts": 1797253200,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "PuckChamp",
      "short": "PC",
      "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
      "page": "PuckChamp",
-     "score": "",
+     "score": "0",
      "od": 9594647
     },
     {
@@ -2843,7 +2843,7 @@
      "short": "Legends",
      "logo": "",
      "page": "Legends Gaming",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -4129,6 +4129,92 @@
      "logo": "",
      "page": "Iran",
      "score": ""
+    },
+    {
+     "name": "South Africa",
+     "short": "ZAF",
+     "logo": "",
+     "page": "South Africa",
+     "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0J_0002",
+   "ts": 1797490800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Cloud Rising",
+     "short": "CR",
+     "logo": "",
+     "page": "Cloud Rising",
+     "score": ""
+    },
+    {
+     "name": "Direborn Esports",
+     "short": "Db",
+     "logo": "",
+     "page": "Direborn Esports",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN4_0004",
+   "ts": 1797492600,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Greece",
+     "short": "GRC",
+     "logo": "https://cdn.steamusercontent.com/ugc/2434851666336573037/56775F3075FCAD586514FC28BD540C2A294B920F/",
+     "page": "Greece",
+     "score": "",
+     "od": 9409263
+    },
+    {
+     "name": "Argentina",
+     "short": "ARG",
+     "logo": "",
+     "page": "Argentina",
+     "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN4_0005",
+   "ts": 1797492600,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Belarus",
+     "short": "BLR",
+     "logo": "https://cdn.steamusercontent.com/ugc/2050860821377863997/BAE16F709F0AE46642FAD3366C78FD92FD2FD741/",
+     "page": "Belarus",
+     "score": "",
+     "od": 8668460
     },
     {
      "name": "South Africa",
