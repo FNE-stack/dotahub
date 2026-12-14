@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:41:58+00:00",
+ "updated": "2026-12-14T17:16:39+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2828,7 +2828,7 @@
    "id": "ID_eBRF4vOVHM_0002",
    "ts": 1797254100,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "PuckChamp",
@@ -2843,15 +2843,15 @@
      "short": "Legends",
      "logo": "",
      "page": "Legends Gaming",
-     "score": "1"
+     "score": "2"
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
    "tourName": "EPL Masters IV: Play-In",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_FiEX6qWyIA_0003",
@@ -2886,21 +2886,21 @@
    "id": "ID_FiEX6qWyIA_0004",
    "ts": 1797267600,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "7Hope eSports",
      "short": "7Hope",
      "logo": "",
      "page": "7Hope eSports",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Level UP",
      "short": "LVLUP",
      "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
      "page": "Level UP",
-     "score": "",
+     "score": "0",
      "od": 9256405
     }
    ],
@@ -4284,6 +4284,34 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_7yTGuiOo3B_0001",
+   "ts": 1797501600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "1win Streamers League/4",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
    "tier": 3,
    "win": null
   }
