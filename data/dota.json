@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:17:41+00:00",
+ "updated": "2026-12-14T20:41:33+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3003,20 +3003,18 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "MODUS",
-     "short": "MODUS",
-     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
-     "page": "MODUS",
-     "score": "",
-     "od": 7299465
+     "name": "7Hope eSports",
+     "short": "7Hope",
+     "logo": "",
+     "page": "7Hope eSports",
+     "score": ""
     },
     {
-     "name": "Level UP",
-     "short": "LVLUP",
-     "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
-     "page": "Level UP",
-     "score": "",
-     "od": 9256405
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "",
+     "page": "Legends Gaming",
+     "score": ""
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -3090,18 +3088,20 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "7Hope eSports",
-     "short": "7Hope",
-     "logo": "",
-     "page": "7Hope eSports",
-     "score": ""
+     "name": "MODUS",
+     "short": "MODUS",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
+     "page": "MODUS",
+     "score": "",
+     "od": 7299465
     },
     {
-     "name": "Legends Gaming",
-     "short": "Legends",
-     "logo": "",
-     "page": "Legends Gaming",
-     "score": ""
+     "name": "Level UP",
+     "short": "LVLUP",
+     "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
+     "page": "Level UP",
+     "score": "",
+     "od": 9256405
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
