@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:42:43+00:00",
+ "updated": "2026-12-15T16:20:21+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3149,7 +3149,7 @@
    "id": "ID_wzTeclezAQ_0002",
    "ts": 1797350400,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "V",
