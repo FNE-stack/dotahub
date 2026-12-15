@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:14:56+00:00",
+ "updated": "2026-12-15T19:42:23+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3150,14 +3150,14 @@
    "id": "ID_FiEX6qWyIB_0004",
    "ts": 1797354000,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Team Spirit Academy",
      "short": "Spirit.A",
      "logo": "",
      "page": "Team Spirit Academy",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Level UP",
@@ -3171,9 +3171,9 @@
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_wzTeclezAQ_0003",
@@ -3186,14 +3186,14 @@
      "short": "RJohn",
      "logo": "",
      "page": "Red John",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "V",
      "short": "V",
      "logo": "",
      "page": "V (team)",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -4662,6 +4662,35 @@
    "tourName": "IESF WEC 2026",
    "tourIcon": "",
    "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN6_0003",
+   "ts": 1797568200,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "New Zealand",
+     "short": "NZL",
+     "logo": "",
+     "page": "New Zealand",
+     "score": ""
+    },
+    {
+     "name": "Belarus",
+     "short": "BLR",
+     "logo": "https://cdn.steamusercontent.com/ugc/2050860821377863997/BAE16F709F0AE46642FAD3366C78FD92FD2FD741/",
+     "page": "Belarus",
+     "score": "",
+     "od": 8668460
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
    "tier": 2,
    "win": null
   }
