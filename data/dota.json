@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:22:51+00:00",
+ "updated": "2026-12-15T09:20:20+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2942,63 +2942,63 @@
   },
   {
    "id": "ID_tVIGsxoa0H_0001",
-   "ts": 1797307200,
+   "ts": 1797307500,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Su4 Gaming",
      "short": "Su4",
      "logo": "",
      "page": "Su4 Gaming",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Resp Gaming",
      "short": "Resp",
      "logo": "",
      "page": "Resp Gaming",
-     "score": ""
+     "score": "2"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_tVIGsxoa0H_0002",
    "ts": 1797318000,
-   "bo": 3,
-   "state": "live",
+   "bo": null,
+   "state": "done",
    "teams": [
     {
      "name": "RyVex Esports",
      "short": "RyVex",
      "logo": "",
      "page": "RyVex Esports",
-     "score": ""
+     "score": "FF"
     },
     {
      "name": "Direborn Esports",
      "short": "Db",
      "logo": "",
      "page": "Direborn Esports",
-     "score": ""
+     "score": "W"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
    "win": null
   },
   {
    "id": "ID_FiEX6qWyIB_0001",
-   "ts": 1797321600,
+   "ts": 1797322200,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -3007,14 +3007,14 @@
      "short": "7Hope",
      "logo": "",
      "page": "7Hope eSports",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Legends Gaming",
      "short": "Legends",
      "logo": "",
      "page": "Legends Gaming",
-     "score": ""
+     "score": "1"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -3857,6 +3857,35 @@
    "win": null
   },
   {
+   "id": "ID_HDKTo2IgrD_R01-M001",
+   "ts": 1797451200,
+   "bo": 5,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Bolivia",
+     "short": "BOL",
+     "logo": "",
+     "page": "Bolivia (El Clásico stack)",
+     "score": ""
+    },
+    {
+     "name": "Peru",
+     "short": "PER",
+     "logo": "https://cdn.steamusercontent.com/ugc/10976329918721107017/77707BDD58E2B2C3C34D66940EF3E3EF1249F0E2/",
+     "page": "Peru (El Clásico stack)",
+     "score": "",
+     "od": 9885130
+    }
+   ],
+   "tour": "1xBet/El Clásico",
+   "tourName": "El Clásico",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_ZxdfK8IxN3_0001",
    "ts": 1797476400,
    "bo": 1,
@@ -4372,6 +4401,34 @@
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
    "tier": 3,
    "win": null
+  },
+  {
+   "id": "ID_7yTGuiOo3B_0002",
+   "ts": 1797512400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "1win Streamers League/4",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "tier": 3,
+   "win": null
   }
  ],
  "tournaments": {
@@ -4455,6 +4512,15 @@
    "end": "2026-12-29",
    "prize": 20000,
    "main": "NarodCast/CIS Battle/5"
+  },
+  "1xBet/El Clásico": {
+   "tier": 3,
+   "type": "ShowMatch",
+   "name": "El Clásico",
+   "start": "",
+   "end": "",
+   "prize": 3000,
+   "main": "1xBet/El Clásico"
   }
  },
  "transfers": [
