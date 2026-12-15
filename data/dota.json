@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:17:07+00:00",
+ "updated": "2026-12-15T22:41:58+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3663,6 +3663,35 @@
    "win": null
   },
   {
+   "id": "ID_BqrmfNQy6A_0001",
+   "ts": 1797415200,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "HULIGANI",
+     "short": "HULI",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
+     "page": "HULIGANI",
+     "score": "",
+     "od": 10149530
+    },
+    {
+     "name": "Team Synapse",
+     "short": "Synapse",
+     "logo": "",
+     "page": "Team Synapse",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_FiEX6qWyIC_0002",
    "ts": 1797418800,
    "bo": 3,
@@ -3749,6 +3778,35 @@
    "win": null
   },
   {
+   "id": "ID_BqrmfNQy6A_0002",
+   "ts": 1797426000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Team Synapse",
+     "short": "Synapse",
+     "logo": "",
+     "page": "Team Synapse",
+     "score": ""
+    },
+    {
+     "name": "CyberHero",
+     "short": "CHero",
+     "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
+     "page": "CyberHero",
+     "score": "",
+     "od": 10282069
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_7yTGuiOo3A_0003",
    "ts": 1797436800,
    "bo": 3,
@@ -3777,6 +3835,34 @@
    "win": null
   },
   {
+   "id": "ID_BqrmfNQy6A_0003",
+   "ts": 1797436800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "CasinOK",
+     "short": "COK",
+     "logo": "",
+     "page": "CasinOK",
+     "score": ""
+    },
+    {
+     "name": "Team Lynx",
+     "short": "Lynx",
+     "logo": "",
+     "page": "Team Lynx",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_FiEX6qWyIC_0003",
    "ts": 1797440400,
    "bo": 3,
@@ -3801,6 +3887,35 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6A_0004",
+   "ts": 1797447600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Dawn Bulls",
+     "short": "Bulls",
+     "logo": "",
+     "page": "Dawn Bulls",
+     "score": ""
+    },
+    {
+     "name": "MODUS",
+     "short": "MODUS",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
+     "page": "MODUS",
+     "score": "",
+     "od": 7299465
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   },
@@ -4293,6 +4408,36 @@
    "win": null
   },
   {
+   "id": "ID_BqrmfNQy6B_0001",
+   "ts": 1797501600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Kalmychata",
+     "short": "Kalm",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
+     "page": "Kalmychata",
+     "score": "",
+     "od": 9850944
+    },
+    {
+     "name": "IC x Insanity",
+     "short": "ICxI",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "page": "Inner Circle x Insanity",
+     "score": "",
+     "od": 10251974
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_7yTGuiOo3B_0001",
    "ts": 1797505200,
    "bo": 3,
@@ -4347,6 +4492,36 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6B_0002",
+   "ts": 1797512400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
+     "page": "Zero Tenacity",
+     "score": "",
+     "od": 9600141
+    },
+    {
+     "name": "CyberHero",
+     "short": "CHero",
+     "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
+     "page": "CyberHero",
+     "score": "",
+     "od": 10282069
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   },
@@ -4437,6 +4612,36 @@
    "win": null
   },
   {
+   "id": "ID_BqrmfNQy6B_0003",
+   "ts": 1797523200,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "HULIGANI",
+     "short": "HULI",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
+     "page": "HULIGANI",
+     "score": "",
+     "od": 10149530
+    },
+    {
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
+     "page": "Zero Tenacity",
+     "score": "",
+     "od": 9600141
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_7yTGuiOo3B_0003",
    "ts": 1797526800,
    "bo": 3,
@@ -4490,6 +4695,35 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6B_0004",
+   "ts": 1797534000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Dawn Bulls",
+     "short": "Bulls",
+     "logo": "",
+     "page": "Dawn Bulls",
+     "score": ""
+    },
+    {
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
+     "score": "",
+     "od": 2576071
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   },
@@ -4813,6 +5047,15 @@
    "end": "",
    "prize": 3000,
    "main": "1xBet/El Clásico"
+  },
+  "EPL/Masters/4": {
+   "tier": 3,
+   "type": "",
+   "name": "EPL Masters IV",
+   "start": "2026-12-16",
+   "end": "2026-12-28",
+   "prize": 100000,
+   "main": "EPL/Masters/4"
   }
  },
  "transfers": [
