@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:25:14+00:00",
+ "updated": "2026-12-15T14:18:53+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3090,14 +3090,14 @@
    "id": "ID_FiEX6qWyIB_0002",
    "ts": 1797335100,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "MODUS",
      "short": "MODUS",
      "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "0",
+     "score": "2",
      "od": 7299465
     },
     {
@@ -3112,22 +3112,22 @@
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_FiEX6qWyIB_0003",
-   "ts": 1797343200,
+   "ts": 1797343500,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "MODUS",
      "short": "MODUS",
      "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "",
+     "score": "0",
      "od": 7299465
     },
     {
@@ -3135,7 +3135,7 @@
      "short": "4Pirates",
      "logo": "",
      "page": "4Pirates",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -4488,6 +4488,35 @@
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyID_0004",
+   "ts": 1797526800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
+     "page": "Zero Tenacity",
+     "score": "",
+     "od": 9600141
+    },
+    {
+     "name": "Monaspa",
+     "short": "Mnsp",
+     "logo": "",
+     "page": "Monaspa",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
    "tier": 3,
    "win": null
   }
