@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:16:36+00:00",
+ "updated": "2026-12-15T22:17:07+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3179,14 +3179,14 @@
    "id": "ID_wzTeclezAQ_0003",
    "ts": 1797361200,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Red John",
      "short": "RJohn",
      "logo": "",
      "page": "Red John",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "V",
@@ -3199,9 +3199,9 @@
    "tour": "EPL/Masters/4/Play-In",
    "tourName": "EPL Masters IV: Play-In",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_ZxdfK8IxN1_0001",
@@ -4685,6 +4685,34 @@
      "page": "Belarus",
      "score": "",
      "od": 8668460
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_P8FRGMLpXr_R01-M001",
+   "ts": 1797573600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "",
+     "logo": "",
+     "page": "IESF World Championship/2026",
+     "score": ""
     }
    ],
    "tour": "IESF World Championship/2026",
