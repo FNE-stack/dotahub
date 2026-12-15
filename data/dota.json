@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:21:15+00:00",
+ "updated": "2026-12-15T19:14:56+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3179,7 +3179,7 @@
    "id": "ID_wzTeclezAQ_0003",
    "ts": 1797361200,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Red John",
@@ -4265,34 +4265,6 @@
    "win": null
   },
   {
-   "id": "ID_7yTGuiOo3B_0001",
-   "ts": 1797501600,
-   "bo": 3,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
-    },
-    {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "1win Streamers League/4",
-     "score": ""
-    }
-   ],
-   "tour": "1win Streamers League/4",
-   "tourName": "1w Streamers League 4",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_tVIGsxoa0J_0003",
    "ts": 1797501600,
    "bo": 3,
@@ -4317,6 +4289,34 @@
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_7yTGuiOo3B_0001",
+   "ts": 1797505200,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Stariy_Bog Team",
+     "short": "Stariy",
+     "logo": "",
+     "page": "Stariy Bog Team (1win Streamers League)",
+     "score": ""
+    },
+    {
+     "name": "gpk Team",
+     "short": "gpk",
+     "logo": "",
+     "page": "Gpk Team (1win Streamers League)",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
    "tier": 3,
    "win": null
   },
@@ -4352,57 +4352,31 @@
   },
   {
    "id": "ID_7yTGuiOo3B_0002",
-   "ts": 1797512400,
+   "ts": 1797516000,
    "bo": 3,
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "TORONTOTOKYO Team",
+     "short": "TTT",
+     "logo": "https://cdn.steamusercontent.com/ugc/1648847174929751890/BB6E7F83CDDE9762E8B6656E98E4BFFFD734EAFC/",
+     "page": "TORONTOTOKYO Team (1win Streamers League)",
+     "score": "",
+     "od": 8261242
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "1win Streamers League/4",
-     "score": ""
+     "name": "Gorgc Team",
+     "short": "Gorgc",
+     "logo": "https://cdn.steamusercontent.com/ugc/10626067714099292808/074B90698AC5456BD96909099C4A4762C729C8D8/",
+     "page": "Gorgc Team (1win Streamers League)",
+     "score": "",
+     "od": 10185617
     }
    ],
    "tour": "1win Streamers League/4",
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
-   "tier": 3,
-   "win": null
-  },
-  {
-   "id": "ID_7yTGuiOo3B_0003",
-   "ts": 1797512400,
-   "bo": 3,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
-    },
-    {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "1win Streamers League/4",
-     "score": ""
-    }
-   ],
-   "tour": "1win Streamers League/4",
-   "tourName": "1w Streamers League 4",
-   "tourIcon": "",
-   "stream": "",
    "tier": 3,
    "win": null
   },
@@ -4459,6 +4433,34 @@
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_7yTGuiOo3B_0003",
+   "ts": 1797526800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Avice Team",
+     "short": "Avice",
+     "logo": "",
+     "page": "Avice Team (1win Streamers League)",
+     "score": ""
+    },
+    {
+     "name": "lizok ssk Team",
+     "short": "lizok",
+     "logo": "",
+     "page": "Lizok ssk Team (1win Streamers League)",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "",
    "tier": 3,
    "win": null
   },
@@ -4625,6 +4627,34 @@
      "short": "ZAF",
      "logo": "",
      "page": "South Africa",
+     "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN6_0002",
+   "ts": 1797568200,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Iran",
+     "short": "IRN",
+     "logo": "",
+     "page": "Iran",
+     "score": ""
+    },
+    {
+     "name": "Argentina",
+     "short": "ARG",
+     "logo": "",
+     "page": "Argentina",
      "score": ""
     }
    ],
