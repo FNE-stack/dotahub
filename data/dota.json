@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:20:21+00:00",
+ "updated": "2026-12-15T16:44:11+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3029,36 +3029,8 @@
    "win": 1
   },
   {
-   "id": "ID_tVIGsxoa0H_0003",
-   "ts": 1797328800,
-   "bo": 3,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Yangon Galacticos",
-     "short": "YG",
-     "logo": "",
-     "page": "Yangon Galacticos",
-     "score": ""
-    },
-    {
-     "name": "Team Nemesis Academy",
-     "short": "Nem.A",
-     "logo": "",
-     "page": "Team Nemesis Academy",
-     "score": ""
-    }
-   ],
-   "tour": "EPL/World Series/Southeast Asia/21",
-   "tourName": "EPL World SEA S21",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_wzTeclezAQ_0001",
-   "ts": 1797329100,
+   "ts": 1797328800,
    "bo": 3,
    "state": "done",
    "teams": [
@@ -3120,14 +3092,14 @@
    "id": "ID_FiEX6qWyIB_0003",
    "ts": 1797343200,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "MODUS",
      "short": "MODUS",
      "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "1",
+     "score": "2",
      "od": 7299465
     },
     {
@@ -3141,13 +3113,13 @@
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_wzTeclezAQ_0002",
-   "ts": 1797350400,
+   "ts": 1797351900,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -3156,14 +3128,14 @@
      "short": "V",
      "logo": "",
      "page": "V (team)",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "IC x Insanity",
      "short": "ICxI",
      "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
      "page": "Inner Circle x Insanity",
-     "score": "",
+     "score": "0",
      "od": 10251974
     }
    ],
@@ -3777,36 +3749,6 @@
    "win": null
   },
   {
-   "id": "ID_FiEX6qWyIC_0003",
-   "ts": 1797429600,
-   "bo": 3,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "Yellow Submarine",
-     "short": "YeS",
-     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
-     "page": "Yellow Submarine",
-     "score": "",
-     "od": 2576071
-    },
-    {
-     "name": "Level UP",
-     "short": "LVLUP",
-     "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
-     "page": "Level UP",
-     "score": "",
-     "od": 9256405
-    }
-   ],
-   "tour": "NarodCast/CIS Battle/5",
-   "tourName": "CIS Battle 5",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_7yTGuiOo3A_0003",
    "ts": 1797436800,
    "bo": 3,
@@ -3835,7 +3777,7 @@
    "win": null
   },
   {
-   "id": "ID_FiEX6qWyIC_0004",
+   "id": "ID_FiEX6qWyIC_0003",
    "ts": 1797440400,
    "bo": 3,
    "state": "upcoming",
@@ -4577,6 +4519,92 @@
    "stream": "",
    "tier": 2,
    "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN5_0002",
+   "ts": 1797562800,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Mongolia",
+     "short": "MGL",
+     "logo": "",
+     "page": "Mongolia",
+     "score": ""
+    },
+    {
+     "name": "Venezuela",
+     "short": "VEN",
+     "logo": "",
+     "page": "Venezuela",
+     "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_ZxdfK8IxN5_0003",
+   "ts": 1797562800,
+   "bo": 1,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Kazakhstan",
+     "short": "KAZ",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/1675864183830585234/AF697455A1538465B35C265CFF2C2F8874EE12EB/",
+     "page": "Kazakhstan",
+     "score": "",
+     "od": 8195590
+    },
+    {
+     "name": "North Macedonia",
+     "short": "MKD",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/2510275718584745129/3663E6EA51B0F86201DD4CF9A59062C59577FCFA/",
+     "page": "North Macedonia",
+     "score": "",
+     "od": 9162109
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0K_0001",
+   "ts": 1797566400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Cloud Rising",
+     "short": "CR",
+     "logo": "",
+     "page": "Cloud Rising",
+     "score": ""
+    },
+    {
+     "name": "Su4 Gaming",
+     "short": "Su4",
+     "logo": "",
+     "page": "Su4 Gaming",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
   }
  ],
  "tournaments": {
@@ -4672,6 +4700,26 @@
   }
  },
  "transfers": [
+  {
+   "date": "2026-12-15",
+   "players": [
+    "WinteR"
+   ],
+   "flags": [
+    "Malaysia"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Team Nemesis Academy",
+    "logo": "",
+    "note": "Coach"
+   },
+   "ref": "https://x.com/nmss_gg/status/2132792800479719821"
+  },
   {
    "date": "2026-12-02",
    "players": [
@@ -5760,27 +5808,6 @@
     "note": ""
    },
    "ref": "https://t.me/lvlupggwp/1659"
-  },
-  {
-   "date": "2026-10-01",
-   "players": [
-    "Frank-"
-   ],
-   "flags": [
-    "Russia"
-   ],
-   "from": {
-    "name": "",
-    "logo": "",
-    "note": ""
-   },
-   "to": {
-    "name": "CyberHero",
-    "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
-    "note": "Manager",
-    "od": 10282069
-   },
-   "ref": "https://t.me/cyberherodota/3"
   }
  ],
  "news": [
