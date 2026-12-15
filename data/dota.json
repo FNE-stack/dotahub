@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:44:11+00:00",
+ "updated": "2026-12-15T17:15:46+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3150,7 +3150,7 @@
    "id": "ID_FiEX6qWyIB_0004",
    "ts": 1797354000,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Spirit Academy",
