@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:40:25+00:00",
+ "updated": "2026-12-16T18:39:46+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3821,7 +3821,7 @@
      "short": "4Pirates",
      "logo": "",
      "page": "4Pirates",
-     "score": "0"
+     "score": "1"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -3838,18 +3838,18 @@
    "state": "live",
    "teams": [
     {
-     "name": "CasinOK",
-     "short": "COK",
+     "name": "Team Synapse",
+     "short": "Synapse",
      "logo": "",
-     "page": "CasinOK",
-     "score": ""
+     "page": "Team Synapse",
+     "score": "0"
     },
     {
      "name": "Team Lynx",
      "short": "Lynx",
      "logo": "",
      "page": "Team Lynx",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/Masters/4",
@@ -5288,6 +5288,36 @@
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6C_0003",
+   "ts": 1797609600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "CyberHero",
+     "short": "CHero",
+     "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
+     "page": "CyberHero",
+     "score": "",
+     "od": 10282069
+    },
+    {
+     "name": "HULIGANI",
+     "short": "HULI",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
+     "page": "HULIGANI",
+     "score": "",
+     "od": 10149530
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   }
