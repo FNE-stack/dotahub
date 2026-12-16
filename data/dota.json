@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:14:04+00:00",
+ "updated": "2026-12-16T11:39:48+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3467,7 +3467,7 @@
    "id": "ID_tVIGsxoa0I_0002",
    "ts": 1797405900,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Yangon Galacticos",
@@ -3481,15 +3481,15 @@
      "short": "CR",
      "logo": "",
      "page": "Cloud Rising",
-     "score": "1"
+     "score": "2"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_ZxdfK8IxN2_0001",
@@ -3665,7 +3665,7 @@
    "id": "ID_tVIGsxoa0I_0003",
    "ts": 1797420600,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Su4 Gaming",
@@ -5115,6 +5115,35 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0K_0003",
+   "ts": 1797588000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Direborn Esports",
+     "short": "Db",
+     "logo": "",
+     "page": "Direborn Esports",
+     "score": ""
+    },
+    {
+     "name": "Execration",
+     "short": "XctN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
+     "page": "Execration",
+     "score": "",
+     "od": 7408845
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
    "tier": 3,
    "win": null
   }
