@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:39:33+00:00",
+ "updated": "2026-12-16T20:15:14+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3787,7 +3787,7 @@
    "id": "ID_FiEX6qWyIC_0003",
    "ts": 1797440400,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "7Hope eSports",
@@ -3801,15 +3801,15 @@
      "short": "4Pirates",
      "logo": "",
      "page": "4Pirates",
-     "score": "1"
+     "score": "2"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_BqrmfNQy6A_0002",
@@ -3873,7 +3873,7 @@
    "id": "ID_HDKTo2IgrD_R01-M001",
    "ts": 1797451200,
    "bo": 5,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Bolivia",
@@ -5385,6 +5385,34 @@
    "tourName": "IESF WEC 2026",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_P8FRGMLpXr_R02-M002",
+   "ts": 1797649200,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "IESF World Championship/2026",
+     "score": ""
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
    "tier": 2,
    "win": null
   }
