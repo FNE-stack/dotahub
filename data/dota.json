@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:40:19+00:00",
+ "updated": "2026-12-16T21:39:50+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3871,7 +3871,7 @@
      "short": "BOL",
      "logo": "",
      "page": "Bolivia (El Clásico stack)",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "Peru",
@@ -3885,7 +3885,7 @@
    "tour": "1xBet/El Clásico",
    "tourName": "El Clásico",
    "tourIcon": "",
-   "stream": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/Giulio",
    "tier": 3,
    "win": null
   },
