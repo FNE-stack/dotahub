@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:15:54+00:00",
+ "updated": "2026-12-16T04:15:29+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3294,7 +3294,7 @@
    "id": "ID_tVIGsxoa0I_0001",
    "ts": 1797393600,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Execration",
