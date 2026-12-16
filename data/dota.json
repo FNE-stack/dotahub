@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:39:55+00:00",
+ "updated": "2026-12-16T23:40:15+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4072,14 +4072,14 @@
    "id": "ID_HDKTo2IgrD_R01-M001",
    "ts": 1797451200,
    "bo": 5,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Bolivia",
      "short": "BOL",
      "logo": "",
      "page": "Bolivia (El Clásico stack)",
-     "score": "2"
+     "score": "3"
     },
     {
      "name": "Peru",
@@ -4093,9 +4093,9 @@
    "tour": "1xBet/El Clásico",
    "tourName": "El Clásico",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/Giulio",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_ZxdfK8IxN3_0001",
@@ -5642,6 +5642,35 @@
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
    "tier": 3,
    "win": null
+  },
+  {
+   "id": "ID_aX67uG1Y8r_R01-M001",
+   "ts": 1797656400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Xtreme Gaming",
+     "short": "XG",
+     "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
+     "page": "Xtreme Gaming",
+     "score": "",
+     "od": 8261500
+    },
+    {
+     "name": "Yakult Brothers.QuestionMark",
+     "short": "YB.QM",
+     "logo": "",
+     "page": "Yakult Brothers.QuestionMark",
+     "score": ""
+    }
+   ],
+   "tour": "ESL/Challenger China/4",
+   "tourName": "ESL Challenger CN S4",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
   }
  ],
  "tournaments": {
@@ -5752,6 +5781,15 @@
    "end": "2026-12-16",
    "prize": 20000,
    "main": "Esports Pro Circuit/4"
+  },
+  "ESL/Challenger China/4": {
+   "tier": 2,
+   "type": "",
+   "name": "ESL Challenger China Season 4",
+   "start": "2026-12-19",
+   "end": "2026-12-27",
+   "prize": 150000,
+   "main": "ESL/Challenger China/4"
   }
  },
  "transfers": [
