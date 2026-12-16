@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:41:58+00:00",
+ "updated": "2026-12-16T00:34:36+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4451,11 +4451,12 @@
      "score": ""
     },
     {
-     "name": "gpk Team",
-     "short": "gpk",
-     "logo": "",
-     "page": "Gpk Team (1win Streamers League)",
-     "score": ""
+     "name": "TORONTOTOKYO Team",
+     "short": "TTT",
+     "logo": "https://cdn.steamusercontent.com/ugc/1648847174929751890/BB6E7F83CDDE9762E8B6656E98E4BFFFD734EAFC/",
+     "page": "TORONTOTOKYO Team (1win Streamers League)",
+     "score": "",
+     "od": 8261242
     }
    ],
    "tour": "1win Streamers League/4",
@@ -4532,12 +4533,11 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TORONTOTOKYO Team",
-     "short": "TTT",
-     "logo": "https://cdn.steamusercontent.com/ugc/1648847174929751890/BB6E7F83CDDE9762E8B6656E98E4BFFFD734EAFC/",
-     "page": "TORONTOTOKYO Team (1win Streamers League)",
-     "score": "",
-     "od": 8261242
+     "name": "gpk Team",
+     "short": "gpk",
+     "logo": "",
+     "page": "Gpk Team (1win Streamers League)",
+     "score": ""
     },
     {
      "name": "Gorgc Team",
