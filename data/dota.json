@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:39:48+00:00",
+ "updated": "2026-12-16T10:14:08+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3474,7 +3474,7 @@
      "short": "YG",
      "logo": "",
      "page": "Yangon Galacticos",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "Cloud Rising",
@@ -3558,43 +3558,14 @@
      "short": "GRC",
      "logo": "",
      "page": "Greece",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "New Zealand",
      "short": "NZL",
      "logo": "",
      "page": "New Zealand",
-     "score": ""
-    }
-   ],
-   "tour": "IESF World Championship/2026",
-   "tourName": "IESF WEC 2026",
-   "tourIcon": "",
-   "stream": "",
-   "tier": 2,
-   "win": null
-  },
-  {
-   "id": "ID_ZxdfK8IxN2_0005",
-   "ts": 1797413400,
-   "bo": 1,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Iran",
-     "short": "IRN",
-     "logo": "",
-     "page": "Iran",
-     "score": ""
-    },
-    {
-     "name": "Belarus",
-     "short": "BLR",
-     "logo": "https://cdn.steamusercontent.com/ugc/2050860821377863997/BAE16F709F0AE46642FAD3366C78FD92FD2FD741/",
-     "page": "Belarus",
-     "score": "",
-     "od": 8668460
+     "score": "0"
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -3615,14 +3586,14 @@
      "short": "ARG",
      "logo": "",
      "page": "Argentina",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "South Africa",
      "short": "ZAF",
      "logo": "",
      "page": "South Africa",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -3633,24 +3604,53 @@
    "win": null
   },
   {
+   "id": "ID_ZxdfK8IxN2_0005",
+   "ts": 1797414000,
+   "bo": 1,
+   "state": "live",
+   "teams": [
+    {
+     "name": "Iran",
+     "short": "IRN",
+     "logo": "",
+     "page": "Iran",
+     "score": "0"
+    },
+    {
+     "name": "Belarus",
+     "short": "BLR",
+     "logo": "https://cdn.steamusercontent.com/ugc/2050860821377863997/BAE16F709F0AE46642FAD3366C78FD92FD2FD741/",
+     "page": "Belarus",
+     "score": "0",
+     "od": 8668460
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
    "id": "ID_tVIGsxoa0I_0003",
    "ts": 1797415200,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Su4 Gaming",
      "short": "Su4",
      "logo": "",
      "page": "Su4 Gaming",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Team Nemesis Academy",
      "short": "Nem.A",
      "logo": "",
      "page": "Team Nemesis Academy",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
@@ -3664,7 +3664,7 @@
    "id": "ID_BqrmfNQy6A_0001",
    "ts": 1797415200,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "HULIGANI",
