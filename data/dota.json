@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:39:48+00:00",
+ "updated": "2026-12-16T13:14:35+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3693,7 +3693,7 @@
    "id": "ID_BqrmfNQy6A_0001",
    "ts": 1797426000,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Synapse",
@@ -3722,7 +3722,7 @@
    "id": "ID_7yTGuiOo3A_0001",
    "ts": 1797426000,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Stray Team",
