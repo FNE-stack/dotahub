@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:14:35+00:00",
+ "updated": "2026-12-16T13:40:17+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3729,21 +3729,21 @@
      "short": "Stray",
      "logo": "",
      "page": "Stray Team (1win Streamers League)",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "zxcursed Team",
      "short": "zxc",
      "logo": "https://cdn.steamusercontent.com/ugc/1770446860584614386/A581A2A95F6160B9CF9FF22BDF956875FDFAC2CA/",
      "page": "Zxcursed Team (1win Streamers League)",
-     "score": "",
+     "score": "0",
      "od": 8300351
     }
    ],
    "tour": "1win Streamers League/4",
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
    "tier": 3,
    "win": null
   },
@@ -4429,7 +4429,7 @@
    "tour": "1win Streamers League/4",
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
    "tier": 3,
    "win": null
   },
@@ -4518,7 +4518,7 @@
    "tour": "1win Streamers League/4",
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
    "tier": 3,
    "win": null
   },
@@ -5086,7 +5086,7 @@
    "tour": "1win Streamers League/4",
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
    "tier": 3,
    "win": null
   },
