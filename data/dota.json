@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:12:35+00:00",
+ "updated": "2026-12-16T22:39:55+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -2667,6 +2667,34 @@
    "win": 0
   },
   {
+   "id": "ID_3WbF5lYIEZ_R01-M001",
+   "ts": 1797191400,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Team Synapse",
+     "short": "Synapse",
+     "logo": "",
+     "page": "Team Synapse",
+     "score": "2"
+    },
+    {
+     "name": "Amaru Gaming",
+     "short": "Amaru",
+     "logo": "",
+     "page": "Amaru Gaming",
+     "score": "0"
+    }
+   ],
+   "tour": "Esports Pro Circuit/4",
+   "tourName": "EPC Season 4",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 0
+  },
+  {
    "id": "ID_tVIGsxoa0G_0001",
    "ts": 1797220800,
    "bo": 3,
@@ -2837,6 +2865,34 @@
    "win": 1
   },
   {
+   "id": "ID_3WbF5lYIEZ_R01-M002",
+   "ts": 1797250200,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "4ikibamboni",
+     "short": "4iki",
+     "logo": "",
+     "page": "4ikibamboni",
+     "score": "2"
+    },
+    {
+     "name": "old blood",
+     "short": "oblood",
+     "logo": "",
+     "page": "Old blood",
+     "score": "0"
+    }
+   ],
+   "tour": "Esports Pro Circuit/4",
+   "tourName": "EPC Season 4",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 0
+  },
+  {
    "id": "ID_eBRF4vOVHM_0002",
    "ts": 1797254100,
    "bo": 3,
@@ -2895,6 +2951,34 @@
    "win": 1
   },
   {
+   "id": "ID_3WbF5lYIEZ_R02-M003",
+   "ts": 1797261000,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Red John",
+     "short": "RJohn",
+     "logo": "",
+     "page": "Red John",
+     "score": "1"
+    },
+    {
+     "name": "Team Synapse",
+     "short": "Synapse",
+     "logo": "",
+     "page": "Team Synapse",
+     "score": "2"
+    }
+   ],
+   "tour": "Esports Pro Circuit/4",
+   "tourName": "EPC Season 4",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 1
+  },
+  {
    "id": "ID_FiEX6qWyIA_0004",
    "ts": 1797267600,
    "bo": 3,
@@ -2918,6 +3002,34 @@
    ],
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 0
+  },
+  {
+   "id": "ID_3WbF5lYIEZ_R02-M004",
+   "ts": 1797273600,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "",
+     "page": "Legends Gaming",
+     "score": "2"
+    },
+    {
+     "name": "4ikibamboni",
+     "short": "4iki",
+     "logo": "",
+     "page": "4ikibamboni",
+     "score": "1"
+    }
+   ],
+   "tour": "Esports Pro Circuit/4",
+   "tourName": "EPC Season 4",
    "tourIcon": "",
    "stream": "",
    "tier": 3,
@@ -3097,6 +3209,35 @@
    "win": 0
   },
   {
+   "id": "ID_3WbF5lYIEZ_R04-M001",
+   "ts": 1797339600,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
+     "page": "Zero Tenacity",
+     "score": "1",
+     "od": 9600141
+    },
+    {
+     "name": "V",
+     "short": "V",
+     "logo": "",
+     "page": "V (team)",
+     "score": "2"
+    }
+   ],
+   "tour": "Esports Pro Circuit/4",
+   "tourName": "EPC Season 4",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 1
+  },
+  {
    "id": "ID_FiEX6qWyIB_0003",
    "ts": 1797343200,
    "bo": 3,
@@ -3153,6 +3294,34 @@
    "stream": "",
    "tier": 3,
    "win": 1
+  },
+  {
+   "id": "ID_3WbF5lYIEZ_R03-M001",
+   "ts": 1797352200,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Team Synapse",
+     "short": "Synapse",
+     "logo": "",
+     "page": "Team Synapse",
+     "score": "2"
+    },
+    {
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "",
+     "page": "Legends Gaming",
+     "score": "0"
+    }
+   ],
+   "tour": "Esports Pro Circuit/4",
+   "tourName": "EPC Season 4",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 0
   },
   {
    "id": "ID_FiEX6qWyIB_0004",
@@ -3698,6 +3867,35 @@
    "win": 0
   },
   {
+   "id": "ID_3WbF5lYIEZ_R04-M002",
+   "ts": 1797423000,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
+     "page": "Zero Tenacity",
+     "score": "2",
+     "od": 9600141
+    },
+    {
+     "name": "Team Synapse",
+     "short": "Synapse",
+     "logo": "",
+     "page": "Team Synapse",
+     "score": "1"
+    }
+   ],
+   "tour": "Esports Pro Circuit/4",
+   "tourName": "EPC Season 4",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 0
+  },
+  {
    "id": "ID_7yTGuiOo3A_0001",
    "ts": 1797426000,
    "bo": 3,
@@ -3754,6 +3952,35 @@
    "stream": "",
    "tier": 3,
    "win": 1
+  },
+  {
+   "id": "ID_3WbF5lYIEZ_R05-M001",
+   "ts": 1797438900,
+   "bo": 5,
+   "state": "done",
+   "teams": [
+    {
+     "name": "V",
+     "short": "V",
+     "logo": "",
+     "page": "V (team)",
+     "score": "3"
+    },
+    {
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
+     "page": "Zero Tenacity",
+     "score": "1",
+     "od": 9600141
+    }
+   ],
+   "tour": "Esports Pro Circuit/4",
+   "tourName": "EPC Season 4",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 0
   },
   {
    "id": "ID_FiEX6qWyIC_0003",
@@ -3852,7 +4079,7 @@
      "short": "BOL",
      "logo": "",
      "page": "Bolivia (El Clásico stack)",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Peru",
@@ -5516,6 +5743,15 @@
    "end": "2026-12-28",
    "prize": 100000,
    "main": "EPL/Masters/4"
+  },
+  "Esports Pro Circuit/4": {
+   "tier": 3,
+   "type": "",
+   "name": "Esports Pro Circuit Season 4",
+   "start": "2026-11-25",
+   "end": "2026-12-16",
+   "prize": 20000,
+   "main": "Esports Pro Circuit/4"
   }
  },
  "transfers": [
