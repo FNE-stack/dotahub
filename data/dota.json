@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:15:50+00:00",
+ "updated": "2026-12-17T04:39:42+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4217,7 +4217,7 @@
    "id": "ID_ZxdfK8IxN3_0004",
    "ts": 1797481800,
    "bo": 1,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Indonesia",
@@ -4246,7 +4246,7 @@
    "id": "ID_ZxdfK8IxN3_0005",
    "ts": 1797481800,
    "bo": 1,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "North Macedonia",
@@ -4275,7 +4275,7 @@
    "id": "ID_ZxdfK8IxN3_0006",
    "ts": 1797481800,
    "bo": 1,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Mongolia",
