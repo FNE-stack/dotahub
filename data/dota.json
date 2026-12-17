@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:41:07+00:00",
+ "updated": "2026-12-17T10:13:27+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4395,7 +4395,7 @@
      "short": "CR",
      "logo": "",
      "page": "Cloud Rising",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "Direborn Esports",
@@ -4416,14 +4416,14 @@
    "id": "ID_ZxdfK8IxN4_0004",
    "ts": 1797492000,
    "bo": 1,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Greece",
      "short": "GRC",
      "logo": "",
      "page": "Greece",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "Argentina",
@@ -4438,20 +4438,20 @@
    "tourIcon": "",
    "stream": "",
    "tier": 2,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_ZxdfK8IxN4_0005",
    "ts": 1797492300,
    "bo": 1,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Belarus",
      "short": "BLR",
      "logo": "https://cdn.steamusercontent.com/ugc/2050860821377863997/BAE16F709F0AE46642FAD3366C78FD92FD2FD741/",
      "page": "Belarus",
-     "score": "0",
+     "score": "1",
      "od": 8668460
     },
     {
@@ -4467,20 +4467,20 @@
    "tourIcon": "",
    "stream": "",
    "tier": 2,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_ZxdfK8IxN4_0006",
    "ts": 1797492900,
    "bo": 1,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Iran",
      "short": "IRN",
      "logo": "",
      "page": "Iran",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "New Zealand",
@@ -4493,9 +4493,9 @@
    "tour": "IESF World Championship/2026",
    "tourName": "IESF WEC 2026",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
+   "stream": "",
    "tier": 2,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_FiEX6qWyID_0001",
@@ -4515,7 +4515,7 @@
      "short": "Legends",
      "logo": "",
      "page": "Legends Gaming",
-     "score": "0"
+     "score": "1"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -4529,7 +4529,7 @@
    "id": "ID_tVIGsxoa0J_0003",
    "ts": 1797501600,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Yangon Galacticos",
@@ -4557,7 +4557,7 @@
    "id": "ID_BqrmfNQy6B_0001",
    "ts": 1797501600,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Kalmychata",
@@ -5957,6 +5957,92 @@
    "tourIcon": "",
    "stream": "",
    "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIF_0002",
+   "ts": 1797678000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "7Hope eSports",
+     "short": "7Hope",
+     "logo": "",
+     "page": "7Hope eSports",
+     "score": ""
+    },
+    {
+     "name": "Monaspa",
+     "short": "Mnsp",
+     "logo": "",
+     "page": "Monaspa",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6D_0002",
+   "ts": 1797685200,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
+     "page": "Zero Tenacity",
+     "score": "",
+     "od": 9600141
+    },
+    {
+     "name": "Team Synapse",
+     "short": "Synapse",
+     "logo": "",
+     "page": "Team Synapse",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIF_0003",
+   "ts": 1797688800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
+     "score": "",
+     "od": 2576071
+    },
+    {
+     "name": "Monaspa",
+     "short": "Mnsp",
+     "logo": "",
+     "page": "Monaspa",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
    "win": null
   }
  ],
