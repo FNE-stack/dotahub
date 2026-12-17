@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:15:19+00:00",
+ "updated": "2026-12-17T09:41:07+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4851,11 +4851,12 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "Dawn Bulls",
-     "short": "Bulls",
-     "logo": "",
-     "page": "Dawn Bulls",
-     "score": ""
+     "name": "PuckChamp",
+     "short": "PC",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
+     "page": "PuckChamp",
+     "score": "",
+     "od": 9594647
     },
     {
      "name": "Yellow Submarine",
@@ -5398,11 +5399,12 @@
      "od": 10251974
     },
     {
-     "name": "Dawn Bulls",
-     "short": "Bulls",
-     "logo": "",
-     "page": "Dawn Bulls",
-     "score": ""
+     "name": "PuckChamp",
+     "short": "PC",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
+     "page": "PuckChamp",
+     "score": "",
+     "od": 9594647
     }
    ],
    "tour": "EPL/Masters/4",
