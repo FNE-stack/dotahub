@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:13:27+00:00",
+ "updated": "2026-12-17T10:39:59+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4526,10 +4526,40 @@
    "win": null
   },
   {
-   "id": "ID_tVIGsxoa0J_0003",
-   "ts": 1797501600,
+   "id": "ID_BqrmfNQy6B_0001",
+   "ts": 1797501900,
    "bo": 3,
    "state": "live",
+   "teams": [
+    {
+     "name": "Kalmychata",
+     "short": "Kalm",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
+     "page": "Kalmychata",
+     "score": "0",
+     "od": 9850944
+    },
+    {
+     "name": "IC x Insanity",
+     "short": "ICxI",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "page": "Inner Circle x Insanity",
+     "score": "0",
+     "od": 10251974
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0J_0003",
+   "ts": 1797505200,
+   "bo": 3,
+   "state": "upcoming",
    "teams": [
     {
      "name": "Yangon Galacticos",
@@ -4550,36 +4580,6 @@
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
-   "tier": 3,
-   "win": null
-  },
-  {
-   "id": "ID_BqrmfNQy6B_0001",
-   "ts": 1797501600,
-   "bo": 3,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Kalmychata",
-     "short": "Kalm",
-     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
-     "page": "Kalmychata",
-     "score": "",
-     "od": 9850944
-    },
-    {
-     "name": "IC x Insanity",
-     "short": "ICxI",
-     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
-     "page": "Inner Circle x Insanity",
-     "score": "",
-     "od": 10251974
-    }
-   ],
-   "tour": "EPL/Masters/4",
-   "tourName": "EPL Masters IV",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   },
@@ -5109,10 +5109,10 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "",
+     "name": "Iran",
+     "short": "IRN",
      "logo": "",
-     "page": "",
+     "page": "Iran",
      "score": ""
     },
     {
@@ -5221,11 +5221,12 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "Belarus",
+     "short": "BLR",
+     "logo": "https://cdn.steamusercontent.com/ugc/2050860821377863997/BAE16F709F0AE46642FAD3366C78FD92FD2FD741/",
+     "page": "Belarus",
+     "score": "",
+     "od": 8668460
     },
     {
      "name": "TBD",
