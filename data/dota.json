@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:39:44+00:00",
+ "updated": "2026-12-17T08:39:51+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4502,7 +4502,7 @@
    "id": "ID_FiEX6qWyID_0001",
    "ts": 1797494400,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Synapse",
