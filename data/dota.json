@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:12:36+00:00",
+ "updated": "2026-12-17T23:13:45+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4747,34 +4747,6 @@
    "win": 1
   },
   {
-   "id": "ID_7yTGuiOo3B_0003",
-   "ts": 1797526800,
-   "bo": 3,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "Avice Team",
-     "short": "Avice",
-     "logo": "",
-     "page": "Avice Team (1win Streamers League)",
-     "score": ""
-    },
-    {
-     "name": "lizok ssk Team",
-     "short": "lizok",
-     "logo": "",
-     "page": "Lizok ssk Team (1win Streamers League)",
-     "score": ""
-    }
-   ],
-   "tour": "1win Streamers League/4",
-   "tourName": "1w Streamers League 4",
-   "tourIcon": "",
-   "stream": "",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_FiEX6qWyID_0004",
    "ts": 1797526800,
    "bo": 3,
@@ -5317,6 +5289,35 @@
    "win": null
   },
   {
+   "id": "ID_5Nl1trsicB_R01-M003",
+   "ts": 1797595200,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TORONTOTOKYO Team",
+     "short": "TTT",
+     "logo": "https://cdn.steamusercontent.com/ugc/1648847174929751890/BB6E7F83CDDE9762E8B6656E98E4BFFFD734EAFC/",
+     "page": "TORONTOTOKYO Team (1win Streamers League)",
+     "score": "",
+     "od": 8261242
+    },
+    {
+     "name": "Gorgc Team",
+     "short": "Gorgc",
+     "logo": "",
+     "page": "Gorgc Team (1win Streamers League)",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_7yTGuiOo3C_0002",
    "ts": 1797598800,
    "bo": 3,
@@ -5400,6 +5401,34 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_5Nl1trsicB_R02-M001",
+   "ts": 1797606000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Stariy_Bog Team",
+     "short": "Stariy",
+     "logo": "",
+     "page": "Stariy Bog Team (1win Streamers League)",
+     "score": ""
+    },
+    {
+     "name": "gpk Team",
+     "short": "gpk",
+     "logo": "",
+     "page": "Gpk Team (1win Streamers League)",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
    "tier": 3,
    "win": null
   },
@@ -5489,6 +5518,34 @@
    "win": null
   },
   {
+   "id": "ID_YsSM9q8qCL_R01-M002",
+   "ts": 1797616800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Avice Team",
+     "short": "Avice",
+     "logo": "",
+     "page": "Avice Team (1win Streamers League)",
+     "score": ""
+    },
+    {
+     "name": "lizok ssk Team",
+     "short": "lizok",
+     "logo": "",
+     "page": "Lizok ssk Team (1win Streamers League)",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_BqrmfNQy6C_0004",
    "ts": 1797620400,
    "bo": 3,
@@ -5515,6 +5572,35 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_YsSM9q8qCL_R01-M003",
+   "ts": 1797627600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "zxcursed Team",
+     "short": "zxc",
+     "logo": "https://cdn.steamusercontent.com/ugc/1770446860584614386/A581A2A95F6160B9CF9FF22BDF956875FDFAC2CA/",
+     "page": "Zxcursed Team (1win Streamers League)",
+     "score": "",
+     "od": 8300351
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "1win Streamers League/4",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
    "tier": 3,
    "win": null
   },
