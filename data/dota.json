@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:12:23+00:00",
+ "updated": "2026-12-17T18:14:48+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4707,10 +4707,9 @@
     {
      "name": "Gorgc Team",
      "short": "Gorgc",
-     "logo": "https://cdn.steamusercontent.com/ugc/10626067714099292808/074B90698AC5456BD96909099C4A4762C729C8D8/",
+     "logo": "",
      "page": "Gorgc Team (1win Streamers League)",
-     "score": "",
-     "od": 10185617
+     "score": ""
     }
    ],
    "tour": "1win Streamers League/4",
@@ -4759,15 +4758,14 @@
      "short": "gpk",
      "logo": "",
      "page": "Gpk Team (1win Streamers League)",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "Gorgc Team",
      "short": "Gorgc",
-     "logo": "https://cdn.steamusercontent.com/ugc/10626067714099292808/074B90698AC5456BD96909099C4A4762C729C8D8/",
+     "logo": "",
      "page": "Gorgc Team (1win Streamers League)",
-     "score": "0",
-     "od": 10185617
+     "score": "0"
     }
    ],
    "tour": "1win Streamers League/4",
