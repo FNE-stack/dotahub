@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:12:30+00:00",
+ "updated": "2026-12-17T19:40:00+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -521,10 +521,9 @@
     {
      "name": "HULIGANI",
      "short": "HULI",
-     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
+     "logo": "",
      "page": "HULIGANI",
-     "score": "0",
-     "od": 10149530
+     "score": "0"
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -961,10 +960,9 @@
     {
      "name": "HULIGANI",
      "short": "HULI",
-     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
+     "logo": "",
      "page": "HULIGANI",
-     "score": "0",
-     "od": 10149530
+     "score": "0"
     },
     {
      "name": "LEGION",
@@ -4779,31 +4777,30 @@
    "id": "ID_BqrmfNQy6B_0003",
    "ts": 1797526800,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "HULIGANI",
      "short": "HULI",
-     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
+     "logo": "",
      "page": "HULIGANI",
-     "score": "0",
-     "od": 10149530
+     "score": "0"
     },
     {
      "name": "Zero Tenacity",
      "short": "Z10",
      "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "1",
+     "score": "2",
      "od": 9600141
     }
    ],
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_7yTGuiOo3B_0003",
@@ -4852,7 +4849,7 @@
      "short": "Mnsp",
      "logo": "",
      "page": "Monaspa",
-     "score": "0"
+     "score": "1"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -4866,7 +4863,7 @@
    "id": "ID_BqrmfNQy6B_0004",
    "ts": 1797535800,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "PuckChamp",
@@ -5507,10 +5504,9 @@
     {
      "name": "HULIGANI",
      "short": "HULI",
-     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
+     "logo": "",
      "page": "HULIGANI",
-     "score": "",
-     "od": 10149530
+     "score": ""
     }
    ],
    "tour": "EPL/Masters/4",
@@ -6348,6 +6344,34 @@
    "stream": "",
    "tier": 2,
    "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIG_0001",
+   "ts": 1797753600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Monaspa",
+     "short": "Mnsp",
+     "logo": "",
+     "page": "Monaspa",
+     "score": ""
+    },
+    {
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "",
+     "page": "Legends Gaming",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
   }
  ],
  "tournaments": {
@@ -6854,9 +6878,8 @@
    },
    "to": {
     "name": "HULIGANI",
-    "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
-    "note": "",
-    "od": 10149530
+    "logo": "",
+    "note": ""
    },
    "ref": "https://t.me/L1GATEAM/4013"
   },
@@ -6876,9 +6899,8 @@
    ],
    "from": {
     "name": "HULIGANI",
-    "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
-    "note": "",
-    "od": 10149530
+    "logo": "",
+    "note": ""
    },
    "to": {
     "name": "",
