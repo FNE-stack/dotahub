@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:12:33+00:00",
+ "updated": "2026-12-17T22:12:36+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4690,62 +4690,6 @@
    "win": 1
   },
   {
-   "id": "ID_7yTGuiOo3B_0002",
-   "ts": 1797523200,
-   "bo": 3,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "gpk Team",
-     "short": "gpk",
-     "logo": "",
-     "page": "Gpk Team (1win Streamers League)",
-     "score": ""
-    },
-    {
-     "name": "Gorgc Team",
-     "short": "Gorgc",
-     "logo": "",
-     "page": "Gorgc Team (1win Streamers League)",
-     "score": ""
-    }
-   ],
-   "tour": "1win Streamers League/4",
-   "tourName": "1w Streamers League 4",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
-   "tier": 3,
-   "win": null
-  },
-  {
-   "id": "ID_7yTGuiOo3B_0004",
-   "ts": 1797523200,
-   "bo": 3,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
-    },
-    {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "1win Streamers League/4",
-     "score": ""
-    }
-   ],
-   "tour": "1win Streamers League/4",
-   "tourName": "1w Streamers League 4",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_5Nl1trsicB_R01-M002",
    "ts": 1797525900,
    "bo": 3,
@@ -4863,7 +4807,7 @@
    "id": "ID_BqrmfNQy6B_0004",
    "ts": 1797535800,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "PuckChamp",
@@ -4878,16 +4822,16 @@
      "short": "YeS",
      "logo": "https://cdn.steamusercontent.com/ugc/1648839325588212512/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "1",
+     "score": "2",
      "od": 8145157
     }
    ],
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_ZxdfK8IxN5_0001",
@@ -6398,6 +6342,35 @@
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6E_0001",
+   "ts": 1797760800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "IC x Insanity",
+     "short": "ICxI",
+     "logo": "",
+     "page": "Inner Circle x Insanity",
+     "score": ""
+    },
+    {
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/1648839325588212512/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
+     "score": "",
+     "od": 8145157
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   }
