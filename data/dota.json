@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:16:28+00:00",
+ "updated": "2026-12-17T16:40:30+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4605,39 +4605,39 @@
    "win": 1
   },
   {
-   "id": "ID_7yTGuiOo3B_0001",
+   "id": "ID_5Nl1trsicB_R01-M001",
    "ts": 1797512400,
    "bo": 3,
-   "state": "upcoming",
+   "state": "done",
    "teams": [
     {
      "name": "Stariy_Bog Team",
      "short": "Stariy",
      "logo": "",
      "page": "Stariy Bog Team (1win Streamers League)",
-     "score": ""
+     "score": "2"
     },
     {
      "name": "TORONTOTOKYO Team",
      "short": "TTT",
      "logo": "https://cdn.steamusercontent.com/ugc/1648847174929751890/BB6E7F83CDDE9762E8B6656E98E4BFFFD734EAFC/",
      "page": "TORONTOTOKYO Team (1win Streamers League)",
-     "score": "",
+     "score": "1",
      "od": 8261242
     }
    ],
    "tour": "1win Streamers League/4",
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_BqrmfNQy6B_0002",
    "ts": 1797512400,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Zero Tenacity",
@@ -4652,16 +4652,16 @@
      "short": "CHero",
      "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
      "page": "CyberHero",
-     "score": "1",
+     "score": "2",
      "od": 10282069
     }
    ],
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_FiEX6qWyID_0003",
@@ -4750,7 +4750,7 @@
   },
   {
    "id": "ID_BqrmfNQy6B_0003",
-   "ts": 1797525000,
+   "ts": 1797525900,
    "bo": 3,
    "state": "upcoming",
    "teams": [
@@ -4780,7 +4780,7 @@
   },
   {
    "id": "ID_5Nl1trsicB_R01-M002",
-   "ts": 1797525000,
+   "ts": 1797525900,
    "bo": 3,
    "state": "upcoming",
    "teams": [
@@ -6241,6 +6241,63 @@
   {
    "id": "ID_aX67uG1Y8r_R02-M002",
    "ts": 1797742800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "ESL/Challenger China/4",
+     "score": ""
+    }
+   ],
+   "tour": "ESL/Challenger China/4",
+   "tourName": "ESL Challenger CN S4",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0M_0002",
+   "ts": 1797750000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Execration",
+     "short": "XctN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
+     "page": "Execration",
+     "score": "",
+     "od": 7408845
+    },
+    {
+     "name": "Team Nemesis Academy",
+     "short": "Nem.A",
+     "logo": "",
+     "page": "Team Nemesis Academy",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_aX67uG1Y8r_R02-M003",
+   "ts": 1797753600,
    "bo": 3,
    "state": "upcoming",
    "teams": [
