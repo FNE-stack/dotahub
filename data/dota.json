@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:39:47+00:00",
+ "updated": "2026-12-17T16:16:28+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4667,7 +4667,7 @@
    "id": "ID_FiEX6qWyID_0003",
    "ts": 1797518400,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "7Hope eSports",
@@ -4681,15 +4681,15 @@
      "short": "Spirit.A",
      "logo": "",
      "page": "Team Spirit Academy",
-     "score": "0"
+     "score": "2"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_7yTGuiOo3B_0002",
@@ -4750,7 +4750,7 @@
   },
   {
    "id": "ID_BqrmfNQy6B_0003",
-   "ts": 1797523200,
+   "ts": 1797525000,
    "bo": 3,
    "state": "upcoming",
    "teams": [
@@ -4775,6 +4775,35 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_5Nl1trsicB_R01-M002",
+   "ts": 1797525000,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "gpk Team",
+     "short": "gpk",
+     "logo": "",
+     "page": "Gpk Team (1win Streamers League)",
+     "score": ""
+    },
+    {
+     "name": "Gorgc Team",
+     "short": "Gorgc",
+     "logo": "https://cdn.steamusercontent.com/ugc/10626067714099292808/074B90698AC5456BD96909099C4A4762C729C8D8/",
+     "page": "Gorgc Team (1win Streamers League)",
+     "score": "",
+     "od": 10185617
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
    "tier": 3,
    "win": null
   },
@@ -6183,6 +6212,34 @@
   },
   {
    "id": "ID_aX67uG1Y8r_R02-M001",
+   "ts": 1797742800,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "ESL/Challenger China/4",
+     "score": ""
+    }
+   ],
+   "tour": "ESL/Challenger China/4",
+   "tourName": "ESL Challenger CN S4",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_aX67uG1Y8r_R02-M002",
    "ts": 1797742800,
    "bo": 3,
    "state": "upcoming",
