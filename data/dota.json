@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:40:26+00:00",
+ "updated": "2026-12-17T19:12:30+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4751,14 +4751,14 @@
    "id": "ID_5Nl1trsicB_R01-M002",
    "ts": 1797525900,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "gpk Team",
      "short": "gpk",
      "logo": "",
      "page": "Gpk Team (1win Streamers League)",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Gorgc Team",
@@ -4771,9 +4771,9 @@
    "tour": "1win Streamers League/4",
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_BqrmfNQy6B_0003",
@@ -6295,6 +6295,34 @@
   },
   {
    "id": "ID_aX67uG1Y8r_R02-M003",
+   "ts": 1797753600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "ESL/Challenger China/4",
+     "score": ""
+    }
+   ],
+   "tour": "ESL/Challenger China/4",
+   "tourName": "ESL Challenger CN S4",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": null
+  },
+  {
+   "id": "ID_aX67uG1Y8r_R02-M004",
    "ts": 1797753600,
    "bo": 3,
    "state": "upcoming",
