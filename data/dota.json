@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:20:03+00:00",
+ "updated": "2026-12-18T13:13:29+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5352,7 +5352,7 @@
    "id": "ID_BqrmfNQy6C_0002",
    "ts": 1797598800,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "IC x Insanity",
