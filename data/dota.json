@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:16:06+00:00",
+ "updated": "2026-12-18T04:39:55+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4924,7 +4924,7 @@
    "id": "ID_ZxdfK8IxN6_0001",
    "ts": 1797568200,
    "bo": 1,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Greece",
@@ -4952,7 +4952,7 @@
    "id": "ID_ZxdfK8IxN6_0002",
    "ts": 1797568200,
    "bo": 1,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Iran",
@@ -4980,7 +4980,7 @@
    "id": "ID_ZxdfK8IxN6_0003",
    "ts": 1797568200,
    "bo": 1,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "New Zealand",
