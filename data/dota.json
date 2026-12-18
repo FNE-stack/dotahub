@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:13:44+00:00",
+ "updated": "2026-12-18T12:20:03+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5295,7 +5295,7 @@
    "id": "ID_5Nl1trsicB_R01-M003",
    "ts": 1797595200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "TORONTOTOKYO Team",
