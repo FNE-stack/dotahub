@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:12:28+00:00",
+ "updated": "2026-12-18T19:40:17+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -521,9 +521,10 @@
     {
      "name": "HULIGANI",
      "short": "HULI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
      "page": "HULIGANI",
-     "score": "0"
+     "score": "0",
+     "od": 10149530
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -960,9 +961,10 @@
     {
      "name": "HULIGANI",
      "short": "HULI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
      "page": "HULIGANI",
-     "score": "0"
+     "score": "0",
+     "od": 10149530
     },
     {
      "name": "LEGION",
@@ -4726,9 +4728,10 @@
     {
      "name": "HULIGANI",
      "short": "HULI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
      "page": "HULIGANI",
-     "score": "0"
+     "score": "0",
+     "od": 10149530
     },
     {
      "name": "Zero Tenacity",
@@ -5395,9 +5398,10 @@
     {
      "name": "HULIGANI",
      "short": "HULI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
      "page": "HULIGANI",
-     "score": "0"
+     "score": "0",
+     "od": 10149530
     }
    ],
    "tour": "EPL/Masters/4",
@@ -5467,7 +5471,7 @@
    "id": "ID_BqrmfNQy6C_0004",
    "ts": 1797622200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Lynx",
@@ -6532,9 +6536,10 @@
     {
      "name": "HULIGANI",
      "short": "HULI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
      "page": "HULIGANI",
-     "score": ""
+     "score": "",
+     "od": 10149530
     },
     {
      "name": "V",
@@ -6769,9 +6774,10 @@
     {
      "name": "HULIGANI",
      "short": "HULI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
      "page": "HULIGANI",
-     "score": ""
+     "score": "",
+     "od": 10149530
     }
    ],
    "tour": "EPL/Masters/4",
@@ -7343,8 +7349,9 @@
    },
    "to": {
     "name": "HULIGANI",
-    "logo": "",
-    "note": ""
+    "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
+    "note": "",
+    "od": 10149530
    },
    "ref": "https://t.me/L1GATEAM/4013"
   },
@@ -7364,8 +7371,9 @@
    ],
    "from": {
     "name": "HULIGANI",
-    "logo": "",
-    "note": ""
+    "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
+    "note": "",
+    "od": 10149530
    },
    "to": {
     "name": "",
