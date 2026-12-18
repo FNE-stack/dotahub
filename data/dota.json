@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:17:39+00:00",
+ "updated": "2026-12-18T09:40:06+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4813,14 +4813,14 @@
    "id": "ID_ZxdfK8IxN5_0001",
    "ts": 1797562800,
    "bo": 1,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Indonesia",
      "short": "IDN",
      "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
      "page": "Indonesia",
-     "score": "",
+     "score": "1",
      "od": 8936382
     },
     {
@@ -4828,7 +4828,7 @@
      "short": "EGY",
      "logo": "",
      "page": "Egypt",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -4836,27 +4836,27 @@
    "tourIcon": "",
    "stream": "",
    "tier": 2,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_ZxdfK8IxN5_0002",
    "ts": 1797562800,
    "bo": 1,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Mongolia",
      "short": "MGL",
      "logo": "",
      "page": "Mongolia",
-     "score": ""
+     "score": "1"
     },
     {
      "name": "Venezuela",
      "short": "VEN",
      "logo": "",
      "page": "Venezuela",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -4864,20 +4864,20 @@
    "tourIcon": "",
    "stream": "",
    "tier": 2,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_ZxdfK8IxN5_0003",
    "ts": 1797562800,
    "bo": 1,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Kazakhstan",
      "short": "KAZ",
      "logo": "https://steamusercontent-a.akamaihd.net/ugc/1675864183830585234/AF697455A1538465B35C265CFF2C2F8874EE12EB/",
      "page": "Kazakhstan",
-     "score": "",
+     "score": "1",
      "od": 8195590
     },
     {
@@ -4885,57 +4885,85 @@
      "short": "MKD",
      "logo": "https://steamusercontent-a.akamaihd.net/ugc/2510275718584745129/3663E6EA51B0F86201DD4CF9A59062C59577FCFA/",
      "page": "North Macedonia",
-     "score": "",
+     "score": "0",
      "od": 9162109
     }
    ],
    "tour": "IESF World Championship/2026",
    "tourName": "IESF WEC 2026",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
+   "stream": "",
    "tier": 2,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_tVIGsxoa0K_0001",
-   "ts": 1797566400,
+   "ts": 1797567000,
    "bo": 3,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Cloud Rising",
      "short": "CR",
      "logo": "",
      "page": "Cloud Rising",
-     "score": ""
+     "score": "2"
     },
     {
      "name": "Su4 Gaming",
      "short": "Su4",
      "logo": "",
      "page": "Su4 Gaming",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
+  },
+  {
+   "id": "ID_ZxdfK8IxN6_0002",
+   "ts": 1797571800,
+   "bo": 1,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Iran",
+     "short": "IRN",
+     "logo": "",
+     "page": "Iran",
+     "score": "1"
+    },
+    {
+     "name": "Argentina",
+     "short": "ARG",
+     "logo": "",
+     "page": "Argentina",
+     "score": "0"
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": 0
   },
   {
    "id": "ID_ZxdfK8IxN6_0001",
-   "ts": 1797568200,
+   "ts": 1797572100,
    "bo": 1,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Greece",
      "short": "GRC",
      "logo": "https://cdn.steamusercontent.com/ugc/2434851666336573037/56775F3075FCAD586514FC28BD540C2A294B920F/",
      "page": "Greece",
-     "score": "",
+     "score": "1",
      "od": 9409263
     },
     {
@@ -4943,7 +4971,7 @@
      "short": "ZAF",
      "logo": "",
      "page": "South Africa",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -4951,112 +4979,28 @@
    "tourIcon": "",
    "stream": "",
    "tier": 2,
-   "win": null
-  },
-  {
-   "id": "ID_ZxdfK8IxN6_0002",
-   "ts": 1797568200,
-   "bo": 1,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Iran",
-     "short": "IRN",
-     "logo": "",
-     "page": "Iran",
-     "score": ""
-    },
-    {
-     "name": "Argentina",
-     "short": "ARG",
-     "logo": "",
-     "page": "Argentina",
-     "score": ""
-    }
-   ],
-   "tour": "IESF World Championship/2026",
-   "tourName": "IESF WEC 2026",
-   "tourIcon": "",
-   "stream": "",
-   "tier": 2,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_ZxdfK8IxN6_0003",
-   "ts": 1797568200,
+   "ts": 1797572700,
    "bo": 1,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "New Zealand",
      "short": "NZL",
      "logo": "",
      "page": "New Zealand",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Belarus",
      "short": "BLR",
      "logo": "https://cdn.steamusercontent.com/ugc/2050860821377863997/BAE16F709F0AE46642FAD3366C78FD92FD2FD741/",
      "page": "Belarus",
-     "score": "",
+     "score": "1",
      "od": 8668460
-    }
-   ],
-   "tour": "IESF World Championship/2026",
-   "tourName": "IESF WEC 2026",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
-   "tier": 2,
-   "win": null
-  },
-  {
-   "id": "ID_P8FRGMLpXr_R01-M001",
-   "ts": 1797573600,
-   "bo": 3,
-   "state": "live",
-   "teams": [
-    {
-     "name": "TBD",
-     "short": "",
-     "logo": "",
-     "page": "",
-     "score": ""
-    },
-    {
-     "name": "TBD",
-     "short": "",
-     "logo": "",
-     "page": "IESF World Championship/2026",
-     "score": ""
-    }
-   ],
-   "tour": "IESF World Championship/2026",
-   "tourName": "IESF WEC 2026",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
-   "tier": 2,
-   "win": null
-  },
-  {
-   "id": "ID_P8FRGMLpXr_R01-M002",
-   "ts": 1797573600,
-   "bo": 3,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Iran",
-     "short": "IRN",
-     "logo": "",
-     "page": "Iran",
-     "score": ""
-    },
-    {
-     "name": "TBD",
-     "short": "",
-     "logo": "",
-     "page": "IESF World Championship/2026",
-     "score": ""
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -5064,11 +5008,69 @@
    "tourIcon": "",
    "stream": "",
    "tier": 2,
-   "win": null
+   "win": 1
+  },
+  {
+   "id": "ID_P8FRGMLpXr_R01-M001",
+   "ts": 1797577200,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Indonesia",
+     "short": "IDN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
+     "page": "Indonesia",
+     "score": "2",
+     "od": 8936382
+    },
+    {
+     "name": "Argentina",
+     "short": "ARG",
+     "logo": "",
+     "page": "Argentina",
+     "score": "0"
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": 0
+  },
+  {
+   "id": "ID_P8FRGMLpXr_R01-M002",
+   "ts": 1797577800,
+   "bo": 3,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Iran",
+     "short": "IRN",
+     "logo": "",
+     "page": "Iran",
+     "score": "0"
+    },
+    {
+     "name": "North Macedonia",
+     "short": "MKD",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/2510275718584745129/3663E6EA51B0F86201DD4CF9A59062C59577FCFA/",
+     "page": "North Macedonia",
+     "score": "2",
+     "od": 9162109
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": 1
   },
   {
    "id": "ID_tVIGsxoa0K_0002",
-   "ts": 1797577200,
+   "ts": 1797577800,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -5077,14 +5079,14 @@
      "short": "Resp",
      "logo": "",
      "page": "Resp Gaming",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Team Nemesis Academy",
      "short": "Nem.A",
      "logo": "",
      "page": "Team Nemesis Academy",
-     "score": ""
+     "score": "1"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
@@ -5096,7 +5098,7 @@
   },
   {
    "id": "ID_FiEX6qWyIE_0001",
-   "ts": 1797580800,
+   "ts": 1797581100,
    "bo": 3,
    "state": "live",
    "teams": [
@@ -5105,14 +5107,14 @@
      "short": "4Pirates",
      "logo": "",
      "page": "4Pirates",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Legends Gaming",
      "short": "Legends",
      "logo": "",
      "page": "Legends Gaming",
-     "score": ""
+     "score": "1"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -5124,23 +5126,24 @@
   },
   {
    "id": "ID_P8FRGMLpXr_R01-M003",
-   "ts": 1797584400,
+   "ts": 1797588000,
    "bo": 3,
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "",
+     "name": "Mongolia",
+     "short": "MGL",
      "logo": "",
-     "page": "",
+     "page": "Mongolia",
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "",
-     "logo": "",
-     "page": "IESF World Championship/2026",
-     "score": ""
+     "name": "Greece",
+     "short": "GRC",
+     "logo": "https://cdn.steamusercontent.com/ugc/2434851666336573037/56775F3075FCAD586514FC28BD540C2A294B920F/",
+     "page": "Greece",
+     "score": "",
+     "od": 9409263
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -5152,7 +5155,7 @@
   },
   {
    "id": "ID_P8FRGMLpXr_R01-M004",
-   "ts": 1797584400,
+   "ts": 1797588000,
    "bo": 3,
    "state": "upcoming",
    "teams": [
@@ -5165,11 +5168,12 @@
      "od": 8668460
     },
     {
-     "name": "TBD",
-     "short": "",
-     "logo": "",
-     "page": "IESF World Championship/2026",
-     "score": ""
+     "name": "Kazakhstan",
+     "short": "KAZ",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/1675864183830585234/AF697455A1538465B35C265CFF2C2F8874EE12EB/",
+     "page": "Kazakhstan",
+     "score": "",
+     "od": 8195590
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -5616,18 +5620,20 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "Indonesia",
+     "short": "IDN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
+     "page": "Indonesia",
+     "score": "",
+     "od": 8936382
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "IESF World Championship/2026",
-     "score": ""
+     "name": "North Macedonia",
+     "short": "MKD",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/2510275718584745129/3663E6EA51B0F86201DD4CF9A59062C59577FCFA/",
+     "page": "North Macedonia",
+     "score": "",
+     "od": 9162109
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -6462,6 +6468,148 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIG_0002",
+   "ts": 1797764400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "7Hope eSports",
+     "short": "7Hope",
+     "logo": "",
+     "page": "7Hope eSports",
+     "score": ""
+    },
+    {
+     "name": "Team Synapse",
+     "short": "Synapse",
+     "logo": "",
+     "page": "Team Synapse",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_7yTGuiOo3Z_R01-M002",
+   "ts": 1797771600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "1win Streamers League/4",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6E_0002",
+   "ts": 1797771600,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "CasinOK",
+     "short": "COK",
+     "logo": "",
+     "page": "CasinOK",
+     "score": ""
+    },
+    {
+     "name": "Team Lynx",
+     "short": "Lynx",
+     "logo": "https://cdn.steamusercontent.com/ugc/14941196846611701531/643518619FD1EC99DB98FC12C5D8970751E16A2E/",
+     "page": "Team Lynx",
+     "score": "",
+     "od": 9928636
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIG_0003",
+   "ts": 1797775200,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/1648839325588212512/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
+     "score": "",
+     "od": 8145157
+    },
+    {
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "",
+     "page": "Legends Gaming",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_7yTGuiOo3Z_R01-M003",
+   "ts": 1797782400,
+   "bo": 3,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "1win Streamers League/4",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
    "tier": 3,
    "win": null
   }
