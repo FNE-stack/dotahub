@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:39:55+00:00",
+ "updated": "2026-12-18T06:21:49+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -3667,9 +3667,10 @@
     {
      "name": "Greece",
      "short": "GRC",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2434851666336573037/56775F3075FCAD586514FC28BD540C2A294B920F/",
      "page": "Greece",
-     "score": "0"
+     "score": "0",
+     "od": 9409263
     },
     {
      "name": "Iran",
@@ -3752,9 +3753,10 @@
     {
      "name": "Greece",
      "short": "GRC",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2434851666336573037/56775F3075FCAD586514FC28BD540C2A294B920F/",
      "page": "Greece",
-     "score": "1"
+     "score": "1",
+     "od": 9409263
     },
     {
      "name": "New Zealand",
@@ -4298,9 +4300,10 @@
     {
      "name": "Greece",
      "short": "GRC",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2434851666336573037/56775F3075FCAD586514FC28BD540C2A294B920F/",
      "page": "Greece",
-     "score": "0"
+     "score": "0",
+     "od": 9409263
     },
     {
      "name": "Belarus",
@@ -4411,9 +4414,10 @@
     {
      "name": "Greece",
      "short": "GRC",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2434851666336573037/56775F3075FCAD586514FC28BD540C2A294B920F/",
      "page": "Greece",
-     "score": "1"
+     "score": "1",
+     "od": 9409263
     },
     {
      "name": "Argentina",
@@ -4929,9 +4933,10 @@
     {
      "name": "Greece",
      "short": "GRC",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2434851666336573037/56775F3075FCAD586514FC28BD540C2A294B920F/",
      "page": "Greece",
-     "score": ""
+     "score": "",
+     "od": 9409263
     },
     {
      "name": "South Africa",
@@ -5009,7 +5014,7 @@
    "id": "ID_P8FRGMLpXr_R01-M001",
    "ts": 1797573600,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "TBD",
@@ -5037,7 +5042,7 @@
    "id": "ID_P8FRGMLpXr_R01-M002",
    "ts": 1797573600,
    "bo": 3,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Iran",
