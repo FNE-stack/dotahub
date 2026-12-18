@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:40:54+00:00",
+ "updated": "2026-12-18T19:12:28+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5262,34 +5262,6 @@
    "stream": "",
    "tier": 3,
    "win": 1
-  },
-  {
-   "id": "ID_7yTGuiOo3C_0002",
-   "ts": 1797598800,
-   "bo": 3,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
-    },
-    {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "1win Streamers League/4",
-     "score": ""
-    }
-   ],
-   "tour": "1win Streamers League/4",
-   "tourName": "1w Streamers League 4",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
-   "tier": 3,
-   "win": null
   },
   {
    "id": "ID_BqrmfNQy6C_0002",
