@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:13:29+00:00",
+ "updated": "2026-12-18T14:14:02+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5123,21 +5123,21 @@
    "id": "ID_P8FRGMLpXr_R01-M003",
    "ts": 1797588000,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Mongolia",
      "short": "MGL",
      "logo": "",
      "page": "Mongolia",
-     "score": ""
+     "score": "2"
     },
     {
      "name": "Greece",
      "short": "GRC",
      "logo": "",
      "page": "Greece",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -5145,20 +5145,20 @@
    "tourIcon": "",
    "stream": "",
    "tier": 2,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_P8FRGMLpXr_R01-M004",
    "ts": 1797588000,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Belarus",
      "short": "BLR",
      "logo": "",
      "page": "Belarus",
-     "score": "",
+     "score": "2",
      "od": 10370507
     },
     {
@@ -5166,7 +5166,7 @@
      "short": "KAZ",
      "logo": "https://steamusercontent-a.akamaihd.net/ugc/1675864183830585234/AF697455A1538465B35C265CFF2C2F8874EE12EB/",
      "page": "Kazakhstan",
-     "score": "",
+     "score": "0",
      "od": 8195590
     }
    ],
@@ -5175,7 +5175,7 @@
    "tourIcon": "",
    "stream": "",
    "tier": 2,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_7yTGuiOo3C_0001",
@@ -5209,27 +5209,27 @@
    "id": "ID_BqrmfNQy6C_0001",
    "ts": 1797588000,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Team Synapse",
      "short": "Synapse",
      "logo": "",
      "page": "Team Synapse",
-     "score": ""
+     "score": "FF"
     },
     {
-     "name": "CasinOK",
-     "short": "COK",
+     "name": "V",
+     "short": "V",
      "logo": "",
-     "page": "CasinOK",
-     "score": ""
+     "page": "V (team)",
+     "score": "W"
     }
    ],
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
    "win": null
   },
@@ -5264,36 +5264,36 @@
   },
   {
    "id": "ID_FiEX6qWyIE_0002",
-   "ts": 1797591600,
+   "ts": 1797591900,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "7Hope eSports",
      "short": "7Hope",
      "logo": "",
      "page": "7Hope eSports",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Zero Tenacity",
      "short": "Z10",
      "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "",
+     "score": "2",
      "od": 9600141
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_5Nl1trsicB_R01-M003",
-   "ts": 1797595200,
+   "ts": 1797595500,
    "bo": null,
    "state": "live",
    "teams": [
@@ -5302,7 +5302,7 @@
      "short": "TTT",
      "logo": "https://cdn.steamusercontent.com/ugc/1648847174929751890/BB6E7F83CDDE9762E8B6656E98E4BFFFD734EAFC/",
      "page": "TORONTOTOKYO Team (1win Streamers League)",
-     "score": "",
+     "score": "0",
      "od": 8261242
     },
     {
@@ -5310,7 +5310,7 @@
      "short": "Gorgc",
      "logo": "",
      "page": "Gorgc Team (1win Streamers League)",
-     "score": ""
+     "score": "1"
     }
    ],
    "tour": "1win Streamers League/4",
@@ -5350,7 +5350,7 @@
   },
   {
    "id": "ID_BqrmfNQy6C_0002",
-   "ts": 1797598800,
+   "ts": 1797599100,
    "bo": null,
    "state": "live",
    "teams": [
@@ -5359,14 +5359,14 @@
      "short": "ICxI",
      "logo": "",
      "page": "Inner Circle x Insanity",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "PuckChamp",
      "short": "PC",
      "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
      "page": "PuckChamp",
-     "score": "",
+     "score": "0",
      "od": 9594647
     }
    ],
@@ -5381,7 +5381,7 @@
    "id": "ID_FiEX6qWyIE_0003",
    "ts": 1797602400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Yellow Submarine",
@@ -5644,18 +5644,19 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Mongolia",
+     "short": "MGL",
      "logo": "",
-     "page": "",
+     "page": "Mongolia",
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Belarus",
+     "short": "BLR",
      "logo": "",
-     "page": "IESF World Championship/2026",
-     "score": ""
+     "page": "Belarus",
+     "score": "",
+     "od": 10370507
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -6528,10 +6529,10 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "CasinOK",
-     "short": "COK",
+     "name": "V",
+     "short": "V",
      "logo": "",
-     "page": "CasinOK",
+     "page": "V (team)",
      "score": ""
     },
     {
@@ -6621,10 +6622,10 @@
      "score": ""
     },
     {
-     "name": "CasinOK",
-     "short": "COK",
+     "name": "V",
+     "short": "V",
      "logo": "",
-     "page": "CasinOK",
+     "page": "V (team)",
      "score": ""
     }
    ],
@@ -6661,6 +6662,121 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6E_0004",
+   "ts": 1797793200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Team Spirit Academy",
+     "short": "Spirit.A",
+     "logo": "",
+     "page": "Team Spirit Academy",
+     "score": ""
+    },
+    {
+     "name": "MODUS",
+     "short": "MODUS",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
+     "page": "MODUS",
+     "score": "",
+     "od": 7299465
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIH_0001",
+   "ts": 1797840000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Monaspa",
+     "short": "Mnsp",
+     "logo": "",
+     "page": "Monaspa",
+     "score": ""
+    },
+    {
+     "name": "Level UP",
+     "short": "LVLUP",
+     "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
+     "page": "Level UP",
+     "score": "",
+     "od": 9256405
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_7yTGuiOo3Z_R01-M004",
+   "ts": 1797847200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "1win Streamers League/4",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6F_0001",
+   "ts": 1797847200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "CyberHero",
+     "short": "CHero",
+     "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
+     "page": "CyberHero",
+     "score": "",
+     "od": 10282069
+    },
+    {
+     "name": "V",
+     "short": "V",
+     "logo": "",
+     "page": "V (team)",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   }
