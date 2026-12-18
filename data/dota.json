@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:39:44+00:00",
+ "updated": "2026-12-18T16:15:13+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5178,34 +5178,6 @@
    "win": 0
   },
   {
-   "id": "ID_7yTGuiOo3C_0001",
-   "ts": 1797588000,
-   "bo": 3,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
-    },
-    {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "1win Streamers League/4",
-     "score": ""
-    }
-   ],
-   "tour": "1win Streamers League/4",
-   "tourName": "1w Streamers League 4",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_BqrmfNQy6C_0001",
    "ts": 1797588000,
    "bo": null,
@@ -5230,35 +5202,6 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "",
-   "tier": 3,
-   "win": null
-  },
-  {
-   "id": "ID_tVIGsxoa0K_0003",
-   "ts": 1797588000,
-   "bo": 3,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "Direborn Esports",
-     "short": "Db",
-     "logo": "",
-     "page": "Direborn Esports",
-     "score": ""
-    },
-    {
-     "name": "Execration",
-     "short": "XctN",
-     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
-     "page": "Execration",
-     "score": "",
-     "od": 7408845
-    }
-   ],
-   "tour": "EPL/World Series/Southeast Asia/21",
-   "tourName": "EPL World SEA S21",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
    "tier": 3,
    "win": null
   },
@@ -5295,7 +5238,7 @@
    "id": "ID_5Nl1trsicB_R01-M003",
    "ts": 1797595200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "TORONTOTOKYO Team",
@@ -5310,15 +5253,15 @@
      "short": "Gorgc",
      "logo": "",
      "page": "Gorgc Team (1win Streamers League)",
-     "score": "1"
+     "score": "2"
     }
    ],
    "tour": "1win Streamers League/4",
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_7yTGuiOo3C_0002",
@@ -5388,7 +5331,7 @@
      "short": "YeS",
      "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "0",
+     "score": "1",
      "od": 2576071
     },
     {
@@ -5409,7 +5352,7 @@
   },
   {
    "id": "ID_5Nl1trsicB_R02-M001",
-   "ts": 1797606000,
+   "ts": 1797604800,
    "bo": null,
    "state": "live",
    "teams": [
@@ -5425,7 +5368,7 @@
      "short": "gpk",
      "logo": "",
      "page": "Gpk Team (1win Streamers League)",
-     "score": "0"
+     "score": "1"
     }
    ],
    "tour": "1win Streamers League/4",
@@ -5465,7 +5408,7 @@
   },
   {
    "id": "ID_BqrmfNQy6C_0003",
-   "ts": 1797609600,
+   "ts": 1797613200,
    "bo": null,
    "state": "upcoming",
    "teams": [
@@ -6777,6 +6720,35 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIH_0002",
+   "ts": 1797850800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "MODUS",
+     "short": "MODUS",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
+     "page": "MODUS",
+     "score": "",
+     "od": 7299465
+    },
+    {
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "",
+     "page": "Legends Gaming",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
    "tier": 3,
    "win": null
   }
