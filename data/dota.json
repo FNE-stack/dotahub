@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:17:01+00:00",
+ "updated": "2026-12-18T18:40:54+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5465,7 +5465,7 @@
   },
   {
    "id": "ID_YsSM9q8qCL_R01-M002",
-   "ts": 1797616800,
+   "ts": 1797618000,
    "bo": null,
    "state": "live",
    "teams": [
@@ -5474,14 +5474,14 @@
      "short": "Avice",
      "logo": "",
      "page": "Avice Team (1win Streamers League)",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "lizok ssk Team",
      "short": "lizok",
      "logo": "",
      "page": "Lizok ssk Team (1win Streamers League)",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "1win Streamers League/4",
@@ -5493,7 +5493,7 @@
   },
   {
    "id": "ID_BqrmfNQy6C_0004",
-   "ts": 1797620400,
+   "ts": 1797622200,
    "bo": null,
    "state": "upcoming",
    "teams": [
