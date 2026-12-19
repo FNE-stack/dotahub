@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:12:31+00:00",
+ "updated": "2026-12-19T15:40:49+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5931,8 +5931,37 @@
    "win": 0
   },
   {
+   "id": "ID_FiEX6qWyIF_0003",
+   "ts": 1797693300,
+   "bo": null,
+   "state": "live",
+   "teams": [
+    {
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
+     "score": "0",
+     "od": 2576071
+    },
+    {
+     "name": "Monaspa",
+     "short": "Mnsp",
+     "logo": "",
+     "page": "Monaspa",
+     "score": "0"
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_YsSM9q8qCL_R02-M002",
-   "ts": 1797692400,
+   "ts": 1797693600,
    "bo": null,
    "state": "live",
    "teams": [
@@ -5941,49 +5970,20 @@
      "short": "lizok",
      "logo": "",
      "page": "Lizok ssk Team (1win Streamers League)",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Avice Team",
      "short": "Avice",
      "logo": "",
      "page": "Avice Team (1win Streamers League)",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "1win Streamers League/4",
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
-   "tier": 3,
-   "win": null
-  },
-  {
-   "id": "ID_FiEX6qWyIF_0003",
-   "ts": 1797693300,
-   "bo": null,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "Yellow Submarine",
-     "short": "YeS",
-     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
-     "page": "Yellow Submarine",
-     "score": "",
-     "od": 2576071
-    },
-    {
-     "name": "Monaspa",
-     "short": "Mnsp",
-     "logo": "",
-     "page": "Monaspa",
-     "score": ""
-    }
-   ],
-   "tour": "NarodCast/CIS Battle/5",
-   "tourName": "CIS Battle 5",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
    "tier": 3,
    "win": null
   },
