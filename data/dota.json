@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:20:16+00:00",
+ "updated": "2026-12-19T08:16:36+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5692,7 +5692,7 @@
    "id": "ID_FiEX6qWyIF_0001",
    "ts": 1797667200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Level UP",
@@ -5721,7 +5721,7 @@
    "id": "ID_aX67uG1Y8r_R01-M003",
    "ts": 1797667200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Resilience",
@@ -5750,7 +5750,7 @@
    "id": "ID_aX67uG1Y8r_R01-M004",
    "ts": 1797667200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Tidebound",
