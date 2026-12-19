@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:42:17+00:00",
+ "updated": "2026-12-19T02:40:27+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5463,7 +5463,7 @@
    "id": "ID_YsSM9q8qCL_R01-M003",
    "ts": 1797633900,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "zxcursed Team",
@@ -5478,15 +5478,15 @@
      "short": "Avice",
      "logo": "",
      "page": "Avice Team (1win Streamers League)",
-     "score": "1"
+     "score": "2"
     }
    ],
    "tour": "1win Streamers League/4",
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_P8FRGMLpXr_R02-M001",
@@ -6019,10 +6019,10 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Avice Team",
+     "short": "Avice",
      "logo": "",
-     "page": "1win Streamers League/4",
+     "page": "Avice Team (1win Streamers League)",
      "score": ""
     }
    ],
