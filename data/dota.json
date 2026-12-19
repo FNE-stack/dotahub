@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:40:50+00:00",
+ "updated": "2026-12-19T18:14:53+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -12,16 +12,18 @@
     {
      "name": "Team Spirit",
      "short": "TSpirit",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
      "page": "Team Spirit",
-     "score": "0"
+     "score": "0",
+     "od": 7119388
     },
     {
      "name": "LGD Gaming",
      "short": "LGD",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/15.png",
      "page": "LGD Gaming",
-     "score": "2"
+     "score": "2",
+     "od": 15
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -40,16 +42,18 @@
     {
      "name": "Team Yandex",
      "short": "Yandex",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
      "page": "Team Yandex",
-     "score": "2"
+     "score": "2",
+     "od": 9823272
     },
     {
      "name": "Natus Vincere",
      "short": "NAVI",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
      "page": "Natus Vincere",
-     "score": "0"
+     "score": "0",
+     "od": 36
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -68,16 +72,18 @@
     {
      "name": "Team Nemesis",
      "short": "Nem",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/16578975333650734744/040492179D9E0E83DA0559848D88CFC17A1EFCAC/",
      "page": "Team Nemesis",
-     "score": "2"
+     "score": "2",
+     "od": 9691969
     },
     {
      "name": "Team Tidebound",
      "short": "Tidebd",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
      "page": "Team Tidebound",
-     "score": "0"
+     "score": "0",
+     "od": 9640842
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -96,9 +102,10 @@
     {
      "name": "Team Resilience",
      "short": "TR",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
      "page": "Team Resilience",
-     "score": "1"
+     "score": "1",
+     "od": 5017210
     },
     {
      "name": "Team Lynx",
@@ -124,9 +131,10 @@
     {
      "name": "DO KONCA",
      "short": "KONCA",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
      "page": "DO KONCA",
-     "score": "2"
+     "score": "2",
+     "od": 10331139
     },
     {
      "name": "IC x Insanity",
@@ -152,16 +160,18 @@
     {
      "name": "Yellow Submarine",
      "short": "YeS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "1"
+     "score": "1",
+     "od": 2576071
     },
     {
      "name": "CyberHero",
      "short": "CHero",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
      "page": "CyberHero",
-     "score": "2"
+     "score": "2",
+     "od": 10282069
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -180,9 +190,10 @@
     {
      "name": "PARIVISION",
      "short": "PARI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11751543457229798134/1569CC553CB72963C8EC4C3F807EE50DA925BDC2/",
      "page": "PARIVISION",
-     "score": "1"
+     "score": "1",
+     "od": 9824702
     },
     {
      "name": "1w Team",
@@ -208,16 +219,18 @@
     {
      "name": "GamerLegion",
      "short": "GL",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/13245379764580870318/1048428BEFAC87EC1C64E15706A4758A173B5BFB/",
      "page": "GamerLegion",
-     "score": "2"
+     "score": "2",
+     "od": 9964962
     },
     {
      "name": "Froglings",
      "short": "Frogs",
      "logo": "",
      "page": "Froglings",
-     "score": "1"
+     "score": "1",
+     "od": 10331884
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -320,16 +333,18 @@
     {
      "name": "Natus Vincere",
      "short": "NAVI",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
      "page": "Natus Vincere",
-     "score": "2"
+     "score": "2",
+     "od": 36
     },
     {
      "name": "Xtreme Gaming",
      "short": "XG",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
      "page": "Xtreme Gaming",
-     "score": "0"
+     "score": "0",
+     "od": 8261500
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -348,16 +363,18 @@
     {
      "name": "Team Liquid",
      "short": "Liquid",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
      "page": "Team Liquid",
-     "score": "0"
+     "score": "0",
+     "od": 2163
     },
     {
      "name": "Team Yandex",
      "short": "Yandex",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
      "page": "Team Yandex",
-     "score": "2"
+     "score": "2",
+     "od": 9823272
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -376,16 +393,18 @@
     {
      "name": "PlayTime",
      "short": "PTime",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
      "page": "PlayTime",
-     "score": "2"
+     "score": "2",
+     "od": 10020555
     },
     {
      "name": "Team Nemesis",
      "short": "Nem",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/16578975333650734744/040492179D9E0E83DA0559848D88CFC17A1EFCAC/",
      "page": "Team Nemesis",
-     "score": "0"
+     "score": "0",
+     "od": 9691969
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -404,16 +423,18 @@
     {
      "name": "RISE",
      "short": "RISE",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/17962831887479274263/36E9886B8A32CC0CF29B87C307FF7E6FA25D88A8/",
      "page": "RISE (team)",
-     "score": "2"
+     "score": "2",
+     "od": 10348482
     },
     {
      "name": "Team Tidebound",
      "short": "Tidebd",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
      "page": "Team Tidebound",
-     "score": "1"
+     "score": "1",
+     "od": 9640842
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -432,16 +453,18 @@
     {
      "name": "PARIVISION",
      "short": "PARI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11751543457229798134/1569CC553CB72963C8EC4C3F807EE50DA925BDC2/",
      "page": "PARIVISION",
-     "score": "2"
+     "score": "2",
+     "od": 9824702
     },
     {
      "name": "Aurora Gaming",
      "short": "Aurora",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/12718684494192239317/812E31EF22D232EFE1F1F147940F3D3BEE55D40D/",
      "page": "Aurora Gaming",
-     "score": "0"
+     "score": "0",
+     "od": 9467224
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -460,9 +483,10 @@
     {
      "name": "OG",
      "short": "OG",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2586976.png",
      "page": "OG",
-     "score": "1"
+     "score": "1",
+     "od": 2586976
     },
     {
      "name": "1w Team",
@@ -488,16 +512,18 @@
     {
      "name": "DO KONCA",
      "short": "KONCA",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
      "page": "DO KONCA",
-     "score": "2"
+     "score": "2",
+     "od": 10331139
     },
     {
      "name": "HULIGANI",
      "short": "HULI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
      "page": "HULIGANI",
-     "score": "0"
+     "score": "0",
+     "od": 10149530
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -516,9 +542,10 @@
     {
      "name": "Yellow Submarine",
      "short": "YeS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "2"
+     "score": "2",
+     "od": 2576071
     },
     {
      "name": "Team Lynx",
@@ -544,16 +571,18 @@
     {
      "name": "Team Spirit",
      "short": "TSpirit",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
      "page": "Team Spirit",
-     "score": "2"
+     "score": "2",
+     "od": 7119388
     },
     {
      "name": "LEGION",
      "short": "LEGION",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/13029747532764537483/51432AE9B0B47F121AF64AE681E3C92ACC35831F/",
      "page": "LEGION (team)",
-     "score": "0"
+     "score": "0",
+     "od": 10291652
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -572,9 +601,10 @@
     {
      "name": "GamerLegion",
      "short": "GL",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/13245379764580870318/1048428BEFAC87EC1C64E15706A4758A173B5BFB/",
      "page": "GamerLegion",
-     "score": "2"
+     "score": "2",
+     "od": 9964962
     },
     {
      "name": "IC x Insanity",
@@ -600,16 +630,18 @@
     {
      "name": "LGD Gaming",
      "short": "LGD",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/15.png",
      "page": "LGD Gaming",
-     "score": "0"
+     "score": "0",
+     "od": 15
     },
     {
      "name": "CyberHero",
      "short": "CHero",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
      "page": "CyberHero",
-     "score": "2"
+     "score": "2",
+     "od": 10282069
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -628,16 +660,18 @@
     {
      "name": "Team Resilience",
      "short": "TR",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
      "page": "Team Resilience",
-     "score": "0"
+     "score": "0",
+     "od": 5017210
     },
     {
      "name": "Froglings",
      "short": "Frogs",
      "logo": "",
      "page": "Froglings",
-     "score": "2"
+     "score": "2",
+     "od": 10331884
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -656,16 +690,18 @@
     {
      "name": "Natus Vincere",
      "short": "NAVI",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
      "page": "Natus Vincere",
-     "score": "1"
+     "score": "1",
+     "od": 36
     },
     {
      "name": "Team Liquid",
      "short": "Liquid",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
      "page": "Team Liquid",
-     "score": "2"
+     "score": "2",
+     "od": 2163
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -684,9 +720,10 @@
     {
      "name": "Team Yandex",
      "short": "Yandex",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
      "page": "Team Yandex",
-     "score": "2"
+     "score": "2",
+     "od": 9823272
     },
     {
      "name": "1w Team",
@@ -712,16 +749,18 @@
     {
      "name": "PlayTime",
      "short": "PTime",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
      "page": "PlayTime",
-     "score": "0"
+     "score": "0",
+     "od": 10020555
     },
     {
      "name": "DO KONCA",
      "short": "KONCA",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
      "page": "DO KONCA",
-     "score": "2"
+     "score": "2",
+     "od": 10331139
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -740,9 +779,10 @@
     {
      "name": "RISE",
      "short": "RISE",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/17962831887479274263/36E9886B8A32CC0CF29B87C307FF7E6FA25D88A8/",
      "page": "RISE (team)",
-     "score": "2"
+     "score": "2",
+     "od": 10348482
     },
     {
      "name": "Team Lynx",
@@ -768,16 +808,18 @@
     {
      "name": "OG",
      "short": "OG",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2586976.png",
      "page": "OG",
-     "score": "0"
+     "score": "0",
+     "od": 2586976
     },
     {
      "name": "Team Spirit",
      "short": "TSpirit",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
      "page": "Team Spirit",
-     "score": "2"
+     "score": "2",
+     "od": 7119388
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -796,16 +838,18 @@
     {
      "name": "GamerLegion",
      "short": "GL",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/13245379764580870318/1048428BEFAC87EC1C64E15706A4758A173B5BFB/",
      "page": "GamerLegion",
-     "score": "1"
+     "score": "1",
+     "od": 9964962
     },
     {
      "name": "Team Nemesis",
      "short": "Nem",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/16578975333650734744/040492179D9E0E83DA0559848D88CFC17A1EFCAC/",
      "page": "Team Nemesis",
-     "score": "2"
+     "score": "2",
+     "od": 9691969
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -824,16 +868,18 @@
     {
      "name": "Aurora Gaming",
      "short": "Aurora",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/12718684494192239317/812E31EF22D232EFE1F1F147940F3D3BEE55D40D/",
      "page": "Aurora Gaming",
-     "score": "0"
+     "score": "0",
+     "od": 9467224
     },
     {
      "name": "Yellow Submarine",
      "short": "YeS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "2"
+     "score": "2",
+     "od": 2576071
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -852,16 +898,18 @@
     {
      "name": "Team Tidebound",
      "short": "Tidebd",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
      "page": "Team Tidebound",
-     "score": "2"
+     "score": "2",
+     "od": 9640842
     },
     {
      "name": "Team Resilience",
      "short": "TR",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
      "page": "Team Resilience",
-     "score": "1"
+     "score": "1",
+     "od": 5017210
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -880,16 +928,18 @@
     {
      "name": "PARIVISION",
      "short": "PARI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11751543457229798134/1569CC553CB72963C8EC4C3F807EE50DA925BDC2/",
      "page": "PARIVISION",
-     "score": "1"
+     "score": "1",
+     "od": 9824702
     },
     {
      "name": "LGD Gaming",
      "short": "LGD",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/15.png",
      "page": "LGD Gaming",
-     "score": "2"
+     "score": "2",
+     "od": 15
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -908,16 +958,18 @@
     {
      "name": "HULIGANI",
      "short": "HULI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
      "page": "HULIGANI",
-     "score": "0"
+     "score": "0",
+     "od": 10149530
     },
     {
      "name": "LEGION",
      "short": "LEGION",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/13029747532764537483/51432AE9B0B47F121AF64AE681E3C92ACC35831F/",
      "page": "LEGION (team)",
-     "score": "2"
+     "score": "2",
+     "od": 10291652
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -945,7 +997,8 @@
      "short": "Frogs",
      "logo": "",
      "page": "Froglings",
-     "score": "2"
+     "score": "2",
+     "od": 10331884
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -964,16 +1017,18 @@
     {
      "name": "Xtreme Gaming",
      "short": "XG",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
      "page": "Xtreme Gaming",
-     "score": "2"
+     "score": "2",
+     "od": 8261500
     },
     {
      "name": "CyberHero",
      "short": "CHero",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
      "page": "CyberHero",
-     "score": "0"
+     "score": "0",
+     "od": 10282069
     }
    ],
    "tour": "DreamLeague/30/Group Stage Round 4-6",
@@ -1027,9 +1082,10 @@
     {
      "name": "PuckChamp",
      "short": "PC",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
      "page": "PuckChamp",
-     "score": "0"
+     "score": "0",
+     "od": 9594647
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -1076,9 +1132,10 @@
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "1"
+     "score": "1",
+     "od": 9600141
     },
     {
      "name": "V",
@@ -1104,9 +1161,10 @@
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "2"
+     "score": "2",
+     "od": 9600141
     },
     {
      "name": "Red John",
@@ -1132,16 +1190,18 @@
     {
      "name": "Kalmychata",
      "short": "Kalm",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
      "page": "Kalmychata",
-     "score": "2"
+     "score": "2",
+     "od": 9850944
     },
     {
      "name": "InterActive Philippines",
      "short": "IAP",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/469813240175223130/ECEF2CE7A335DE8C62F99CE219E166A2F5C78493/",
      "page": "InterActive Philippines",
-     "score": "0"
+     "score": "0",
+     "od": 1648005
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -1195,9 +1255,10 @@
     {
      "name": "Xtreme Gaming",
      "short": "XG",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
      "page": "Xtreme Gaming",
-     "score": "0"
+     "score": "0",
+     "od": 8261500
     }
    ],
    "tour": "DreamLeague/30",
@@ -1244,16 +1305,18 @@
     {
      "name": "Team Yandex",
      "short": "Yandex",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
      "page": "Team Yandex",
-     "score": "2"
+     "score": "2",
+     "od": 9823272
     },
     {
      "name": "DO KONCA",
      "short": "KONCA",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
      "page": "DO KONCA",
-     "score": "0"
+     "score": "0",
+     "od": 10331139
     }
    ],
    "tour": "DreamLeague/30",
@@ -1272,9 +1335,10 @@
     {
      "name": "PuckChamp",
      "short": "PC",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
      "page": "PuckChamp",
-     "score": "0"
+     "score": "0",
+     "od": 9594647
     },
     {
      "name": "Team Lynx",
@@ -1300,16 +1364,18 @@
     {
      "name": "Natus Vincere",
      "short": "NAVI",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
      "page": "Natus Vincere",
-     "score": "2"
+     "score": "2",
+     "od": 36
     },
     {
      "name": "Team Spirit",
      "short": "TSpirit",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
      "page": "Team Spirit",
-     "score": "0"
+     "score": "0",
+     "od": 7119388
     }
    ],
    "tour": "DreamLeague/30",
@@ -1328,9 +1394,10 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "0"
+     "score": "0",
+     "od": 7299465
     },
     {
      "name": "Team Synapse",
@@ -1412,9 +1479,10 @@
     {
      "name": "InterActive Philippines",
      "short": "IAP",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/469813240175223130/ECEF2CE7A335DE8C62F99CE219E166A2F5C78493/",
      "page": "InterActive Philippines",
-     "score": "1"
+     "score": "1",
+     "od": 1648005
     },
     {
      "name": "V",
@@ -1440,16 +1508,18 @@
     {
      "name": "Team Liquid",
      "short": "Liquid",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
      "page": "Team Liquid",
-     "score": "2"
+     "score": "2",
+     "od": 2163
     },
     {
      "name": "LGD Gaming",
      "short": "LGD",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/15.png",
      "page": "LGD Gaming",
-     "score": "0"
+     "score": "0",
+     "od": 15
     }
    ],
    "tour": "DreamLeague/30",
@@ -1468,9 +1538,10 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "2"
+     "score": "2",
+     "od": 7299465
     },
     {
      "name": "Legends Gaming",
@@ -1496,9 +1567,10 @@
     {
      "name": "Team Yandex",
      "short": "Yandex",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
      "page": "Team Yandex",
-     "score": "2"
+     "score": "2",
+     "od": 9823272
     },
     {
      "name": "1w Team",
@@ -1552,16 +1624,18 @@
     {
      "name": "Natus Vincere",
      "short": "NAVI",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
      "page": "Natus Vincere",
-     "score": "1"
+     "score": "1",
+     "od": 36
     },
     {
      "name": "Team Liquid",
      "short": "Liquid",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
      "page": "Team Liquid",
-     "score": "2"
+     "score": "2",
+     "od": 2163
     }
    ],
    "tour": "DreamLeague/30",
@@ -1587,9 +1661,10 @@
     {
      "name": "Kalmychata",
      "short": "Kalm",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
      "page": "Kalmychata",
-     "score": "2"
+     "score": "2",
+     "od": 9850944
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -1699,9 +1774,10 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "2"
+     "score": "2",
+     "od": 7299465
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -1720,16 +1796,18 @@
     {
      "name": "DO KONCA",
      "short": "KONCA",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
      "page": "DO KONCA",
-     "score": "2"
+     "score": "2",
+     "od": 10331139
     },
     {
      "name": "Xtreme Gaming",
      "short": "XG",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
      "page": "Xtreme Gaming",
-     "score": "0"
+     "score": "0",
+     "od": 8261500
     }
    ],
    "tour": "DreamLeague/30",
@@ -1755,9 +1833,10 @@
     {
      "name": "Kalmychata",
      "short": "Kalm",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
      "page": "Kalmychata",
-     "score": "2"
+     "score": "2",
+     "od": 9850944
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -1776,16 +1855,18 @@
     {
      "name": "Team Spirit",
      "short": "TSpirit",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
      "page": "Team Spirit",
-     "score": "2"
+     "score": "2",
+     "od": 7119388
     },
     {
      "name": "LGD Gaming",
      "short": "LGD",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/15.png",
      "page": "LGD Gaming",
-     "score": "1"
+     "score": "1",
+     "od": 15
     }
    ],
    "tour": "DreamLeague/30",
@@ -1832,16 +1913,18 @@
     {
      "name": "Natus Vincere",
      "short": "NAVI",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
      "page": "Natus Vincere",
-     "score": "0"
+     "score": "0",
+     "od": 36
     },
     {
      "name": "DO KONCA",
      "short": "KONCA",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
      "page": "DO KONCA",
-     "score": "2"
+     "score": "2",
+     "od": 10331139
     }
    ],
    "tour": "DreamLeague/30",
@@ -2056,9 +2139,10 @@
     {
      "name": "Execration",
      "short": "XctN",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
      "page": "Execration",
-     "score": "0"
+     "score": "0",
+     "od": 7408845
     },
     {
      "name": "Yangon Galacticos",
@@ -2091,9 +2175,10 @@
     {
      "name": "Team Spirit",
      "short": "TSpirit",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
      "page": "Team Spirit",
-     "score": "1"
+     "score": "1",
+     "od": 7119388
     }
    ],
    "tour": "DreamLeague/30",
@@ -2112,9 +2197,10 @@
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "2"
+     "score": "2",
+     "od": 9600141
     },
     {
      "name": "IC x Insanity",
@@ -2140,16 +2226,18 @@
     {
      "name": "Team Yandex",
      "short": "Yandex",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
      "page": "Team Yandex",
-     "score": "2"
+     "score": "2",
+     "od": 9823272
     },
     {
      "name": "Team Liquid",
      "short": "Liquid",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
      "page": "Team Liquid",
-     "score": "0"
+     "score": "0",
+     "od": 2163
     }
    ],
    "tour": "DreamLeague/30",
@@ -2168,16 +2256,18 @@
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "0"
+     "score": "0",
+     "od": 9600141
     },
     {
      "name": "Kalmychata",
      "short": "Kalm",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
      "page": "Kalmychata",
-     "score": "2"
+     "score": "2",
+     "od": 9850944
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -2196,9 +2286,10 @@
     {
      "name": "DO KONCA",
      "short": "KONCA",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/16741709553350469130/3C8E810A79DAA472BCB45CF6209AF01417EB9369/",
      "page": "DO KONCA",
-     "score": "0"
+     "score": "0",
+     "od": 10331139
     },
     {
      "name": "1w Team",
@@ -2231,9 +2322,10 @@
     {
      "name": "PuckChamp",
      "short": "PC",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
      "page": "PuckChamp",
-     "score": "0"
+     "score": "0",
+     "od": 9594647
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -2371,9 +2463,10 @@
     {
      "name": "InterActive Philippines",
      "short": "IAP",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/469813240175223130/ECEF2CE7A335DE8C62F99CE219E166A2F5C78493/",
      "page": "InterActive Philippines",
-     "score": "1"
+     "score": "1",
+     "od": 1648005
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -2392,9 +2485,10 @@
     {
      "name": "Execration",
      "short": "XctN",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
      "page": "Execration",
-     "score": "0"
+     "score": "0",
+     "od": 7408845
     },
     {
      "name": "RyVex Esports",
@@ -2420,9 +2514,10 @@
     {
      "name": "Team Liquid",
      "short": "Liquid",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
      "page": "Team Liquid",
-     "score": "2"
+     "score": "2",
+     "od": 2163
     },
     {
      "name": "1w Team",
@@ -2476,16 +2571,18 @@
     {
      "name": "Team Yandex",
      "short": "Yandex",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
      "page": "Team Yandex",
-     "score": "2"
+     "score": "2",
+     "od": 9823272
     },
     {
      "name": "Team Liquid",
      "short": "Liquid",
-     "logo": "",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
      "page": "Team Liquid",
-     "score": "3"
+     "score": "3",
+     "od": 2163
     }
    ],
    "tour": "DreamLeague/30",
@@ -2504,16 +2601,18 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "2"
+     "score": "2",
+     "od": 7299465
     },
     {
      "name": "PuckChamp",
      "short": "PC",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
      "page": "PuckChamp",
-     "score": "0"
+     "score": "0",
+     "od": 9594647
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -2532,9 +2631,10 @@
     {
      "name": "Kalmychata",
      "short": "Kalm",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
      "page": "Kalmychata",
-     "score": "2"
+     "score": "2",
+     "od": 9850944
     },
     {
      "name": "V",
@@ -2672,9 +2772,10 @@
     {
      "name": "InterActive Philippines",
      "short": "IAP",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/469813240175223130/ECEF2CE7A335DE8C62F99CE219E166A2F5C78493/",
      "page": "InterActive Philippines",
-     "score": "2"
+     "score": "2",
+     "od": 1648005
     },
     {
      "name": "Red John",
@@ -2728,9 +2829,10 @@
     {
      "name": "Level UP",
      "short": "LVLUP",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
      "page": "Level UP",
-     "score": "0"
+     "score": "0",
+     "od": 9256405
     },
     {
      "name": "4Pirates",
@@ -2784,9 +2886,10 @@
     {
      "name": "PuckChamp",
      "short": "PC",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
      "page": "PuckChamp",
-     "score": "1"
+     "score": "1",
+     "od": 9594647
     },
     {
      "name": "Legends Gaming",
@@ -2819,9 +2922,10 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "2"
+     "score": "2",
+     "od": 7299465
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -2875,9 +2979,10 @@
     {
      "name": "Level UP",
      "short": "LVLUP",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
      "page": "Level UP",
-     "score": "0"
+     "score": "0",
+     "od": 9256405
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -2931,9 +3036,10 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "2"
+     "score": "2",
+     "od": 7299465
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -3036,16 +3142,18 @@
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "2"
+     "score": "2",
+     "od": 9600141
     },
     {
      "name": "InterActive Philippines",
      "short": "IAP",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/469813240175223130/ECEF2CE7A335DE8C62F99CE219E166A2F5C78493/",
      "page": "InterActive Philippines",
-     "score": "0"
+     "score": "0",
+     "od": 1648005
     }
    ],
    "tour": "EPL/Masters/4/Play-In",
@@ -3064,16 +3172,18 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "2"
+     "score": "2",
+     "od": 7299465
     },
     {
      "name": "Level UP",
      "short": "LVLUP",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
      "page": "Level UP",
-     "score": "0"
+     "score": "0",
+     "od": 9256405
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -3092,9 +3202,10 @@
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "1"
+     "score": "1",
+     "od": 9600141
     },
     {
      "name": "V",
@@ -3120,9 +3231,10 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "2"
+     "score": "2",
+     "od": 7299465
     },
     {
      "name": "4Pirates",
@@ -3211,9 +3323,10 @@
     {
      "name": "Level UP",
      "short": "LVLUP",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
      "page": "Level UP",
-     "score": "0"
+     "score": "0",
+     "od": 9256405
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -3260,16 +3373,18 @@
     {
      "name": "Indonesia",
      "short": "IDN",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
      "page": "Indonesia",
-     "score": "1"
+     "score": "1",
+     "od": 8936382
     },
     {
      "name": "Mongolia",
      "short": "MGL",
      "logo": "",
      "page": "Mongolia",
-     "score": "0"
+     "score": "0",
+     "od": 9530052
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -3288,9 +3403,10 @@
     {
      "name": "Kazakhstan",
      "short": "KAZ",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/1675864183830585234/AF697455A1538465B35C265CFF2C2F8874EE12EB/",
      "page": "Kazakhstan",
-     "score": "0"
+     "score": "0",
+     "od": 8195590
     },
     {
      "name": "Egypt",
@@ -3316,9 +3432,10 @@
     {
      "name": "North Macedonia",
      "short": "MKD",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/2510275718584745129/3663E6EA51B0F86201DD4CF9A59062C59577FCFA/",
      "page": "North Macedonia",
-     "score": "1"
+     "score": "1",
+     "od": 9162109
     },
     {
      "name": "Venezuela",
@@ -3344,9 +3461,10 @@
     {
      "name": "Execration",
      "short": "XctN",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
      "page": "Execration",
-     "score": "2"
+     "score": "2",
+     "od": 7408845
     },
     {
      "name": "Resp Gaming",
@@ -3372,16 +3490,18 @@
     {
      "name": "Indonesia",
      "short": "IDN",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
      "page": "Indonesia",
-     "score": "1"
+     "score": "1",
+     "od": 8936382
     },
     {
      "name": "Kazakhstan",
      "short": "KAZ",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/1675864183830585234/AF697455A1538465B35C265CFF2C2F8874EE12EB/",
      "page": "Kazakhstan",
-     "score": "0"
+     "score": "0",
+     "od": 8195590
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -3402,14 +3522,16 @@
      "short": "MGL",
      "logo": "",
      "page": "Mongolia",
-     "score": "1"
+     "score": "1",
+     "od": 9530052
     },
     {
      "name": "North Macedonia",
      "short": "MKD",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/2510275718584745129/3663E6EA51B0F86201DD4CF9A59062C59577FCFA/",
      "page": "North Macedonia",
-     "score": "0"
+     "score": "0",
+     "od": 9162109
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -3486,7 +3608,8 @@
      "short": "BLR",
      "logo": "",
      "page": "Belarus",
-     "score": "1"
+     "score": "1",
+     "od": 10370507
     },
     {
      "name": "Argentina",
@@ -3605,7 +3728,8 @@
      "short": "BLR",
      "logo": "",
      "page": "Belarus",
-     "score": "1"
+     "score": "1",
+     "od": 10370507
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -3687,9 +3811,10 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "2"
+     "score": "2",
+     "od": 7299465
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -3736,9 +3861,10 @@
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "2"
+     "score": "2",
+     "od": 9600141
     },
     {
      "name": "Team Synapse",
@@ -3771,9 +3897,10 @@
     {
      "name": "zxcursed Team",
      "short": "zxc",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1770446860584614386/A581A2A95F6160B9CF9FF22BDF956875FDFAC2CA/",
      "page": "Zxcursed Team (1win Streamers League)",
-     "score": "0"
+     "score": "0",
+     "od": 8300351
     }
    ],
    "tour": "1win Streamers League/4",
@@ -3799,9 +3926,10 @@
     {
      "name": "CyberHero",
      "short": "CHero",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
      "page": "CyberHero",
-     "score": "2"
+     "score": "2",
+     "od": 10282069
     }
    ],
    "tour": "EPL/Masters/4",
@@ -3827,9 +3955,10 @@
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "1"
+     "score": "1",
+     "od": 9600141
     }
    ],
    "tour": "Esports Pro Circuit/4",
@@ -3911,9 +4040,10 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "W"
+     "score": "W",
+     "od": 7299465
     }
    ],
    "tour": "EPL/Masters/4",
@@ -3939,9 +4069,10 @@
     {
      "name": "Peru",
      "short": "PER",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/10976329918721107017/77707BDD58E2B2C3C34D66940EF3E3EF1249F0E2/",
      "page": "Peru (El Clásico stack)",
-     "score": "0"
+     "score": "0",
+     "od": 9885130
     }
    ],
    "tour": "1xBet/El Clásico",
@@ -3960,16 +4091,18 @@
     {
      "name": "Indonesia",
      "short": "IDN",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
      "page": "Indonesia",
-     "score": "0"
+     "score": "0",
+     "od": 8936382
     },
     {
      "name": "North Macedonia",
      "short": "MKD",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/2510275718584745129/3663E6EA51B0F86201DD4CF9A59062C59577FCFA/",
      "page": "North Macedonia",
-     "score": "1"
+     "score": "1",
+     "od": 9162109
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -3988,9 +4121,10 @@
     {
      "name": "Kazakhstan",
      "short": "KAZ",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/1675864183830585234/AF697455A1538465B35C265CFF2C2F8874EE12EB/",
      "page": "Kazakhstan",
-     "score": "1"
+     "score": "1",
+     "od": 8195590
     },
     {
      "name": "Venezuela",
@@ -4018,7 +4152,8 @@
      "short": "MGL",
      "logo": "",
      "page": "Mongolia",
-     "score": "1"
+     "score": "1",
+     "od": 9530052
     },
     {
      "name": "Egypt",
@@ -4072,9 +4207,10 @@
     {
      "name": "Indonesia",
      "short": "IDN",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
      "page": "Indonesia",
-     "score": "1"
+     "score": "1",
+     "od": 8936382
     },
     {
      "name": "Venezuela",
@@ -4100,9 +4236,10 @@
     {
      "name": "North Macedonia",
      "short": "MKD",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/2510275718584745129/3663E6EA51B0F86201DD4CF9A59062C59577FCFA/",
      "page": "North Macedonia",
-     "score": "1"
+     "score": "1",
+     "od": 9162109
     },
     {
      "name": "Egypt",
@@ -4130,14 +4267,16 @@
      "short": "MGL",
      "logo": "",
      "page": "Mongolia",
-     "score": "1"
+     "score": "1",
+     "od": 9530052
     },
     {
      "name": "Kazakhstan",
      "short": "KAZ",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/1675864183830585234/AF697455A1538465B35C265CFF2C2F8874EE12EB/",
      "page": "Kazakhstan",
-     "score": "0"
+     "score": "0",
+     "od": 8195590
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -4165,7 +4304,8 @@
      "short": "BLR",
      "logo": "",
      "page": "Belarus",
-     "score": "1"
+     "score": "1",
+     "od": 10370507
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -4298,7 +4438,8 @@
      "short": "BLR",
      "logo": "",
      "page": "Belarus",
-     "score": "1"
+     "score": "1",
+     "od": 10370507
     },
     {
      "name": "South Africa",
@@ -4380,9 +4521,10 @@
     {
      "name": "Kalmychata",
      "short": "Kalm",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
      "page": "Kalmychata",
-     "score": "2"
+     "score": "2",
+     "od": 9850944
     },
     {
      "name": "IC x Insanity",
@@ -4436,16 +4578,18 @@
     {
      "name": "Yellow Submarine",
      "short": "YeS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "1"
+     "score": "1",
+     "od": 2576071
     },
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "2"
+     "score": "2",
+     "od": 7299465
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -4471,9 +4615,10 @@
     {
      "name": "TORONTOTOKYO Team",
      "short": "TTT",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1648847174929751890/BB6E7F83CDDE9762E8B6656E98E4BFFFD734EAFC/",
      "page": "TORONTOTOKYO Team (1win Streamers League)",
-     "score": "1"
+     "score": "1",
+     "od": 8261242
     }
    ],
    "tour": "1win Streamers League/4",
@@ -4492,16 +4637,18 @@
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "1"
+     "score": "1",
+     "od": 9600141
     },
     {
      "name": "CyberHero",
      "short": "CHero",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
      "page": "CyberHero",
-     "score": "2"
+     "score": "2",
+     "od": 10282069
     }
    ],
    "tour": "EPL/Masters/4",
@@ -4576,16 +4723,18 @@
     {
      "name": "HULIGANI",
      "short": "HULI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
      "page": "HULIGANI",
-     "score": "0"
+     "score": "0",
+     "od": 10149530
     },
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "2"
+     "score": "2",
+     "od": 9600141
     }
    ],
    "tour": "EPL/Masters/4",
@@ -4604,9 +4753,10 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "2"
+     "score": "2",
+     "od": 7299465
     },
     {
      "name": "Monaspa",
@@ -4632,16 +4782,18 @@
     {
      "name": "PuckChamp",
      "short": "PC",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
      "page": "PuckChamp",
-     "score": "0"
+     "score": "0",
+     "od": 9594647
     },
     {
      "name": "Yellow Submarine",
      "short": "YeS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "2"
+     "score": "2",
+     "od": 2576071
     }
    ],
    "tour": "EPL/Masters/4",
@@ -4660,9 +4812,10 @@
     {
      "name": "Indonesia",
      "short": "IDN",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
      "page": "Indonesia",
-     "score": "1"
+     "score": "1",
+     "od": 8936382
     },
     {
      "name": "Egypt",
@@ -4690,7 +4843,8 @@
      "short": "MGL",
      "logo": "",
      "page": "Mongolia",
-     "score": "1"
+     "score": "1",
+     "od": 9530052
     },
     {
      "name": "Venezuela",
@@ -4716,16 +4870,18 @@
     {
      "name": "Kazakhstan",
      "short": "KAZ",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/1675864183830585234/AF697455A1538465B35C265CFF2C2F8874EE12EB/",
      "page": "Kazakhstan",
-     "score": "1"
+     "score": "1",
+     "od": 8195590
     },
     {
      "name": "North Macedonia",
      "short": "MKD",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/2510275718584745129/3663E6EA51B0F86201DD4CF9A59062C59577FCFA/",
      "page": "North Macedonia",
-     "score": "0"
+     "score": "0",
+     "od": 9162109
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -4837,7 +4993,8 @@
      "short": "BLR",
      "logo": "",
      "page": "Belarus",
-     "score": "1"
+     "score": "1",
+     "od": 10370507
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -4856,9 +5013,10 @@
     {
      "name": "Indonesia",
      "short": "IDN",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
      "page": "Indonesia",
-     "score": "2"
+     "score": "2",
+     "od": 8936382
     },
     {
      "name": "Argentina",
@@ -4891,9 +5049,10 @@
     {
      "name": "North Macedonia",
      "short": "MKD",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/2510275718584745129/3663E6EA51B0F86201DD4CF9A59062C59577FCFA/",
      "page": "North Macedonia",
-     "score": "2"
+     "score": "2",
+     "od": 9162109
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -4970,7 +5129,8 @@
      "short": "MGL",
      "logo": "",
      "page": "Mongolia",
-     "score": "2"
+     "score": "2",
+     "od": 9530052
     },
     {
      "name": "Greece",
@@ -4998,14 +5158,16 @@
      "short": "BLR",
      "logo": "",
      "page": "Belarus",
-     "score": "2"
+     "score": "2",
+     "od": 10370507
     },
     {
      "name": "Kazakhstan",
      "short": "KAZ",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/1675864183830585234/AF697455A1538465B35C265CFF2C2F8874EE12EB/",
      "page": "Kazakhstan",
-     "score": "0"
+     "score": "0",
+     "od": 8195590
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -5059,9 +5221,10 @@
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "2"
+     "score": "2",
+     "od": 9600141
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -5080,9 +5243,10 @@
     {
      "name": "TORONTOTOKYO Team",
      "short": "TTT",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1648847174929751890/BB6E7F83CDDE9762E8B6656E98E4BFFFD734EAFC/",
      "page": "TORONTOTOKYO Team (1win Streamers League)",
-     "score": "1"
+     "score": "1",
+     "od": 8261242
     },
     {
      "name": "Gorgc Team",
@@ -5115,9 +5279,10 @@
     {
      "name": "PuckChamp",
      "short": "PC",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
      "page": "PuckChamp",
-     "score": "1"
+     "score": "1",
+     "od": 9594647
     }
    ],
    "tour": "EPL/Masters/4",
@@ -5136,16 +5301,18 @@
     {
      "name": "Yellow Submarine",
      "short": "YeS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "2"
+     "score": "2",
+     "od": 2576071
     },
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "0"
+     "score": "0",
+     "od": 9600141
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -5192,16 +5359,18 @@
     {
      "name": "CyberHero",
      "short": "CHero",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
      "page": "CyberHero",
-     "score": "1"
+     "score": "1",
+     "od": 10282069
     },
     {
      "name": "HULIGANI",
      "short": "HULI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
      "page": "HULIGANI",
-     "score": "2"
+     "score": "2",
+     "od": 10149530
     }
    ],
    "tour": "EPL/Masters/4",
@@ -5283,9 +5452,10 @@
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "2"
+     "score": "2",
+     "od": 9600141
     }
    ],
    "tour": "EPL/Masters/4",
@@ -5304,9 +5474,10 @@
     {
      "name": "zxcursed Team",
      "short": "zxc",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1770446860584614386/A581A2A95F6160B9CF9FF22BDF956875FDFAC2CA/",
      "page": "Zxcursed Team (1win Streamers League)",
-     "score": "1"
+     "score": "1",
+     "od": 8300351
     },
     {
      "name": "Avice Team",
@@ -5332,16 +5503,18 @@
     {
      "name": "Indonesia",
      "short": "IDN",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
      "page": "Indonesia",
-     "score": "2"
+     "score": "2",
+     "od": 8936382
     },
     {
      "name": "North Macedonia",
      "short": "MKD",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/2510275718584745129/3663E6EA51B0F86201DD4CF9A59062C59577FCFA/",
      "page": "North Macedonia",
-     "score": "0"
+     "score": "0",
+     "od": 9162109
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -5362,14 +5535,16 @@
      "short": "MGL",
      "logo": "",
      "page": "Mongolia",
-     "score": "1"
+     "score": "1",
+     "od": 9530052
     },
     {
      "name": "Belarus",
      "short": "BLR",
      "logo": "",
      "page": "Belarus",
-     "score": "2"
+     "score": "2",
+     "od": 10370507
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -5416,9 +5591,10 @@
     {
      "name": "Xtreme Gaming",
      "short": "XG",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
      "page": "Xtreme Gaming",
-     "score": "2"
+     "score": "2",
+     "od": 8261500
     },
     {
      "name": "Yakult Brothers.QuestionMark",
@@ -5444,9 +5620,10 @@
     {
      "name": "Team Tidebound",
      "short": "Tidebd",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
      "page": "Team Tidebound",
-     "score": "2"
+     "score": "2",
+     "od": 9640842
     },
     {
      "name": "Resp Gaming",
@@ -5472,9 +5649,10 @@
     {
      "name": "Level UP",
      "short": "LVLUP",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
      "page": "Level UP",
-     "score": "FF"
+     "score": "FF",
+     "od": 9256405
     },
     {
      "name": "Legends Gaming",
@@ -5500,16 +5678,18 @@
     {
      "name": "North Macedonia",
      "short": "MKD",
-     "logo": "",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/2510275718584745129/3663E6EA51B0F86201DD4CF9A59062C59577FCFA/",
      "page": "North Macedonia",
-     "score": "0"
+     "score": "0",
+     "od": 9162109
     },
     {
      "name": "Mongolia",
      "short": "MGL",
      "logo": "",
      "page": "Mongolia",
-     "score": "2"
+     "score": "2",
+     "od": 9530052
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -5528,9 +5708,10 @@
     {
      "name": "Team Resilience",
      "short": "TR",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
      "page": "Team Resilience",
-     "score": "1"
+     "score": "1",
+     "od": 5017210
     },
     {
      "name": "Cloud Rising",
@@ -5556,16 +5737,18 @@
     {
      "name": "Yellow Submarine",
      "short": "YeS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "2"
+     "score": "2",
+     "od": 2576071
     },
     {
      "name": "Kalmychata",
      "short": "Kalm",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
      "page": "Kalmychata",
-     "score": "0"
+     "score": "0",
+     "od": 9850944
     }
    ],
    "tour": "EPL/Masters/4",
@@ -5640,9 +5823,10 @@
     {
      "name": "Team Resilience",
      "short": "TR",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
      "page": "Team Resilience",
-     "score": "2"
+     "score": "2",
+     "od": 5017210
     },
     {
      "name": "Resp Gaming",
@@ -5696,16 +5880,18 @@
     {
      "name": "Kalmychata",
      "short": "Kalm",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
      "page": "Kalmychata",
-     "score": "2"
+     "score": "2",
+     "od": 9850944
     },
     {
      "name": "PuckChamp",
      "short": "PC",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
      "page": "PuckChamp",
-     "score": "0"
+     "score": "0",
+     "od": 9594647
     }
    ],
    "tour": "EPL/Masters/4",
@@ -5724,9 +5910,10 @@
     {
      "name": "Yellow Submarine",
      "short": "YeS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "2"
+     "score": "2",
+     "od": 2576071
     },
     {
      "name": "Monaspa",
@@ -5787,9 +5974,10 @@
     {
      "name": "PuckChamp",
      "short": "PC",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
      "page": "PuckChamp",
-     "score": "0"
+     "score": "0",
+     "od": 9594647
     }
    ],
    "tour": "EPL/Masters/4",
@@ -5808,9 +5996,10 @@
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "0"
+     "score": "0",
+     "od": 9600141
     },
     {
      "name": "ggsel",
@@ -5871,9 +6060,10 @@
     {
      "name": "CyberHero",
      "short": "CHero",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
      "page": "CyberHero",
-     "score": ""
+     "score": "",
+     "od": 10282069
     }
    ],
    "tour": "EPL/Masters/4",
@@ -5892,16 +6082,18 @@
     {
      "name": "Indonesia",
      "short": "IDN",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
      "page": "Indonesia",
-     "score": ""
+     "score": "",
+     "od": 8936382
     },
     {
      "name": "Belarus",
      "short": "BLR",
      "logo": "",
      "page": "Belarus",
-     "score": ""
+     "score": "",
+     "od": 10370507
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -5920,9 +6112,10 @@
     {
      "name": "Execration",
      "short": "XctN",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
      "page": "Execration",
-     "score": ""
+     "score": "",
+     "od": 7408845
     },
     {
      "name": "Su4 Gaming",
@@ -5948,9 +6141,10 @@
     {
      "name": "Xtreme Gaming",
      "short": "XG",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
      "page": "Xtreme Gaming",
-     "score": ""
+     "score": "",
+     "od": 8261500
     },
     {
      "name": "Yakult Brothers",
@@ -5983,9 +6177,10 @@
     {
      "name": "Team Tidebound",
      "short": "Tidebd",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
      "page": "Team Tidebound",
-     "score": ""
+     "score": "",
+     "od": 9640842
     }
    ],
    "tour": "ESL/Challenger China/4",
@@ -6004,9 +6199,10 @@
     {
      "name": "Execration",
      "short": "XctN",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
      "page": "Execration",
-     "score": ""
+     "score": "",
+     "od": 7408845
     },
     {
      "name": "Team Nemesis Academy",
@@ -6067,9 +6263,10 @@
     {
      "name": "Team Resilience",
      "short": "TR",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
      "page": "Team Resilience",
-     "score": ""
+     "score": "",
+     "od": 5017210
     }
    ],
    "tour": "ESL/Challenger China/4",
@@ -6151,9 +6348,10 @@
     {
      "name": "Yellow Submarine",
      "short": "YeS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": ""
+     "score": "",
+     "od": 2576071
     }
    ],
    "tour": "EPL/Masters/4",
@@ -6256,9 +6454,10 @@
     {
      "name": "Yellow Submarine",
      "short": "YeS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": ""
+     "score": "",
+     "od": 2576071
     },
     {
      "name": "Legends Gaming",
@@ -6480,9 +6679,10 @@
     {
      "name": "HULIGANI",
      "short": "HULI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
      "page": "HULIGANI",
-     "score": ""
+     "score": "",
+     "od": 10149530
     },
     {
      "name": "V",
@@ -6508,9 +6708,10 @@
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": ""
+     "score": "",
+     "od": 9600141
     },
     {
      "name": "4Pirates",
@@ -6543,9 +6744,10 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": ""
+     "score": "",
+     "od": 7299465
     }
    ],
    "tour": "EPL/Masters/4",
@@ -6599,9 +6801,10 @@
     {
      "name": "Execration",
      "short": "XctN",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
      "page": "Execration",
-     "score": ""
+     "score": "",
+     "od": 7408845
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
@@ -6627,9 +6830,10 @@
     {
      "name": "Level UP",
      "short": "LVLUP",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
      "page": "Level UP",
-     "score": ""
+     "score": "",
+     "od": 9256405
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -6676,9 +6880,10 @@
     {
      "name": "CyberHero",
      "short": "CHero",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
      "page": "CyberHero",
-     "score": ""
+     "score": "",
+     "od": 10282069
     },
     {
      "name": "V",
@@ -6704,9 +6909,10 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": ""
+     "score": "",
+     "od": 7299465
     },
     {
      "name": "Legends Gaming",
@@ -6767,9 +6973,10 @@
     {
      "name": "HULIGANI",
      "short": "HULI",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
      "page": "HULIGANI",
-     "score": ""
+     "score": "",
+     "od": 10149530
     }
    ],
    "tour": "EPL/Masters/4",
@@ -6788,9 +6995,10 @@
     {
      "name": "Yellow Submarine",
      "short": "YeS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": ""
+     "score": "",
+     "od": 2576071
     },
     {
      "name": "7Hope eSports",
@@ -6844,16 +7052,18 @@
     {
      "name": "Yellow Submarine",
      "short": "YeS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": ""
+     "score": "",
+     "od": 2576071
     },
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": ""
+     "score": "",
+     "od": 7299465
     }
    ],
    "tour": "EPL/Masters/4",
@@ -6872,9 +7082,10 @@
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": ""
+     "score": "",
+     "od": 9600141
     },
     {
      "name": "Team Spirit Academy",
@@ -7040,9 +7251,10 @@
     {
      "name": "Yellow Submarine",
      "short": "YeS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": ""
+     "score": "",
+     "od": 2576071
     },
     {
      "name": "Team Spirit Academy",
@@ -7068,9 +7280,10 @@
     {
      "name": "Zero Tenacity",
      "short": "Z10",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": ""
+     "score": "",
+     "od": 9600141
     },
     {
      "name": "Monaspa",
@@ -7096,16 +7309,18 @@
     {
      "name": "MODUS",
      "short": "MODUS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": ""
+     "score": "",
+     "od": 7299465
     },
     {
      "name": "Kalmychata",
      "short": "Kalm",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
      "page": "Kalmychata",
-     "score": ""
+     "score": "",
+     "od": 9850944
     }
    ],
    "tour": "EPL/Masters/4",
@@ -7152,9 +7367,10 @@
     {
      "name": "Yellow Submarine",
      "short": "YeS",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": ""
+     "score": "",
+     "od": 2576071
     },
     {
      "name": "Team Spirit Academy",
@@ -7331,8 +7547,9 @@
    ],
    "from": {
     "name": "Team Yandex",
-    "logo": "",
-    "note": "Manager"
+    "logo": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
+    "note": "Manager",
+    "od": 9823272
    },
    "to": {
     "name": "",
@@ -7364,8 +7581,9 @@
    },
    "to": {
     "name": "RISE",
-    "logo": "",
-    "note": ""
+    "logo": "https://cdn.steamusercontent.com/ugc/17962831887479274263/36E9886B8A32CC0CF29B87C307FF7E6FA25D88A8/",
+    "note": "",
+    "od": 10348482
    },
    "ref": "https://www.instagram.com/p/DgaBXD_y2mD/"
   },
@@ -7485,8 +7703,9 @@
    ],
    "from": {
     "name": "Team Falcons",
-    "logo": "",
-    "note": "Analyst"
+    "logo": "https://cdn.steamusercontent.com/ugc/2314350571781870059/2B5C9FE9BA0A2DC303A13261444532AA08352843/",
+    "note": "Analyst",
+    "od": 9247354
    },
    "to": {
     "name": "",
@@ -7574,8 +7793,9 @@
    },
    "to": {
     "name": "CyberHero",
-    "logo": "",
-    "note": ""
+    "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
+    "note": "",
+    "od": 10282069
    },
    "ref": "https://t.me/cyberherodota/198"
   },
@@ -7649,8 +7869,9 @@
    ],
    "from": {
     "name": "Team Spirit",
-    "logo": "",
-    "note": "Inactive"
+    "logo": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
+    "note": "Inactive",
+    "od": 7119388
    },
    "to": {
     "name": "",
@@ -7680,8 +7901,9 @@
    },
    "to": {
     "name": "HULIGANI",
-    "logo": "",
-    "note": ""
+    "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
+    "note": "",
+    "od": 10149530
    },
    "ref": "https://t.me/L1GATEAM/4013"
   },
@@ -7701,8 +7923,9 @@
    ],
    "from": {
     "name": "HULIGANI",
-    "logo": "",
-    "note": ""
+    "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
+    "note": "",
+    "od": 10149530
    },
    "to": {
     "name": "",
@@ -7721,8 +7944,9 @@
    ],
    "from": {
     "name": "BetBoom Team",
-    "logo": "",
-    "note": "Coach"
+    "logo": "https://cdn.steamusercontent.com/ugc/9995426432403529725/51E13136D4CCC8C7D8062861541A1D13B8ED87E0/",
+    "note": "Coach",
+    "od": 8255888
    },
    "to": {
     "name": "",
@@ -7749,13 +7973,15 @@
    ],
    "from": {
     "name": "BetBoom Team",
-    "logo": "",
-    "note": ""
+    "logo": "https://cdn.steamusercontent.com/ugc/9995426432403529725/51E13136D4CCC8C7D8062861541A1D13B8ED87E0/",
+    "note": "",
+    "od": 8255888
    },
    "to": {
     "name": "BetBoom Team",
-    "logo": "",
-    "note": "Inactive"
+    "logo": "https://cdn.steamusercontent.com/ugc/9995426432403529725/51E13136D4CCC8C7D8062861541A1D13B8ED87E0/",
+    "note": "Inactive",
+    "od": 8255888
    },
    "ref": "https://x.com/BetBoomTeam/status/2117270691300954244"
   },
@@ -7782,8 +8008,9 @@
    },
    "to": {
     "name": "PlayTime",
-    "logo": "",
-    "note": ""
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": "",
+    "od": 10020555
    },
    "ref": "https://www.facebook.com/61587580225453/posts/122134689009252674"
   },
@@ -7847,13 +8074,15 @@
    ],
    "from": {
     "name": "PlayTime",
-    "logo": "",
-    "note": ""
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": "",
+    "od": 10020555
    },
    "to": {
     "name": "PlayTime",
-    "logo": "",
-    "note": "Inactive"
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": "Inactive",
+    "od": 10020555
    },
    "ref": "https://www.facebook.com/61587580225453/posts/122134657323252674"
   },
@@ -7867,13 +8096,15 @@
    ],
    "from": {
     "name": "PlayTime",
-    "logo": "",
-    "note": "Loan/Inactive"
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": "Loan/Inactive",
+    "od": 10020555
    },
    "to": {
     "name": "BetBoom Team",
-    "logo": "",
-    "note": "Inactive"
+    "logo": "https://cdn.steamusercontent.com/ugc/9995426432403529725/51E13136D4CCC8C7D8062861541A1D13B8ED87E0/",
+    "note": "Inactive",
+    "od": 8255888
    },
    "ref": "https://www.facebook.com/61587580225453/posts/122134145613252674"
   },
@@ -7887,8 +8118,9 @@
    ],
    "from": {
     "name": "PlayTime",
-    "logo": "",
-    "note": ""
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": "",
+    "od": 10020555
    },
    "to": {
     "name": "",
@@ -7907,8 +8139,9 @@
    ],
    "from": {
     "name": "PlayTime",
-    "logo": "",
-    "note": "Coach"
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": "Coach",
+    "od": 10020555
    },
    "to": {
     "name": "",
@@ -7992,8 +8225,9 @@
    },
    "to": {
     "name": "Team Liquid",
-    "logo": "",
-    "note": ""
+    "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
+    "note": "",
+    "od": 2163
    },
    "ref": "https://x.com/teamliquiddota/status/2110701942750187720"
   },
@@ -8012,8 +8246,9 @@
    },
    "to": {
     "name": "Team Nemesis",
-    "logo": "",
-    "note": "Analyst"
+    "logo": "https://cdn.steamusercontent.com/ugc/16578975333650734744/040492179D9E0E83DA0559848D88CFC17A1EFCAC/",
+    "note": "Analyst",
+    "od": 9691969
    },
    "ref": "https://x.com/nmss_gg/status/2110354944792641613"
   },
@@ -8032,8 +8267,9 @@
    },
    "to": {
     "name": "Team Resilience",
-    "logo": "",
-    "note": "Leader/Analyst"
+    "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
+    "note": "Leader/Analyst",
+    "od": 5017210
    },
    "ref": "https://weibo.com/9109197546/RmovCcNjI"
   },
@@ -8052,8 +8288,9 @@
    },
    "to": {
     "name": "Team Resilience",
-    "logo": "",
-    "note": "Manager"
+    "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
+    "note": "Manager",
+    "od": 5017210
    },
    "ref": "https://weibo.com/9109197546/RmovCcNjI"
   },
@@ -8092,8 +8329,9 @@
    },
    "to": {
     "name": "PlayTime",
-    "logo": "",
-    "note": "Coach"
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": "Coach",
+    "od": 10020555
    },
    "ref": "https://www.facebook.com/61587580225453/posts/122133153441252674"
   },
@@ -8114,8 +8352,9 @@
    },
    "to": {
     "name": "PlayTime",
-    "logo": "",
-    "note": ""
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": "",
+    "od": 10020555
    },
    "ref": "https://www.facebook.com/61587580225453/posts/122133153441252674"
   },
@@ -8129,13 +8368,15 @@
    ],
    "from": {
     "name": "BetBoom Team",
-    "logo": "",
-    "note": "Inactive"
+    "logo": "https://cdn.steamusercontent.com/ugc/9995426432403529725/51E13136D4CCC8C7D8062861541A1D13B8ED87E0/",
+    "note": "Inactive",
+    "od": 8255888
    },
    "to": {
     "name": "PlayTime",
-    "logo": "",
-    "note": "Loan/Inactive"
+    "logo": "https://cdn.steamusercontent.com/ugc/11668290585730417471/FB22B7ED74C1C73D4E27C0CBBBF47FC194611231/",
+    "note": "Loan/Inactive",
+    "od": 10020555
    },
    "ref": "https://www.facebook.com/61587580225453/posts/122133057747252674"
   },
@@ -8154,8 +8395,9 @@
    },
    "to": {
     "name": "Team Tidebound",
-    "logo": "",
-    "note": "Coach"
+    "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
+    "note": "Coach",
+    "od": 9640842
    },
    "ref": "https://weibo.com/7926918436/Rm3n14BIT"
   },
@@ -8174,8 +8416,9 @@
    },
    "to": {
     "name": "Team Tidebound",
-    "logo": "",
-    "note": ""
+    "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
+    "note": "",
+    "od": 9640842
    },
    "ref": "https://weibo.com/7926918436/Rm3n14BIT"
   },
@@ -8200,8 +8443,9 @@
    },
    "to": {
     "name": "Team Tidebound",
-    "logo": "",
-    "note": ""
+    "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
+    "note": "",
+    "od": 9640842
    },
    "ref": "https://weibo.com/7926918436/Rm3n14BIT"
   },
@@ -8235,8 +8479,9 @@
    ],
    "from": {
     "name": "PuckChamp",
-    "logo": "",
-    "note": ""
+    "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
+    "note": "",
+    "od": 9594647
    },
    "to": {
     "name": "",
@@ -8255,8 +8500,9 @@
    ],
    "from": {
     "name": "PuckChamp",
-    "logo": "",
-    "note": ""
+    "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
+    "note": "",
+    "od": 9594647
    },
    "to": {
     "name": "IC x Insanity",
@@ -8275,8 +8521,9 @@
    ],
    "from": {
     "name": "Yellow Submarine",
-    "logo": "",
-    "note": ""
+    "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+    "note": "",
+    "od": 2576071
    },
    "to": {
     "name": "",
