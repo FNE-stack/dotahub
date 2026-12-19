@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:13:04+00:00",
+ "updated": "2026-12-19T19:41:45+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5991,14 +5991,14 @@
    "id": "ID_FiEX6qWyIF_0004",
    "ts": 1797700200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Zero Tenacity",
      "short": "Z10",
      "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "1",
+     "score": "2",
      "od": 9600141
     },
     {
@@ -6012,9 +6012,9 @@
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_5Nl1trsicB_R02-M002",
@@ -6027,7 +6027,7 @@
      "short": "Stariy",
      "logo": "",
      "page": "Stariy Bog Team (1win Streamers League)",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "Gorgc Team",
@@ -6055,14 +6055,14 @@
      "short": "Lynx",
      "logo": "",
      "page": "Team Lynx",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "CyberHero",
      "short": "CHero",
      "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
      "page": "CyberHero",
-     "score": "",
+     "score": "0",
      "od": 10282069
     }
    ],
@@ -7413,6 +7413,36 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyII_0004",
+   "ts": 1797958800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
+     "page": "Zero Tenacity",
+     "score": "",
+     "od": 9600141
+    },
+    {
+     "name": "Level UP",
+     "short": "LVLUP",
+     "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
+     "page": "Level UP",
+     "score": "",
+     "od": 9256405
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
    "tier": 3,
    "win": null
   }
