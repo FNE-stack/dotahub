@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:15:54+00:00",
+ "updated": "2026-12-19T05:13:44+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5579,7 +5579,7 @@
    "id": "ID_aX67uG1Y8r_R01-M001",
    "ts": 1797656400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Xtreme Gaming",
@@ -5608,7 +5608,7 @@
    "id": "ID_aX67uG1Y8r_R01-M002",
    "ts": 1797656400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Yakult Brothers",
