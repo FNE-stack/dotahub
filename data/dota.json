@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:13:44+00:00",
+ "updated": "2026-12-19T06:20:16+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5636,7 +5636,7 @@
    "id": "ID_P8FRGMLpXr_RxMTP",
    "ts": 1797660000,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "TBD",
