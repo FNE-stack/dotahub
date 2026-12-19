@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:40:14+00:00",
+ "updated": "2026-12-19T19:13:04+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5962,14 +5962,14 @@
    "id": "ID_BqrmfNQy6D_0003",
    "ts": 1797696000,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Team Spirit Academy",
      "short": "Spirit.A",
      "logo": "",
      "page": "Team Spirit Academy",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "PuckChamp",
@@ -5983,9 +5983,9 @@
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_FiEX6qWyIF_0004",
@@ -6018,23 +6018,23 @@
   },
   {
    "id": "ID_5Nl1trsicB_R02-M002",
-   "ts": 1797705900,
+   "ts": 1797705000,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Stariy_Bog Team",
      "short": "Stariy",
      "logo": "",
      "page": "Stariy Bog Team (1win Streamers League)",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Gorgc Team",
      "short": "Gorgc",
      "logo": "",
      "page": "Gorgc Team (1win Streamers League)",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "1win Streamers League/4",
@@ -6048,7 +6048,7 @@
    "id": "ID_BqrmfNQy6D_0004",
    "ts": 1797706800,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Lynx",
@@ -7384,6 +7384,35 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6G_0003",
+   "ts": 1797955200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
+     "page": "Zero Tenacity",
+     "score": "",
+     "od": 9600141
+    },
+    {
+     "name": "Team Synapse",
+     "short": "Synapse",
+     "logo": "",
+     "page": "Team Synapse",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   }
