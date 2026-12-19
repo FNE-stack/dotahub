@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:40:27+00:00",
+ "updated": "2026-12-19T03:15:54+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5492,7 +5492,7 @@
    "id": "ID_P8FRGMLpXr_R02-M001",
    "ts": 1797649200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Indonesia",
@@ -5522,7 +5522,7 @@
    "id": "ID_P8FRGMLpXr_R02-M002",
    "ts": 1797649200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Mongolia",
