@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:14:53+00:00",
+ "updated": "2026-12-19T18:40:14+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5934,7 +5934,7 @@
    "id": "ID_YsSM9q8qCL_R02-M002",
    "ts": 1797693600,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "lizok_ssk Team",
@@ -5948,15 +5948,15 @@
      "short": "Avice",
      "logo": "",
      "page": "Avice Team (1win Streamers League)",
-     "score": "1"
+     "score": "2"
     }
    ],
    "tour": "1win Streamers League/4",
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Dota_RU",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_BqrmfNQy6D_0003",
@@ -5998,7 +5998,7 @@
      "short": "Z10",
      "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "0",
+     "score": "1",
      "od": 9600141
     },
     {
@@ -6403,10 +6403,10 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Avice Team",
+     "short": "Avice",
      "logo": "",
-     "page": "1win Streamers League/4",
+     "page": "Avice Team (1win Streamers League)",
      "score": ""
     }
    ],
@@ -6656,10 +6656,10 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "lizok_ssk Team",
+     "short": "lizok",
      "logo": "",
-     "page": "1win Streamers League/4",
+     "page": "Lizok ssk Team (1win Streamers League)",
      "score": ""
     }
    ],
