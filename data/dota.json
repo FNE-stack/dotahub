@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:16:36+00:00",
+ "updated": "2026-12-19T10:12:58+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5492,14 +5492,14 @@
    "id": "ID_P8FRGMLpXr_R02-M001",
    "ts": 1797649200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Indonesia",
      "short": "IDN",
      "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
      "page": "Indonesia",
-     "score": "",
+     "score": "2",
      "od": 8936382
     },
     {
@@ -5507,36 +5507,36 @@
      "short": "MKD",
      "logo": "https://steamusercontent-a.akamaihd.net/ugc/2510275718584745129/3663E6EA51B0F86201DD4CF9A59062C59577FCFA/",
      "page": "North Macedonia",
-     "score": "",
+     "score": "0",
      "od": 9162109
     }
    ],
    "tour": "IESF World Championship/2026",
    "tourName": "IESF WEC 2026",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
+   "stream": "",
    "tier": 2,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_P8FRGMLpXr_R02-M002",
    "ts": 1797649200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Mongolia",
      "short": "MGL",
      "logo": "",
      "page": "Mongolia",
-     "score": ""
+     "score": "1"
     },
     {
      "name": "Belarus",
      "short": "BLR",
      "logo": "",
      "page": "Belarus",
-     "score": "",
+     "score": "2",
      "od": 10370507
     }
    ],
@@ -5545,48 +5545,48 @@
    "tourIcon": "",
    "stream": "",
    "tier": 2,
-   "win": null
+   "win": 1
   },
   {
-   "id": "ID_tVIGsxoa0L_0001",
-   "ts": 1797652800,
+   "id": "ID_aX67uG1Y8r_R01-M002",
+   "ts": 1797656400,
    "bo": null,
-   "state": "upcoming",
+   "state": "done",
    "teams": [
     {
-     "name": "RyVex Esports",
-     "short": "RyVex",
+     "name": "Yakult Brothers",
+     "short": "YkBros",
      "logo": "",
-     "page": "RyVex Esports",
-     "score": ""
+     "page": "Yakult Brothers",
+     "score": "2"
     },
     {
-     "name": "Cloud Rising",
-     "short": "CR",
+     "name": "Novus Gaming",
+     "short": "Novus",
      "logo": "",
-     "page": "Cloud Rising",
-     "score": ""
+     "page": "Novus Gaming",
+     "score": "1"
     }
    ],
-   "tour": "EPL/World Series/Southeast Asia/21",
-   "tourName": "EPL World SEA S21",
+   "tour": "ESL/Challenger China/4",
+   "tourName": "ESL Challenger CN S4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
-   "tier": 3,
-   "win": null
+   "stream": "",
+   "tier": 2,
+   "win": 0
   },
   {
    "id": "ID_aX67uG1Y8r_R01-M001",
-   "ts": 1797656400,
+   "ts": 1797657000,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Xtreme Gaming",
      "short": "XG",
      "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
      "page": "Xtreme Gaming",
-     "score": "",
+     "score": "2",
      "od": 8261500
     },
     {
@@ -5594,7 +5594,7 @@
      "short": "YB.QM",
      "logo": "",
      "page": "Yakult Brothers.QuestionMark",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "ESL/Challenger China/4",
@@ -5602,63 +5602,7 @@
    "tourIcon": "",
    "stream": "",
    "tier": 2,
-   "win": null
-  },
-  {
-   "id": "ID_aX67uG1Y8r_R01-M002",
-   "ts": 1797656400,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Yakult Brothers",
-     "short": "YkBros",
-     "logo": "",
-     "page": "Yakult Brothers",
-     "score": ""
-    },
-    {
-     "name": "Novus Gaming",
-     "short": "Novus",
-     "logo": "",
-     "page": "Novus Gaming",
-     "score": ""
-    }
-   ],
-   "tour": "ESL/Challenger China/4",
-   "tourName": "ESL Challenger CN S4",
-   "tourIcon": "",
-   "stream": "",
-   "tier": 2,
-   "win": null
-  },
-  {
-   "id": "ID_P8FRGMLpXr_RxMTP",
-   "ts": 1797660000,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
-    },
-    {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "IESF World Championship/2026",
-     "score": ""
-    }
-   ],
-   "tour": "IESF World Championship/2026",
-   "tourName": "IESF WEC 2026",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
-   "tier": 2,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_tVIGsxoa0L_0002",
@@ -5687,6 +5631,35 @@
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
    "tier": 3,
    "win": null
+  },
+  {
+   "id": "ID_aX67uG1Y8r_R01-M004",
+   "ts": 1797663600,
+   "bo": null,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Team Tidebound",
+     "short": "Tidebd",
+     "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
+     "page": "Team Tidebound",
+     "score": "2",
+     "od": 9640842
+    },
+    {
+     "name": "Resp Gaming",
+     "short": "Resp",
+     "logo": "",
+     "page": "Resp Gaming",
+     "score": "0"
+    }
+   ],
+   "tour": "ESL/Challenger China/4",
+   "tourName": "ESL Challenger CN S4",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": 0
   },
   {
    "id": "ID_FiEX6qWyIF_0001",
@@ -5718,8 +5691,37 @@
    "win": null
   },
   {
+   "id": "ID_P8FRGMLpXr_RxMTP",
+   "ts": 1797668400,
+   "bo": null,
+   "state": "live",
+   "teams": [
+    {
+     "name": "North Macedonia",
+     "short": "MKD",
+     "logo": "https://steamusercontent-a.akamaihd.net/ugc/2510275718584745129/3663E6EA51B0F86201DD4CF9A59062C59577FCFA/",
+     "page": "North Macedonia",
+     "score": "0",
+     "od": 9162109
+    },
+    {
+     "name": "Mongolia",
+     "short": "MGL",
+     "logo": "",
+     "page": "Mongolia",
+     "score": "1"
+    }
+   ],
+   "tour": "IESF World Championship/2026",
+   "tourName": "IESF WEC 2026",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
+   "tier": 2,
+   "win": null
+  },
+  {
    "id": "ID_aX67uG1Y8r_R01-M003",
-   "ts": 1797667200,
+   "ts": 1797669300,
    "bo": null,
    "state": "live",
    "teams": [
@@ -5728,7 +5730,7 @@
      "short": "TR",
      "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
      "page": "Team Resilience",
-     "score": "",
+     "score": "1",
      "od": 5017210
     },
     {
@@ -5736,36 +5738,7 @@
      "short": "CR",
      "logo": "",
      "page": "Cloud Rising",
-     "score": ""
-    }
-   ],
-   "tour": "ESL/Challenger China/4",
-   "tourName": "ESL Challenger CN S4",
-   "tourIcon": "",
-   "stream": "",
-   "tier": 2,
-   "win": null
-  },
-  {
-   "id": "ID_aX67uG1Y8r_R01-M004",
-   "ts": 1797667200,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Team Tidebound",
-     "short": "Tidebd",
-     "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
-     "page": "Team Tidebound",
-     "score": "",
-     "od": 9640842
-    },
-    {
-     "name": "Resp Gaming",
-     "short": "Resp",
-     "logo": "",
-     "page": "Resp Gaming",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "ESL/Challenger China/4",
@@ -5779,7 +5752,7 @@
    "id": "ID_BqrmfNQy6D_0001",
    "ts": 1797674400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Yellow Submarine",
@@ -5841,17 +5814,17 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Yakult Brothers.QuestionMark",
+     "short": "YB.QM",
      "logo": "",
-     "page": "",
+     "page": "Yakult Brothers.QuestionMark",
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Novus Gaming",
+     "short": "Novus",
      "logo": "",
-     "page": "ESL/Challenger China/4",
+     "page": "Novus Gaming",
      "score": ""
     }
    ],
@@ -5876,10 +5849,10 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Resp Gaming",
+     "short": "Resp",
      "logo": "",
-     "page": "ESL/Challenger China/4",
+     "page": "Resp Gaming",
      "score": ""
     }
    ],
@@ -6155,18 +6128,20 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "Indonesia",
+     "short": "IDN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
+     "page": "Indonesia",
+     "score": "",
+     "od": 8936382
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Belarus",
+     "short": "BLR",
      "logo": "",
-     "page": "IESF World Championship/2026",
-     "score": ""
+     "page": "Belarus",
+     "score": "",
+     "od": 10370507
     }
    ],
    "tour": "IESF World Championship/2026",
@@ -6212,17 +6187,18 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "Xtreme Gaming",
+     "short": "XG",
+     "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
+     "page": "Xtreme Gaming",
+     "score": "",
+     "od": 8261500
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Yakult Brothers",
+     "short": "YkBros",
      "logo": "",
-     "page": "ESL/Challenger China/4",
+     "page": "Yakult Brothers",
      "score": ""
     }
    ],
@@ -6247,11 +6223,12 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "ESL/Challenger China/4",
-     "score": ""
+     "name": "Team Tidebound",
+     "short": "Tidebd",
+     "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
+     "page": "Team Tidebound",
+     "score": "",
+     "od": 9640842
     }
    ],
    "tour": "ESL/Challenger China/4",
@@ -7001,6 +6978,146 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6F_0004",
+   "ts": 1797879600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Team Spirit Academy",
+     "short": "Spirit.A",
+     "logo": "",
+     "page": "Team Spirit Academy",
+     "score": ""
+    },
+    {
+     "name": "IC x Insanity",
+     "short": "ICxI",
+     "logo": "",
+     "page": "Inner Circle x Insanity",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0O_0001",
+   "ts": 1797912000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Cloud Rising",
+     "short": "CR",
+     "logo": "",
+     "page": "Cloud Rising",
+     "score": ""
+    },
+    {
+     "name": "Resp Gaming",
+     "short": "Resp",
+     "logo": "",
+     "page": "Resp Gaming",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0O_0002",
+   "ts": 1797922800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Direborn Esports",
+     "short": "Db",
+     "logo": "",
+     "page": "Direborn Esports",
+     "score": ""
+    },
+    {
+     "name": "Team Nemesis Academy",
+     "short": "Nem.A",
+     "logo": "",
+     "page": "Team Nemesis Academy",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyII_0001",
+   "ts": 1797926400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Monaspa",
+     "short": "Mnsp",
+     "logo": "",
+     "page": "Monaspa",
+     "score": ""
+    },
+    {
+     "name": "4Pirates",
+     "short": "4Pirates",
+     "logo": "",
+     "page": "4Pirates",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_7yTGuiOo3Z_R03-M002",
+   "ts": 1797933600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "1win Streamers League/4",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
    "tier": 3,
    "win": null
   }
