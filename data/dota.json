@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:40:49+00:00",
+ "updated": "2026-12-19T16:14:08+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5759,35 +5759,6 @@
    "win": 0
   },
   {
-   "id": "ID_tVIGsxoa0L_0003",
-   "ts": 1797674400,
-   "bo": null,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "Cloud Rising",
-     "short": "CR",
-     "logo": "",
-     "page": "Cloud Rising",
-     "score": ""
-    },
-    {
-     "name": "Execration",
-     "short": "XctN",
-     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
-     "page": "Execration",
-     "score": "",
-     "od": 7408845
-    }
-   ],
-   "tour": "EPL/World Series/Southeast Asia/21",
-   "tourName": "EPL World SEA S21",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_aX67uG1Y8r_R01-M005",
    "ts": 1797678000,
    "bo": null,
@@ -5941,7 +5912,7 @@
      "short": "YeS",
      "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "0",
+     "score": "1",
      "od": 2576071
     },
     {
@@ -5991,7 +5962,7 @@
    "id": "ID_BqrmfNQy6D_0003",
    "ts": 1797696000,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Spirit Academy",
