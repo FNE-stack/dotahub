@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:30:48+00:00",
+ "updated": "2026-12-19T01:42:17+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5478,7 +5478,7 @@
      "short": "Avice",
      "logo": "",
      "page": "Avice Team (1win Streamers League)",
-     "score": "0"
+     "score": "1"
     }
    ],
    "tour": "1win Streamers League/4",
@@ -5953,19 +5953,20 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "Zero Tenacity",
-     "short": "Z10",
-     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
-     "page": "Zero Tenacity",
+     "name": "Kalmychata",
+     "short": "Kalm",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
+     "page": "Kalmychata",
      "score": "",
-     "od": 9600141
+     "od": 9850944
     },
     {
-     "name": "Team Synapse",
-     "short": "Synapse",
-     "logo": "",
-     "page": "Team Synapse",
-     "score": ""
+     "name": "PuckChamp",
+     "short": "PC",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
+     "page": "PuckChamp",
+     "score": "",
+     "od": 9594647
     }
    ],
    "tour": "EPL/Masters/4",
