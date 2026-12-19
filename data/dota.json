@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:40:30+00:00",
+ "updated": "2026-12-19T11:12:04+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5819,7 +5819,7 @@
    "id": "ID_aX67uG1Y8r_R01-M005",
    "ts": 1797678000,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Yakult Brothers.QuestionMark",
@@ -5847,7 +5847,7 @@
    "id": "ID_aX67uG1Y8r_R01-M006",
    "ts": 1797678000,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "TBD",
@@ -5875,7 +5875,7 @@
    "id": "ID_FiEX6qWyIF_0002",
    "ts": 1797678000,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "7Hope eSports",
