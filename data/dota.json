@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:17:24+00:00",
+ "updated": "2026-12-19T12:40:23+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -5861,7 +5861,7 @@
      "short": "Mnsp",
      "logo": "",
      "page": "Monaspa",
-     "score": "0"
+     "score": "1"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -5882,7 +5882,7 @@
      "short": "TR",
      "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
      "page": "Team Resilience",
-     "score": "",
+     "score": "0",
      "od": 5017210
     },
     {
@@ -5890,7 +5890,7 @@
      "short": "Resp",
      "logo": "",
      "page": "Resp Gaming",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "ESL/Challenger China/4",
@@ -5902,7 +5902,7 @@
   },
   {
    "id": "ID_YsSM9q8qCL_R02-M001",
-   "ts": 1797681600,
+   "ts": 1797682800,
    "bo": null,
    "state": "live",
    "teams": [
@@ -5911,14 +5911,14 @@
      "short": "Stray",
      "logo": "",
      "page": "Stray Team (1win Streamers League)",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "lizok_ssk Team",
      "short": "lizok",
      "logo": "",
      "page": "Lizok ssk Team (1win Streamers League)",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "1win Streamers League/4",
