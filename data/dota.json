@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:40:54+00:00",
+ "updated": "2026-12-20T06:42:39+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6088,14 +6088,14 @@
    "id": "ID_P8FRGMLpXr_R03-M001",
    "ts": 1797735900,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Indonesia",
      "short": "IDN",
      "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
      "page": "Indonesia",
-     "score": "1",
+     "score": "2",
      "od": 8936382
     },
     {
@@ -6110,22 +6110,22 @@
    "tour": "IESF World Championship/2026",
    "tourName": "IESF WEC 2026",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/IESF_Dota_2",
+   "stream": "",
    "tier": 2,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_tVIGsxoa0M_0001",
    "ts": 1797739200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Execration",
      "short": "XctN",
      "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
      "page": "Execration",
-     "score": "",
+     "score": "2",
      "od": 7408845
     },
     {
@@ -6133,15 +6133,15 @@
      "short": "Su4",
      "logo": "",
      "page": "Su4 Gaming",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_aX67uG1Y8r_R02-M001",
@@ -6154,7 +6154,7 @@
      "short": "XG",
      "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
      "page": "Xtreme Gaming",
-     "score": "",
+     "score": "1",
      "od": 8261500
     },
     {
@@ -6162,7 +6162,7 @@
      "short": "YkBros",
      "logo": "",
      "page": "Yakult Brothers",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "ESL/Challenger China/4",
@@ -6183,14 +6183,14 @@
      "short": "CR",
      "logo": "",
      "page": "Cloud Rising",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Team Tidebound",
      "short": "Tidebd",
      "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
      "page": "Team Tidebound",
-     "score": "",
+     "score": "1",
      "od": 9640842
     }
    ],
@@ -7514,6 +7514,63 @@
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIJ_0001",
+   "ts": 1798012800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Team Spirit Academy",
+     "short": "Spirit.A",
+     "logo": "",
+     "page": "Team Spirit Academy",
+     "score": ""
+    },
+    {
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "",
+     "page": "Legends Gaming",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6H_0001",
+   "ts": 1798020000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Kalmychata",
+     "short": "Kalm",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
+     "page": "Kalmychata",
+     "score": "",
+     "od": 9850944
+    },
+    {
+     "name": "Team Spirit Academy",
+     "short": "Spirit.A",
+     "logo": "",
+     "page": "Team Spirit Academy",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   }
