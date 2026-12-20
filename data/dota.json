@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:14:07+00:00",
+ "updated": "2026-12-20T14:20:21+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6359,14 +6359,14 @@
    "id": "ID_OYZLxCvom1_0001",
    "ts": 1797762900,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Rostikfacekid Club",
      "short": "RFK",
      "logo": "",
      "page": "Rostikfacekid Club",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Stariy Bog Club",
@@ -6379,9 +6379,9 @@
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_FiEX6qWyIG_0002",
@@ -6401,7 +6401,7 @@
      "short": "ggsel",
      "logo": "",
      "page": "Ggsel",
-     "score": "0"
+     "score": "1"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -6413,7 +6413,7 @@
   },
   {
    "id": "ID_BqrmfNQy6E_0002",
-   "ts": 1797771600,
+   "ts": 1797771900,
    "bo": null,
    "state": "live",
    "teams": [
@@ -6422,14 +6422,14 @@
      "short": "V",
      "logo": "",
      "page": "V (team)",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Team Lynx",
      "short": "Lynx",
      "logo": "https://cdn.steamusercontent.com/ugc/14941196846611701531/643518619FD1EC99DB98FC12C5D8970751E16A2E/",
      "page": "Team Lynx",
-     "score": "",
+     "score": "0",
      "od": 9928636
     }
    ],
@@ -6442,23 +6442,23 @@
   },
   {
    "id": "ID_7yTGuiOo3Z_R01-M001",
-   "ts": 1797774600,
+   "ts": 1797774900,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Stray Team",
      "short": "Stray",
      "logo": "",
      "page": "Stray Team (1win Streamers League)",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Stariy_Bog Team",
      "short": "Stariy",
      "logo": "",
      "page": "Stariy Bog Team (1win Streamers League)",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "1win Streamers League/4",
@@ -6472,7 +6472,7 @@
    "id": "ID_FiEX6qWyIG_0003",
    "ts": 1797775200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Yellow Submarine",
@@ -6501,21 +6501,21 @@
    "id": "ID_5U4ECjesdJ_R01-M001",
    "ts": 1797776100,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "TBD",
      "short": "",
      "logo": "",
      "page": "Mikoto",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "TBD",
      "short": "",
      "logo": "",
      "page": "Ws",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
