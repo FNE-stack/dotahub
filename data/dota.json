@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:43:16+00:00",
+ "updated": "2026-12-20T17:18:18+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6415,7 +6415,7 @@
    "id": "ID_BqrmfNQy6E_0002",
    "ts": 1797771600,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "V",
@@ -6429,29 +6429,29 @@
      "short": "Lynx",
      "logo": "https://cdn.steamusercontent.com/ugc/14941196846611701531/643518619FD1EC99DB98FC12C5D8970751E16A2E/",
      "page": "Team Lynx",
-     "score": "1",
+     "score": "2",
      "od": 9928636
     }
    ],
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN20",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_7yTGuiOo3Z_R01-M001",
    "ts": 1797774900,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Stray Team",
      "short": "Stray",
      "logo": "",
      "page": "Stray Team (1win Streamers League)",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Stariy_Bog Team",
@@ -6464,9 +6464,9 @@
    "tour": "1win Streamers League/4",
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_5U4ECjesdJ_R01-M001",
@@ -6554,16 +6554,16 @@
   },
   {
    "id": "ID_FiEX6qWyIG_0003",
-   "ts": 1797777300,
+   "ts": 1797777000,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Yellow Submarine",
      "short": "YeS",
      "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "1",
+     "score": "2",
      "od": 2576071
     },
     {
@@ -6577,9 +6577,9 @@
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_5U4ECjesdJ_R02-M001",
@@ -6667,7 +6667,7 @@
   },
   {
    "id": "ID_OYZLxCvom1_0002",
-   "ts": 1797782400,
+   "ts": 1797783600,
    "bo": null,
    "state": "live",
    "teams": [
@@ -6676,14 +6676,14 @@
      "short": "Daxak",
      "logo": "",
      "page": "Daxak Club",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Koma Club",
      "short": "Koma",
      "logo": "",
      "page": "Koma Club",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "Winline Star Series/5",
@@ -6694,10 +6694,67 @@
    "win": null
   },
   {
-   "id": "ID_BqrmfNQy6E_0003",
-   "ts": 1797784200,
+   "id": "ID_7yTGuiOo3Z_R01-M002",
+   "ts": 1797785700,
    "bo": null,
    "state": "live",
+   "teams": [
+    {
+     "name": "gpk Team",
+     "short": "gpk",
+     "logo": "",
+     "page": "Gpk Team (1win Streamers League)",
+     "score": "0"
+    },
+    {
+     "name": "Avice Team",
+     "short": "Avice",
+     "logo": "",
+     "page": "Avice Team (1win Streamers League)",
+     "score": "0"
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIG_0004",
+   "ts": 1797786000,
+   "bo": null,
+   "state": "live",
+   "teams": [
+    {
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
+     "page": "Zero Tenacity",
+     "score": "0",
+     "od": 9600141
+    },
+    {
+     "name": "4Pirates",
+     "short": "4Pirates",
+     "logo": "",
+     "page": "4Pirates",
+     "score": "0"
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6E_0003",
+   "ts": 1797787800,
+   "bo": null,
+   "state": "upcoming",
    "teams": [
     {
      "name": "HULIGANI",
@@ -6719,63 +6776,6 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
-   "tier": 3,
-   "win": null
-  },
-  {
-   "id": "ID_7yTGuiOo3Z_R01-M002",
-   "ts": 1797785100,
-   "bo": null,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "gpk Team",
-     "short": "gpk",
-     "logo": "",
-     "page": "Gpk Team (1win Streamers League)",
-     "score": ""
-    },
-    {
-     "name": "Avice Team",
-     "short": "Avice",
-     "logo": "",
-     "page": "Avice Team (1win Streamers League)",
-     "score": ""
-    }
-   ],
-   "tour": "1win Streamers League/4",
-   "tourName": "1w Streamers League 4",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
-   "tier": 3,
-   "win": null
-  },
-  {
-   "id": "ID_FiEX6qWyIG_0004",
-   "ts": 1797786000,
-   "bo": null,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "Zero Tenacity",
-     "short": "Z10",
-     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
-     "page": "Zero Tenacity",
-     "score": "",
-     "od": 9600141
-    },
-    {
-     "name": "4Pirates",
-     "short": "4Pirates",
-     "logo": "",
-     "page": "4Pirates",
-     "score": ""
-    }
-   ],
-   "tour": "NarodCast/CIS Battle/5",
-   "tourName": "CIS Battle 5",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
    "tier": 3,
    "win": null
   },
@@ -6957,10 +6957,10 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Stariy_Bog Team",
+     "short": "Stariy",
      "logo": "",
-     "page": "",
+     "page": "Stariy Bog Team (1win Streamers League)",
      "score": ""
     },
     {
@@ -7043,10 +7043,10 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Stray Team",
+     "short": "Stray",
      "logo": "",
-     "page": "",
+     "page": "Stray Team (1win Streamers League)",
      "score": ""
     },
     {
@@ -7999,6 +7999,92 @@
      "short": "Recrent",
      "logo": "",
      "page": "Recrent Club",
+     "score": ""
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIJ_0003",
+   "ts": 1798034400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
+     "score": "",
+     "od": 2576071
+    },
+    {
+     "name": "ggsel",
+     "short": "ggsel",
+     "logo": "",
+     "page": "Ggsel",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6H_0003",
+   "ts": 1798041600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "HULIGANI",
+     "short": "HULI",
+     "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
+     "page": "HULIGANI",
+     "score": "",
+     "od": 10149530
+    },
+    {
+     "name": "Team Synapse",
+     "short": "Synapse",
+     "logo": "",
+     "page": "Team Synapse",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_OYZLxCvom4_0003",
+   "ts": 1798041600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Recrent Club",
+     "short": "Recrent",
+     "logo": "",
+     "page": "Recrent Club",
+     "score": ""
+    },
+    {
+     "name": "Rostikfacekid Club",
+     "short": "RFK",
+     "logo": "",
+     "page": "Rostikfacekid Club",
      "score": ""
     }
    ],
