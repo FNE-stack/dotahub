@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:40:57+00:00",
+ "updated": "2026-12-20T16:43:16+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6327,7 +6327,7 @@
   },
   {
    "id": "ID_BqrmfNQy6E_0001",
-   "ts": 1797761100,
+   "ts": 1797760800,
    "bo": null,
    "state": "done",
    "teams": [
@@ -6413,7 +6413,7 @@
   },
   {
    "id": "ID_BqrmfNQy6E_0002",
-   "ts": 1797771900,
+   "ts": 1797771600,
    "bo": null,
    "state": "live",
    "teams": [
@@ -6422,7 +6422,7 @@
      "short": "V",
      "logo": "",
      "page": "V (team)",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "Team Lynx",
@@ -6436,7 +6436,7 @@
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN20",
    "tier": 3,
    "win": null
   },
@@ -6451,7 +6451,7 @@
      "short": "Stray",
      "logo": "",
      "page": "Stray Team (1win Streamers League)",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "Stariy_Bog Team",
@@ -6563,7 +6563,7 @@
      "short": "YeS",
      "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "0",
+     "score": "1",
      "od": 2576071
     },
     {
@@ -6666,38 +6666,38 @@
    "win": 1
   },
   {
-   "id": "ID_7yTGuiOo3Z_R01-M002",
+   "id": "ID_OYZLxCvom1_0002",
    "ts": 1797782400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
-     "name": "gpk Team",
-     "short": "gpk",
+     "name": "Daxak Club",
+     "short": "Daxak",
      "logo": "",
-     "page": "Gpk Team (1win Streamers League)",
+     "page": "Daxak Club",
      "score": ""
     },
     {
-     "name": "Avice Team",
-     "short": "Avice",
+     "name": "Koma Club",
+     "short": "Koma",
      "logo": "",
-     "page": "Avice Team (1win Streamers League)",
+     "page": "Koma Club",
      "score": ""
     }
    ],
-   "tour": "1win Streamers League/4",
-   "tourName": "1w Streamers League 4",
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
   {
    "id": "ID_BqrmfNQy6E_0003",
-   "ts": 1797782400,
+   "ts": 1797784200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "HULIGANI",
@@ -6723,30 +6723,30 @@
    "win": null
   },
   {
-   "id": "ID_OYZLxCvom1_0002",
-   "ts": 1797782400,
+   "id": "ID_7yTGuiOo3Z_R01-M002",
+   "ts": 1797785100,
    "bo": null,
    "state": "upcoming",
    "teams": [
     {
-     "name": "Daxak Club",
-     "short": "Daxak",
+     "name": "gpk Team",
+     "short": "gpk",
      "logo": "",
-     "page": "Daxak Club",
+     "page": "Gpk Team (1win Streamers League)",
      "score": ""
     },
     {
-     "name": "Koma Club",
-     "short": "Koma",
+     "name": "Avice Team",
+     "short": "Avice",
      "logo": "",
-     "page": "Koma Club",
+     "page": "Avice Team (1win Streamers League)",
      "score": ""
     }
    ],
-   "tour": "Winline Star Series/5",
-   "tourName": "WINLINE Star Series Season 5",
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
    "tier": 3,
    "win": null
   },
