@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:18:18+00:00",
+ "updated": "2026-12-20T17:43:58+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6754,14 +6754,14 @@
    "id": "ID_BqrmfNQy6E_0003",
    "ts": 1797787800,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "HULIGANI",
      "short": "HULI",
      "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
      "page": "HULIGANI",
-     "score": "",
+     "score": "0",
      "od": 10149530
     },
     {
@@ -6769,7 +6769,7 @@
      "short": "V",
      "logo": "",
      "page": "V (team)",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/Masters/4",
