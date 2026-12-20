@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:20:21+00:00",
+ "updated": "2026-12-20T15:13:44+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4626,9 +4626,10 @@
     {
      "name": "Stariy_Bog Team",
      "short": "Stariy",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/12953774144384431651/DCF3BE8C5C50491F1D6158D156C040D30EF4C5FE/",
      "page": "Stariy Bog Team (1win Streamers League)",
-     "score": "2"
+     "score": "2",
+     "od": 10088088
     },
     {
      "name": "TORONTOTOKYO Team",
@@ -5350,9 +5351,10 @@
     {
      "name": "Stariy_Bog Team",
      "short": "Stariy",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/12953774144384431651/DCF3BE8C5C50491F1D6158D156C040D30EF4C5FE/",
      "page": "Stariy Bog Team (1win Streamers League)",
-     "score": "0"
+     "score": "0",
+     "od": 10088088
     },
     {
      "name": "gpk Team",
@@ -6045,9 +6047,10 @@
     {
      "name": "Stariy_Bog Team",
      "short": "Stariy",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/12953774144384431651/DCF3BE8C5C50491F1D6158D156C040D30EF4C5FE/",
      "page": "Stariy Bog Team (1win Streamers League)",
-     "score": "2"
+     "score": "2",
+     "od": 10088088
     },
     {
      "name": "Gorgc Team",
@@ -6387,7 +6390,7 @@
    "id": "ID_FiEX6qWyIG_0002",
    "ts": 1797765000,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "7Hope eSports",
@@ -6401,15 +6404,15 @@
      "short": "ggsel",
      "logo": "",
      "page": "Ggsel",
-     "score": "1"
+     "score": "2"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_BqrmfNQy6E_0002",
@@ -6429,7 +6432,7 @@
      "short": "Lynx",
      "logo": "https://cdn.steamusercontent.com/ugc/14941196846611701531/643518619FD1EC99DB98FC12C5D8970751E16A2E/",
      "page": "Team Lynx",
-     "score": "0",
+     "score": "1",
      "od": 9928636
     }
    ],
@@ -6456,9 +6459,10 @@
     {
      "name": "Stariy_Bog Team",
      "short": "Stariy",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/12953774144384431651/DCF3BE8C5C50491F1D6158D156C040D30EF4C5FE/",
      "page": "Stariy Bog Team (1win Streamers League)",
-     "score": "0"
+     "score": "1",
+     "od": 10088088
     }
    ],
    "tour": "1win Streamers League/4",
@@ -6469,39 +6473,10 @@
    "win": null
   },
   {
-   "id": "ID_FiEX6qWyIG_0003",
-   "ts": 1797775200,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Yellow Submarine",
-     "short": "YeS",
-     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
-     "page": "Yellow Submarine",
-     "score": "",
-     "od": 2576071
-    },
-    {
-     "name": "Legends Gaming",
-     "short": "Legends",
-     "logo": "",
-     "page": "Legends Gaming",
-     "score": ""
-    }
-   ],
-   "tour": "NarodCast/CIS Battle/5",
-   "tourName": "CIS Battle 5",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_5U4ECjesdJ_R01-M001",
    "ts": 1797776100,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "TBD",
@@ -6515,147 +6490,176 @@
      "short": "",
      "logo": "",
      "page": "Ws",
-     "score": "0"
+     "score": "1"
     }
    ],
    "tour": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
    "tourName": "Aurora 1x1 Solo Mid Cup",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Aurora",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_5U4ECjesdJ_R01-M002",
-   "ts": 1797776700,
+   "ts": 1797776400,
    "bo": null,
-   "state": "upcoming",
+   "state": "done",
    "teams": [
     {
      "name": "TBD",
      "short": "",
      "logo": "",
      "page": "Kiyotaka",
-     "score": ""
+     "score": "1"
     },
     {
      "name": "TBD",
      "short": "",
      "logo": "",
      "page": "Mira",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
    "tourName": "Aurora 1x1 Solo Mid Cup",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Aurora",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_5U4ECjesdJ_R01-M003",
-   "ts": 1797777300,
+   "ts": 1797776700,
    "bo": null,
-   "state": "upcoming",
+   "state": "done",
    "teams": [
     {
      "name": "TBD",
      "short": "",
      "logo": "",
      "page": "Kaori",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "TBD",
      "short": "",
      "logo": "",
      "page": "V-Tune",
-     "score": ""
+     "score": "1"
     }
    ],
    "tour": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
    "tourName": "Aurora 1x1 Solo Mid Cup",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Aurora",
+   "stream": "",
+   "tier": 3,
+   "win": 1
+  },
+  {
+   "id": "ID_FiEX6qWyIG_0003",
+   "ts": 1797777300,
+   "bo": null,
+   "state": "live",
+   "teams": [
+    {
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
+     "score": "0",
+     "od": 2576071
+    },
+    {
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "",
+     "page": "Legends Gaming",
+     "score": "0"
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
    "tier": 3,
    "win": null
   },
   {
    "id": "ID_5U4ECjesdJ_R02-M001",
-   "ts": 1797778200,
+   "ts": 1797777600,
    "bo": null,
-   "state": "upcoming",
+   "state": "done",
    "teams": [
     {
      "name": "TBD",
      "short": "",
      "logo": "",
      "page": "Kpii",
-     "score": ""
+     "score": "1"
     },
     {
      "name": "TBD",
      "short": "",
      "logo": "",
-     "page": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
-     "score": ""
+     "page": "Ws",
+     "score": "0"
     }
    ],
    "tour": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
    "tourName": "Aurora 1x1 Solo Mid Cup",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Aurora",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_5U4ECjesdJ_R02-M002",
-   "ts": 1797778800,
+   "ts": 1797778200,
    "bo": null,
-   "state": "upcoming",
+   "state": "done",
    "teams": [
     {
      "name": "TBD",
      "short": "",
      "logo": "",
-     "page": "",
-     "score": ""
+     "page": "Kiyotaka",
+     "score": "1"
     },
     {
      "name": "TBD",
      "short": "",
      "logo": "",
-     "page": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
-     "score": ""
+     "page": "V-Tune",
+     "score": "0"
     }
    ],
    "tour": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
    "tourName": "Aurora 1x1 Solo Mid Cup",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Aurora",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_5U4ECjesdJ_R03-M001",
-   "ts": 1797779700,
+   "ts": 1797778500,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "TBD",
      "short": "",
      "logo": "",
-     "page": "",
-     "score": ""
+     "page": "Kpii",
+     "score": "0"
     },
     {
      "name": "TBD",
      "short": "",
      "logo": "",
-     "page": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
-     "score": ""
+     "page": "Kiyotaka",
+     "score": "1"
     }
    ],
    "tour": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
@@ -7895,6 +7899,34 @@
    "win": null
   },
   {
+   "id": "ID_OYZLxCvom4_0001",
+   "ts": 1798020000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "NS Club",
+     "short": "NS",
+     "logo": "",
+     "page": "NS Club",
+     "score": ""
+    },
+    {
+     "name": "Daxak Club",
+     "short": "Daxak",
+     "logo": "",
+     "page": "Daxak Club",
+     "score": ""
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_FiEX6qWyIJ_0002",
    "ts": 1798023600,
    "bo": null,
@@ -7920,6 +7952,36 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6H_0002",
+   "ts": 1798030800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "IC x Insanity",
+     "short": "ICxI",
+     "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
+     "page": "Inner Circle x Insanity",
+     "score": "",
+     "od": 10251974
+    },
+    {
+     "name": "MODUS",
+     "short": "MODUS",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
+     "page": "MODUS",
+     "score": "",
+     "od": 7299465
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   }
