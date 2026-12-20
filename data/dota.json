@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:13:30+00:00",
+ "updated": "2026-12-20T10:40:21+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6144,37 +6144,8 @@
    "win": 0
   },
   {
-   "id": "ID_aX67uG1Y8r_R02-M001",
-   "ts": 1797742800,
-   "bo": null,
-   "state": "done",
-   "teams": [
-    {
-     "name": "Xtreme Gaming",
-     "short": "XG",
-     "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
-     "page": "Xtreme Gaming",
-     "score": "2",
-     "od": 8261500
-    },
-    {
-     "name": "Yakult Brothers",
-     "short": "YkBros",
-     "logo": "",
-     "page": "Yakult Brothers",
-     "score": "0"
-    }
-   ],
-   "tour": "ESL/Challenger China/4",
-   "tourName": "ESL Challenger CN S4",
-   "tourIcon": "",
-   "stream": "",
-   "tier": 2,
-   "win": 0
-  },
-  {
    "id": "ID_aX67uG1Y8r_R02-M002",
-   "ts": 1797744600,
+   "ts": 1797742800,
    "bo": null,
    "state": "done",
    "teams": [
@@ -6202,6 +6173,35 @@
    "win": 1
   },
   {
+   "id": "ID_aX67uG1Y8r_R02-M001",
+   "ts": 1797744300,
+   "bo": null,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Xtreme Gaming",
+     "short": "XG",
+     "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
+     "page": "Xtreme Gaming",
+     "score": "2",
+     "od": 8261500
+    },
+    {
+     "name": "Yakult Brothers",
+     "short": "YkBros",
+     "logo": "",
+     "page": "Yakult Brothers",
+     "score": "0"
+    }
+   ],
+   "tour": "ESL/Challenger China/4",
+   "tourName": "ESL Challenger CN S4",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": 0
+  },
+  {
    "id": "ID_tVIGsxoa0M_0002",
    "ts": 1797750000,
    "bo": null,
@@ -6220,7 +6220,7 @@
      "short": "Nem.A",
      "logo": "",
      "page": "Team Nemesis Academy",
-     "score": "0"
+     "score": "1"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
@@ -6228,63 +6228,6 @@
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
    "tier": 3,
-   "win": null
-  },
-  {
-   "id": "ID_aX67uG1Y8r_R02-M003",
-   "ts": 1797753600,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Cloud Rising",
-     "short": "CR",
-     "logo": "",
-     "page": "Cloud Rising",
-     "score": "0"
-    },
-    {
-     "name": "Yakult Brothers.QuestionMark",
-     "short": "YB.QM",
-     "logo": "",
-     "page": "Yakult Brothers.QuestionMark",
-     "score": "0"
-    }
-   ],
-   "tour": "ESL/Challenger China/4",
-   "tourName": "ESL Challenger CN S4",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/douyu/DOTA2%E8%B5%9B%E4%BA%8B%E7%9B%B4%E6%92%AD2",
-   "tier": 2,
-   "win": null
-  },
-  {
-   "id": "ID_aX67uG1Y8r_R02-M004",
-   "ts": 1797753600,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Yakult Brothers",
-     "short": "YkBros",
-     "logo": "",
-     "page": "Yakult Brothers",
-     "score": "0"
-    },
-    {
-     "name": "Team Resilience",
-     "short": "TR",
-     "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
-     "page": "Team Resilience",
-     "score": "0",
-     "od": 5017210
-    }
-   ],
-   "tour": "ESL/Challenger China/4",
-   "tourName": "ESL Challenger CN S4",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/douyu/DOTA2%E8%B5%9B%E4%BA%8B%E7%9B%B4%E6%92%AD",
-   "tier": 2,
    "win": null
   },
   {
@@ -6316,6 +6259,63 @@
    "win": null
   },
   {
+   "id": "ID_aX67uG1Y8r_R02-M004",
+   "ts": 1797753900,
+   "bo": null,
+   "state": "done",
+   "teams": [
+    {
+     "name": "Yakult Brothers",
+     "short": "YkBros",
+     "logo": "",
+     "page": "Yakult Brothers",
+     "score": "0"
+    },
+    {
+     "name": "Team Resilience",
+     "short": "TR",
+     "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
+     "page": "Team Resilience",
+     "score": "2",
+     "od": 5017210
+    }
+   ],
+   "tour": "ESL/Challenger China/4",
+   "tourName": "ESL Challenger CN S4",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 2,
+   "win": 1
+  },
+  {
+   "id": "ID_aX67uG1Y8r_R02-M003",
+   "ts": 1797756300,
+   "bo": null,
+   "state": "live",
+   "teams": [
+    {
+     "name": "Cloud Rising",
+     "short": "CR",
+     "logo": "",
+     "page": "Cloud Rising",
+     "score": "1"
+    },
+    {
+     "name": "Yakult Brothers.QuestionMark",
+     "short": "YB.QM",
+     "logo": "",
+     "page": "Yakult Brothers.QuestionMark",
+     "score": "0"
+    }
+   ],
+   "tour": "ESL/Challenger China/4",
+   "tourName": "ESL Challenger CN S4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/douyu/DOTA2%E8%B5%9B%E4%BA%8B%E7%9B%B4%E6%92%AD2",
+   "tier": 2,
+   "win": null
+  },
+  {
    "id": "ID_7yTGuiOo3Z_R01-M001",
    "ts": 1797760800,
    "bo": null,
@@ -6344,35 +6344,6 @@
    "win": null
   },
   {
-   "id": "ID_BqrmfNQy6E_0001",
-   "ts": 1797760800,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "IC x Insanity",
-     "short": "ICxI",
-     "logo": "",
-     "page": "Inner Circle x Insanity",
-     "score": ""
-    },
-    {
-     "name": "Yellow Submarine",
-     "short": "YeS",
-     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
-     "page": "Yellow Submarine",
-     "score": "",
-     "od": 2576071
-    }
-   ],
-   "tour": "EPL/Masters/4",
-   "tourName": "EPL Masters IV",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_OYZLxCvom1_0001",
    "ts": 1797760800,
    "bo": null,
@@ -6397,6 +6368,35 @@
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
    "stream": "",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6E_0001",
+   "ts": 1797761100,
+   "bo": null,
+   "state": "live",
+   "teams": [
+    {
+     "name": "IC x Insanity",
+     "short": "ICxI",
+     "logo": "",
+     "page": "Inner Circle x Insanity",
+     "score": "0"
+    },
+    {
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
+     "score": "0",
+     "od": 2576071
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   },
