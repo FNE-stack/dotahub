@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:41:54+00:00",
+ "updated": "2026-12-20T13:14:07+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6356,34 +6356,6 @@
    "win": 0
   },
   {
-   "id": "ID_7yTGuiOo3Z_R01-M001",
-   "ts": 1797762600,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Stray Team",
-     "short": "Stray",
-     "logo": "",
-     "page": "Stray Team (1win Streamers League)",
-     "score": "0"
-    },
-    {
-     "name": "Stariy_Bog Team",
-     "short": "Stariy",
-     "logo": "",
-     "page": "Stariy Bog Team (1win Streamers League)",
-     "score": "0"
-    }
-   ],
-   "tour": "1win Streamers League/4",
-   "tourName": "1w Streamers League 4",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_OYZLxCvom1_0001",
    "ts": 1797762900,
    "bo": null,
@@ -6401,13 +6373,13 @@
      "short": "SBog",
      "logo": "",
      "page": "Stariy Bog Club",
-     "score": "0"
+     "score": "1"
     }
    ],
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
@@ -6440,38 +6412,10 @@
    "win": null
   },
   {
-   "id": "ID_7yTGuiOo3Z_R01-M002",
-   "ts": 1797771600,
-   "bo": null,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "gpk Team",
-     "short": "gpk",
-     "logo": "",
-     "page": "Gpk Team (1win Streamers League)",
-     "score": ""
-    },
-    {
-     "name": "Avice Team",
-     "short": "Avice",
-     "logo": "",
-     "page": "Avice Team (1win Streamers League)",
-     "score": ""
-    }
-   ],
-   "tour": "1win Streamers League/4",
-   "tourName": "1w Streamers League 4",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_BqrmfNQy6E_0002",
    "ts": 1797771600,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "V",
@@ -6493,6 +6437,34 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_7yTGuiOo3Z_R01-M001",
+   "ts": 1797774600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Stray Team",
+     "short": "Stray",
+     "logo": "",
+     "page": "Stray Team (1win Streamers League)",
+     "score": ""
+    },
+    {
+     "name": "Stariy_Bog Team",
+     "short": "Stariy",
+     "logo": "",
+     "page": "Stariy Bog Team (1win Streamers League)",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
    "tier": 3,
    "win": null
   },
@@ -6547,7 +6519,7 @@
     }
    ],
    "tour": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
-   "tourName": "Aurora Gaming 1x1 Solo Mid Cup",
+   "tourName": "Aurora 1x1 Solo Mid Cup",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Aurora",
    "tier": 3,
@@ -6575,7 +6547,7 @@
     }
    ],
    "tour": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
-   "tourName": "Aurora Gaming 1x1 Solo Mid Cup",
+   "tourName": "Aurora 1x1 Solo Mid Cup",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Aurora",
    "tier": 3,
@@ -6603,7 +6575,7 @@
     }
    ],
    "tour": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
-   "tourName": "Aurora Gaming 1x1 Solo Mid Cup",
+   "tourName": "Aurora 1x1 Solo Mid Cup",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Aurora",
    "tier": 3,
@@ -6631,7 +6603,7 @@
     }
    ],
    "tour": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
-   "tourName": "Aurora Gaming 1x1 Solo Mid Cup",
+   "tourName": "Aurora 1x1 Solo Mid Cup",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Aurora",
    "tier": 3,
@@ -6659,7 +6631,7 @@
     }
    ],
    "tour": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
-   "tourName": "Aurora Gaming 1x1 Solo Mid Cup",
+   "tourName": "Aurora 1x1 Solo Mid Cup",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Aurora",
    "tier": 3,
@@ -6687,30 +6659,30 @@
     }
    ],
    "tour": "Aurora Gaming/Aurora 1x1 Solo Mid Cup",
-   "tourName": "Aurora Gaming 1x1 Solo Mid Cup",
+   "tourName": "Aurora 1x1 Solo Mid Cup",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Aurora",
    "tier": 3,
    "win": null
   },
   {
-   "id": "ID_7yTGuiOo3Z_R01-M003",
+   "id": "ID_7yTGuiOo3Z_R01-M002",
    "ts": 1797782400,
    "bo": null,
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "gpk Team",
+     "short": "gpk",
      "logo": "",
-     "page": "",
+     "page": "Gpk Team (1win Streamers League)",
      "score": ""
     },
     {
-     "name": "lizok_ssk Team",
-     "short": "lizok",
+     "name": "Avice Team",
+     "short": "Avice",
      "logo": "",
-     "page": "Lizok ssk Team (1win Streamers League)",
+     "page": "Avice Team (1win Streamers League)",
      "score": ""
     }
    ],
@@ -6774,7 +6746,7 @@
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
@@ -6804,6 +6776,34 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_7yTGuiOo3Z_R01-M003",
+   "ts": 1797793200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "lizok_ssk Team",
+     "short": "lizok",
+     "logo": "",
+     "page": "Lizok ssk Team (1win Streamers League)",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
    "tier": 3,
    "win": null
   },
@@ -6860,7 +6860,7 @@
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
@@ -7118,7 +7118,7 @@
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
@@ -7233,7 +7233,7 @@
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
@@ -7261,7 +7261,7 @@
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
@@ -7347,7 +7347,7 @@
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
@@ -7575,7 +7575,7 @@
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
@@ -7603,7 +7603,7 @@
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
@@ -7717,7 +7717,7 @@
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
@@ -7745,7 +7745,7 @@
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
