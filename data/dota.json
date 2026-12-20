@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:16:59+00:00",
+ "updated": "2026-12-20T03:40:43+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6086,7 +6086,7 @@
   },
   {
    "id": "ID_P8FRGMLpXr_R03-M001",
-   "ts": 1797735600,
+   "ts": 1797735900,
    "bo": null,
    "state": "live",
    "teams": [
@@ -6095,7 +6095,7 @@
      "short": "IDN",
      "logo": "https://cdn.steamusercontent.com/ugc/1997939086698116350/3396FD82A230192B8DF91D21C93837E95D1AC23B/",
      "page": "Indonesia",
-     "score": "",
+     "score": "0",
      "od": 8936382
     },
     {
@@ -6103,7 +6103,7 @@
      "short": "BLR",
      "logo": "",
      "page": "Belarus",
-     "score": "",
+     "score": "0",
      "od": 10370507
     }
    ],
