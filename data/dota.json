@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:40:34+00:00",
+ "updated": "2026-12-20T08:18:11+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6147,14 +6147,14 @@
    "id": "ID_aX67uG1Y8r_R02-M001",
    "ts": 1797742800,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Xtreme Gaming",
      "short": "XG",
      "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
      "page": "Xtreme Gaming",
-     "score": "1",
+     "score": "2",
      "od": 8261500
     },
     {
@@ -6168,9 +6168,9 @@
    "tour": "ESL/Challenger China/4",
    "tourName": "ESL Challenger CN S4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/douyu/DOTA2%E8%B5%9B%E4%BA%8B%E7%9B%B4%E6%92%AD",
+   "stream": "",
    "tier": 2,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_aX67uG1Y8r_R02-M002",
@@ -6234,7 +6234,7 @@
    "id": "ID_aX67uG1Y8r_R02-M003",
    "ts": 1797753600,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "TBD",
@@ -6262,13 +6262,13 @@
    "id": "ID_aX67uG1Y8r_R02-M004",
    "ts": 1797753600,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Yakult Brothers",
+     "short": "YkBros",
      "logo": "",
-     "page": "",
+     "page": "Yakult Brothers",
      "score": ""
     },
     {
@@ -6291,7 +6291,7 @@
    "id": "ID_FiEX6qWyIG_0001",
    "ts": 1797753600,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Monaspa",
@@ -7571,6 +7571,35 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIJ_0002",
+   "ts": 1798023600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Level UP",
+     "short": "LVLUP",
+     "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
+     "page": "Level UP",
+     "score": "",
+     "od": 9256405
+    },
+    {
+     "name": "ggsel",
+     "short": "ggsel",
+     "logo": "",
+     "page": "Ggsel",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
    "tier": 3,
    "win": null
   }
