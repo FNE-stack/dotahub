@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:17:25+00:00",
+ "updated": "2026-12-20T12:41:54+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6244,7 +6244,7 @@
    "id": "ID_FiEX6qWyIG_0001",
    "ts": 1797753600,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Monaspa",
@@ -6258,15 +6258,15 @@
      "short": "Legends",
      "logo": "",
      "page": "Legends Gaming",
-     "score": "1"
+     "score": "2"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_aX67uG1Y8r_R02-M004",
@@ -6326,45 +6326,17 @@
    "win": 0
   },
   {
-   "id": "ID_OYZLxCvom1_0001",
-   "ts": 1797760800,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Rostikfacekid Club",
-     "short": "RFK",
-     "logo": "",
-     "page": "Rostikfacekid Club",
-     "score": ""
-    },
-    {
-     "name": "Stariy Bog Club",
-     "short": "SBog",
-     "logo": "",
-     "page": "Stariy Bog Club",
-     "score": ""
-    }
-   ],
-   "tour": "Winline Star Series/5",
-   "tourName": "WINLINE Star Series Season 5",
-   "tourIcon": "",
-   "stream": "",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_BqrmfNQy6E_0001",
    "ts": 1797761100,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "IC x Insanity",
      "short": "ICxI",
      "logo": "https://cdn.steamusercontent.com/ugc/15496490739818356237/6A117ECD33D95220324DB6122E3A0BAB805C8F6A/",
      "page": "Inner Circle x Insanity",
-     "score": "1",
+     "score": "2",
      "od": 10251974
     },
     {
@@ -6379,9 +6351,9 @@
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_7yTGuiOo3Z_R01-M001",
@@ -6412,8 +6384,36 @@
    "win": null
   },
   {
+   "id": "ID_OYZLxCvom1_0001",
+   "ts": 1797762900,
+   "bo": null,
+   "state": "live",
+   "teams": [
+    {
+     "name": "Rostikfacekid Club",
+     "short": "RFK",
+     "logo": "",
+     "page": "Rostikfacekid Club",
+     "score": "1"
+    },
+    {
+     "name": "Stariy Bog Club",
+     "short": "SBog",
+     "logo": "",
+     "page": "Stariy Bog Club",
+     "score": "0"
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_FiEX6qWyIG_0002",
-   "ts": 1797764400,
+   "ts": 1797765000,
    "bo": null,
    "state": "live",
    "teams": [
@@ -7711,6 +7711,34 @@
      "short": "Rostik",
      "logo": "",
      "page": "Rostik999 Club",
+     "score": ""
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_OYZLxCvom3_0003",
+   "ts": 1797955200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Koma Club",
+     "short": "Koma",
+     "logo": "",
+     "page": "Koma Club",
+     "score": ""
+    },
+    {
+     "name": "Cooman Club",
+     "short": "Cooman",
+     "logo": "",
+     "page": "Cooman Club",
      "score": ""
     }
    ],
