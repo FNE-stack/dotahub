@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:16:33+00:00",
+ "updated": "2026-12-20T23:41:23+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6809,14 +6809,14 @@
    "id": "ID_7yTGuiOo3Z_R01-M004",
    "ts": 1797795000,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Avice Team",
      "short": "Avice",
      "logo": "",
      "page": "Avice Team (1win Streamers League)",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Gorgc Team",
@@ -6829,9 +6829,9 @@
    "tour": "1win Streamers League/4",
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_BqrmfNQy6E_0004",
@@ -7163,10 +7163,10 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Avice Team",
+     "short": "Avice",
      "logo": "",
-     "page": "1win Streamers League/4",
+     "page": "Avice Team (1win Streamers League)",
      "score": ""
     }
    ],
@@ -8231,6 +8231,35 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIK_0002",
+   "ts": 1798110000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "MODUS",
+     "short": "MODUS",
+     "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
+     "page": "MODUS",
+     "score": "",
+     "od": 7299465
+    },
+    {
+     "name": "ggsel",
+     "short": "ggsel",
+     "logo": "",
+     "page": "Ggsel",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
    "tier": 3,
    "win": null
   }
