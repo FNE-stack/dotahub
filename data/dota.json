@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:15:47+00:00",
+ "updated": "2026-12-20T21:43:48+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6835,23 +6835,23 @@
   },
   {
    "id": "ID_BqrmfNQy6E_0004",
-   "ts": 1797802200,
+   "ts": 1797801900,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Spirit Academy",
      "short": "Spirit.A",
      "logo": "",
      "page": "Team Spirit Academy",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "MODUS",
      "short": "MODUS",
      "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "",
+     "score": "0",
      "od": 7299465
     }
    ],
