@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:15:25+00:00",
+ "updated": "2026-12-20T07:40:34+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6183,7 +6183,7 @@
      "short": "CR",
      "logo": "",
      "page": "Cloud Rising",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "Team Tidebound",
@@ -6212,7 +6212,7 @@
      "short": "XctN",
      "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
      "page": "Execration",
-     "score": "",
+     "score": "0",
      "od": 7408845
     },
     {
@@ -6220,7 +6220,7 @@
      "short": "Nem.A",
      "logo": "",
      "page": "Team Nemesis Academy",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
