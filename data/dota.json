@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:15:31+00:00",
+ "updated": "2026-12-21T10:39:53+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6959,7 +6959,7 @@
      "short": "CHero",
      "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
      "page": "CyberHero",
-     "score": "",
+     "score": "0",
      "od": 10282069
     },
     {
@@ -6967,7 +6967,7 @@
      "short": "V",
      "logo": "",
      "page": "V (team)",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/Masters/4",
@@ -7917,6 +7917,35 @@
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0P_0002",
+   "ts": 1798020000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Cloud Rising",
+     "short": "CR",
+     "logo": "",
+     "page": "Cloud Rising",
+     "score": ""
+    },
+    {
+     "name": "Execration",
+     "short": "XctN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
+     "page": "Execration",
+     "score": "",
+     "od": 7408845
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
    "tier": 3,
    "win": null
   },
