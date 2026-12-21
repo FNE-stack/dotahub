@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:15:08+00:00",
+ "updated": "2026-12-21T13:40:09+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6967,7 +6967,7 @@
      "short": "Legends",
      "logo": "",
      "page": "Legends Gaming",
-     "score": "0"
+     "score": "1"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -6988,7 +6988,7 @@
      "short": "Lynx",
      "logo": "https://cdn.steamusercontent.com/ugc/14941196846611701531/643518619FD1EC99DB98FC12C5D8970751E16A2E/",
      "page": "Team Lynx",
-     "score": "",
+     "score": "0",
      "od": 9928636
     },
     {
@@ -6996,7 +6996,7 @@
      "short": "HULI",
      "logo": "",
      "page": "HULIGANI",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/Masters/4",
@@ -7036,7 +7036,7 @@
   },
   {
    "id": "ID_FiEX6qWyIH_0003",
-   "ts": 1797861600,
+   "ts": 1797862500,
    "bo": null,
    "state": "upcoming",
    "teams": [
