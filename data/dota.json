@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:40:38+00:00",
+ "updated": "2026-12-21T15:14:16+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6957,14 +6957,14 @@
    "id": "ID_FiEX6qWyIH_0002",
    "ts": 1797850800,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "MODUS",
      "short": "MODUS",
      "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "1",
+     "score": "2",
      "od": 7299465
     },
     {
@@ -6978,9 +6978,9 @@
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_BqrmfNQy6F_0002",
@@ -7001,7 +7001,7 @@
      "short": "HULI",
      "logo": "https://cdn.steamusercontent.com/ugc/14844266645370842778/47230D9640A722EAF06548C2EEB813ED4296AE3F/",
      "page": "HULIGANI",
-     "score": "0",
+     "score": "1",
      "od": 10149530
     }
    ],
@@ -7042,7 +7042,7 @@
   },
   {
    "id": "ID_FiEX6qWyIH_0003",
-   "ts": 1797862500,
+   "ts": 1797863400,
    "bo": null,
    "state": "live",
    "teams": [
@@ -7051,7 +7051,7 @@
      "short": "YeS",
      "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "",
+     "score": "0",
      "od": 2576071
     },
     {
@@ -7059,7 +7059,7 @@
      "short": "7Hope",
      "logo": "",
      "page": "7Hope eSports",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -8380,6 +8380,34 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_OYZLxCvom5_0002",
+   "ts": 1798128000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "GPK Club",
+     "short": "GPK",
+     "logo": "",
+     "page": "GPK Club",
+     "score": ""
+    },
+    {
+     "name": "Stray Club",
+     "short": "Stray",
+     "logo": "",
+     "page": "Stray Club",
+     "score": ""
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   }
