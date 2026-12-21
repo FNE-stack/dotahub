@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:19:40+00:00",
+ "updated": "2026-12-21T13:15:08+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6891,35 +6891,6 @@
    "win": 1
   },
   {
-   "id": "ID_tVIGsxoa0N_0002",
-   "ts": 1797836400,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Cloud Rising",
-     "short": "CR",
-     "logo": "",
-     "page": "Cloud Rising",
-     "score": ""
-    },
-    {
-     "name": "Execration",
-     "short": "XctN",
-     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
-     "page": "Execration",
-     "score": "",
-     "od": 7408845
-    }
-   ],
-   "tour": "EPL/World Series/Southeast Asia/21",
-   "tourName": "EPL World SEA S21",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_FiEX6qWyIH_0001",
    "ts": 1797840600,
    "bo": null,
@@ -7010,7 +6981,7 @@
    "id": "ID_BqrmfNQy6F_0002",
    "ts": 1797858000,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Lynx",
@@ -7039,7 +7010,7 @@
    "id": "ID_OYZLxCvom2_0001",
    "ts": 1797858000,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Stariy Bog Club",
