@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:40:00+00:00",
+ "updated": "2026-12-21T21:13:09+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7146,7 +7146,7 @@
    "id": "ID_7yTGuiOo3Z_R03-M001",
    "ts": 1797869700,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Stray Team",
@@ -7160,7 +7160,7 @@
      "short": "gpk",
      "logo": "https://cdn.steamusercontent.com/ugc/17445035540091722385/5E2878376FBBA9E373158F73BA5FDC386CC67FB9/",
      "page": "Gpk Team (1win Streamers League)",
-     "score": "1",
+     "score": "2",
      "od": 10376612
     }
    ],
@@ -7169,7 +7169,7 @@
    "tourIcon": "",
    "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_7yTGuiOo3Z_R01-M003",
@@ -7404,10 +7404,10 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Stray Team",
+     "short": "Stray",
      "logo": "",
-     "page": "",
+     "page": "Stray Team (1win Streamers League)",
      "score": ""
     },
     {
@@ -7576,11 +7576,12 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "gpk Team",
+     "short": "gpk",
+     "logo": "https://cdn.steamusercontent.com/ugc/17445035540091722385/5E2878376FBBA9E373158F73BA5FDC386CC67FB9/",
+     "page": "Gpk Team (1win Streamers League)",
+     "score": "",
+     "od": 10376612
     },
     {
      "name": "TBD",
@@ -8649,6 +8650,34 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6Z_R01-M006",
+   "ts": 1798203600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "EPL/Masters/4",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   }
