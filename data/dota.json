@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:21:34+00:00",
+ "updated": "2026-12-21T09:19:47+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6864,31 +6864,31 @@
   },
   {
    "id": "ID_tVIGsxoa0N_0001",
-   "ts": 1797825600,
+   "ts": 1797826500,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Cloud Rising",
      "short": "CR",
      "logo": "",
      "page": "Cloud Rising",
-     "score": ""
+     "score": "1"
     },
     {
      "name": "RyVex Esports",
      "short": "RyVex",
      "logo": "",
      "page": "RyVex Esports",
-     "score": ""
+     "score": "2"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_tVIGsxoa0N_0002",
@@ -6921,7 +6921,7 @@
   },
   {
    "id": "ID_FiEX6qWyIH_0001",
-   "ts": 1797840000,
+   "ts": 1797840600,
    "bo": null,
    "state": "live",
    "teams": [
@@ -6930,14 +6930,14 @@
      "short": "Mnsp",
      "logo": "",
      "page": "Monaspa",
-     "score": ""
+     "score": "1"
     },
     {
      "name": "Level UP",
      "short": "LVLUP",
      "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
      "page": "Level UP",
-     "score": "",
+     "score": "0",
      "od": 9256405
     }
    ],
@@ -8288,6 +8288,63 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_OYZLxCvom5_0001",
+   "ts": 1798117200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "GPK Club",
+     "short": "GPK",
+     "logo": "",
+     "page": "GPK Club",
+     "score": ""
+    },
+    {
+     "name": "Rostikfacekid Club",
+     "short": "RFK",
+     "logo": "",
+     "page": "Rostikfacekid Club",
+     "score": ""
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIK_0003",
+   "ts": 1798120800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
+     "score": "",
+     "od": 2576071
+    },
+    {
+     "name": "4Pirates",
+     "short": "4Pirates",
+     "logo": "",
+     "page": "4Pirates",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
    "tier": 3,
    "win": null
   }
