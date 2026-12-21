@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:19:47+00:00",
+ "updated": "2026-12-21T10:15:31+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -6923,14 +6923,14 @@
    "id": "ID_FiEX6qWyIH_0001",
    "ts": 1797840600,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Monaspa",
      "short": "Mnsp",
      "logo": "",
      "page": "Monaspa",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Level UP",
@@ -6944,15 +6944,15 @@
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_BqrmfNQy6F_0001",
    "ts": 1797847200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "CyberHero",
@@ -8345,6 +8345,34 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6Z_R01-M003",
+   "ts": 1798128000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "EPL/Masters/4",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   }
