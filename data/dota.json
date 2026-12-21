@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:15:00+00:00",
+ "updated": "2026-12-21T14:40:38+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7044,7 +7044,7 @@
    "id": "ID_FiEX6qWyIH_0003",
    "ts": 1797862500,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Yellow Submarine",
