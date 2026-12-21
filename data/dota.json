@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:39:48+00:00",
+ "updated": "2026-12-21T22:40:17+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7289,7 +7289,7 @@
    "id": "ID_7yTGuiOo3Z_R02-M001",
    "ts": 1797883200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "lizok_ssk Team",
@@ -7303,15 +7303,15 @@
      "short": "Avice",
      "logo": "",
      "page": "Avice Team (1win Streamers League)",
-     "score": "1"
+     "score": "2"
     }
    ],
    "tour": "1win Streamers League/4",
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_tVIGsxoa0O_0001",
@@ -7398,34 +7398,6 @@
    "win": null
   },
   {
-   "id": "ID_7yTGuiOo3Z_R03-M002",
-   "ts": 1797933600,
-   "bo": null,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "Stray Team",
-     "short": "Stray",
-     "logo": "",
-     "page": "Stray Team (1win Streamers League)",
-     "score": ""
-    },
-    {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "1win Streamers League/4",
-     "score": ""
-    }
-   ],
-   "tour": "1win Streamers League/4",
-   "tourName": "1w Streamers League 4",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_BqrmfNQy6G_0001",
    "ts": 1797933600,
    "bo": null,
@@ -7451,6 +7423,34 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_7yTGuiOo3Z_R03-M002",
+   "ts": 1797940800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Stray Team",
+     "short": "Stray",
+     "logo": "",
+     "page": "Stray Team (1win Streamers League)",
+     "score": ""
+    },
+    {
+     "name": "Avice Team",
+     "short": "Avice",
+     "logo": "",
+     "page": "Avice Team (1win Streamers League)",
+     "score": ""
+    }
+   ],
+   "tour": "1win Streamers League/4",
+   "tourName": "1w Streamers League 4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
    "tier": 3,
    "win": null
   },
@@ -7571,7 +7571,7 @@
   },
   {
    "id": "ID_7yTGuiOo3Z_R04-M001",
-   "ts": 1797948000,
+   "ts": 1797955200,
    "bo": null,
    "state": "upcoming",
    "teams": [
@@ -8656,6 +8656,34 @@
   {
    "id": "ID_BqrmfNQy6Z_R01-M006",
    "ts": 1798203600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "EPL/Masters/4",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6Z_R02-M001",
+   "ts": 1798214400,
    "bo": null,
    "state": "upcoming",
    "teams": [
