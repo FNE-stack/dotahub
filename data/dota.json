@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:12:57+00:00",
+ "updated": "2026-12-22T01:16:33+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7227,34 +7227,6 @@
    "stream": "",
    "tier": 3,
    "win": 0
-  },
-  {
-   "id": "ID_OYZLxCvom2_0004",
-   "ts": 1797879600,
-   "bo": null,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "Cooman Club",
-     "short": "Cooman",
-     "logo": "",
-     "page": "Cooman Club",
-     "score": ""
-    },
-    {
-     "name": "Daxak Club",
-     "short": "Daxak",
-     "logo": "",
-     "page": "Daxak Club",
-     "score": ""
-    }
-   ],
-   "tour": "Winline Star Series/5",
-   "tourName": "WINLINE Star Series Season 5",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
-   "tier": 3,
-   "win": null
   },
   {
    "id": "ID_BqrmfNQy6F_0004",
