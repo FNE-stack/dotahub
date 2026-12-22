@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:14:52+00:00",
+ "updated": "2026-12-22T08:18:10+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7287,35 +7287,35 @@
   },
   {
    "id": "ID_tVIGsxoa0O_0001",
-   "ts": 1797912000,
+   "ts": 1797913200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Cloud Rising",
      "short": "CR",
      "logo": "",
      "page": "Cloud Rising",
-     "score": ""
+     "score": "2"
     },
     {
      "name": "Resp Gaming",
      "short": "Resp",
      "logo": "",
      "page": "Resp Gaming",
-     "score": ""
+     "score": "1"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_tVIGsxoa0O_0002",
-   "ts": 1797922800,
+   "ts": 1797925200,
    "bo": null,
    "state": "live",
    "teams": [
@@ -7324,14 +7324,14 @@
      "short": "Db",
      "logo": "",
      "page": "Direborn Esports",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Team Nemesis Academy",
      "short": "Nem.A",
      "logo": "",
      "page": "Team Nemesis Academy",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
@@ -7345,7 +7345,7 @@
    "id": "ID_FiEX6qWyII_0001",
    "ts": 1797926400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Monaspa",
@@ -8707,6 +8707,34 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6Z_R02-M002",
+   "ts": 1798225200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "EPL/Masters/4",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   }
