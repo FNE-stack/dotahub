@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:40:15+00:00",
+ "updated": "2026-12-22T21:40:08+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7656,14 +7656,14 @@
    "id": "ID_BqrmfNQy6G_0004",
    "ts": 1797966600,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "V",
      "short": "V",
      "logo": "",
      "page": "V (team)",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Zero Tenacity",
@@ -7677,9 +7677,9 @@
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_OYZLxCvom3_0004",
@@ -9097,6 +9097,34 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0Z_R03-M002",
+   "ts": 1798344000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "EPL/World Series/Southeast Asia/21",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
    "tier": 3,
    "win": null
   }
