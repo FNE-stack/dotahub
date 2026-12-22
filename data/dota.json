@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:18:50+00:00",
+ "updated": "2026-12-22T12:41:21+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7400,7 +7400,7 @@
   },
   {
    "id": "ID_7yTGuiOo3Z_R03-M002",
-   "ts": 1797940800,
+   "ts": 1797942000,
    "bo": null,
    "state": "live",
    "teams": [
@@ -7409,14 +7409,14 @@
      "short": "Stray",
      "logo": "",
      "page": "Stray Team (1win Streamers League)",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Avice Team",
      "short": "Avice",
      "logo": "",
      "page": "Avice Team (1win Streamers League)",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "1win Streamers League/4",
