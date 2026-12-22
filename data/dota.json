@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:40:16+00:00",
+ "updated": "2026-12-22T19:12:19+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7656,7 +7656,7 @@
    "id": "ID_OYZLxCvom3_0004",
    "ts": 1797966000,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Stariy Bog Club",
@@ -7682,23 +7682,23 @@
   },
   {
    "id": "ID_BqrmfNQy6G_0004",
-   "ts": 1797966000,
+   "ts": 1797966600,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "V",
      "short": "V",
      "logo": "",
      "page": "V (team)",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Zero Tenacity",
      "short": "Z10",
      "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "",
+     "score": "0",
      "od": 9600141
     }
    ],
