@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:41:21+00:00",
+ "updated": "2026-12-22T13:15:10+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7343,7 +7343,7 @@
   },
   {
    "id": "ID_FiEX6qWyII_0001",
-   "ts": 1797926700,
+   "ts": 1797926400,
    "bo": null,
    "state": "done",
    "teams": [
@@ -7430,14 +7430,14 @@
    "id": "ID_BqrmfNQy6G_0002",
    "ts": 1797944400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "MODUS",
      "short": "MODUS",
      "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "",
+     "score": "0",
      "od": 7299465
     },
     {
@@ -7445,7 +7445,7 @@
      "short": "Kalm",
      "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
      "page": "Kalmychata",
-     "score": "",
+     "score": "0",
      "od": 9850944
     }
    ],
@@ -7460,7 +7460,7 @@
    "id": "ID_OYZLxCvom3_0001",
    "ts": 1797944400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "NS Club",
@@ -7488,7 +7488,7 @@
    "id": "ID_OYZLxCvom3_0004",
    "ts": 1797944400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Stariy Bog Club",
@@ -7514,16 +7514,16 @@
   },
   {
    "id": "ID_FiEX6qWyII_0002",
-   "ts": 1797948000,
+   "ts": 1797944400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Yellow Submarine",
      "short": "YeS",
      "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "",
+     "score": "0",
      "od": 2576071
     },
     {
@@ -7531,7 +7531,7 @@
      "short": "Spirit.A",
      "logo": "",
      "page": "Team Spirit Academy",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
