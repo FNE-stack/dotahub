@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:40:15+00:00",
+ "updated": "2026-12-22T16:15:59+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7402,14 +7402,14 @@
    "id": "ID_7yTGuiOo3Z_R03-M002",
    "ts": 1797942000,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Stray Team",
      "short": "Stray",
      "logo": "",
      "page": "Stray Team (1win Streamers League)",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Avice Team",
@@ -7422,15 +7422,15 @@
    "tour": "1win Streamers League/4",
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_BqrmfNQy6G_0002",
    "ts": 1797944400,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "MODUS",
@@ -7445,16 +7445,16 @@
      "short": "Kalm",
      "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
      "page": "Kalmychata",
-     "score": "1",
+     "score": "2",
      "od": 9850944
     }
    ],
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_OYZLxCvom3_0001",
@@ -7545,14 +7545,14 @@
    "id": "ID_BqrmfNQy6G_0003",
    "ts": 1797955200,
    "bo": null,
-   "state": "upcoming",
+   "state": "done",
    "teams": [
     {
      "name": "Zero Tenacity",
      "short": "Z10",
      "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "",
+     "score": "W",
      "od": 9600141
     },
     {
@@ -7560,13 +7560,13 @@
      "short": "Synapse",
      "logo": "",
      "page": "Team Synapse",
-     "score": ""
+     "score": "FF"
     }
    ],
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
    "win": null
   },
@@ -7574,7 +7574,7 @@
    "id": "ID_OYZLxCvom3_0002",
    "ts": 1797955200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "NS Club",
@@ -7602,7 +7602,7 @@
    "id": "ID_OYZLxCvom3_0003",
    "ts": 1797955200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Koma Club",
@@ -7641,10 +7641,10 @@
      "od": 10376612
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Stray Team",
+     "short": "Stray",
      "logo": "",
-     "page": "1win Streamers League/4",
+     "page": "Stray Team (1win Streamers League)",
      "score": ""
     }
    ],
@@ -8878,6 +8878,62 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6Z_R04-M001",
+   "ts": 1798279200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "EPL/Masters/4",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0Z_R02-M001",
+   "ts": 1798279200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "EPL/World Series/Southeast Asia/21",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
    "tier": 3,
    "win": null
   }
