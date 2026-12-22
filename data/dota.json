@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:12:19+00:00",
+ "updated": "2026-12-22T19:39:52+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7628,7 +7628,7 @@
    "id": "ID_7yTGuiOo3Z_R04-M001",
    "ts": 1797956700,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "gpk Team",
@@ -7642,43 +7642,15 @@
      "short": "Stray",
      "logo": "",
      "page": "Stray Team (1win Streamers League)",
-     "score": "2"
+     "score": "3"
     }
    ],
    "tour": "1win Streamers League/4",
    "tourName": "1w Streamers League 4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/1win_Streamers_Dota",
+   "stream": "",
    "tier": 3,
-   "win": null
-  },
-  {
-   "id": "ID_OYZLxCvom3_0004",
-   "ts": 1797966000,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Stariy Bog Club",
-     "short": "SBog",
-     "logo": "",
-     "page": "Stariy Bog Club",
-     "score": ""
-    },
-    {
-     "name": "Stray Club",
-     "short": "Stray",
-     "logo": "",
-     "page": "Stray Club",
-     "score": ""
-    }
-   ],
-   "tour": "Winline Star Series/5",
-   "tourName": "WINLINE Star Series Season 5",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
-   "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_BqrmfNQy6G_0004",
@@ -7706,6 +7678,34 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_OYZLxCvom3_0004",
+   "ts": 1797969600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Stariy Bog Club",
+     "short": "SBog",
+     "logo": "",
+     "page": "Stariy Bog Club",
+     "score": ""
+    },
+    {
+     "name": "Stray Club",
+     "short": "Stray",
+     "logo": "",
+     "page": "Stray Club",
+     "score": ""
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
@@ -8985,6 +8985,90 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6Z_R02-M003",
+   "ts": 1798290000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "EPL/Masters/4",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIM_R01-M003",
+   "ts": 1798293600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "NarodCast/CIS Battle/5",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6Z_R02-M004",
+   "ts": 1798300800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "EPL/Masters/4",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   }
