@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:14:07+00:00",
+ "updated": "2026-12-22T20:40:15+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7600,14 +7600,14 @@
    "id": "ID_OYZLxCvom3_0002",
    "ts": 1797956400,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "NS Club",
      "short": "NS",
      "logo": "",
      "page": "NS Club",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Rostik999 Club",
@@ -7620,9 +7620,9 @@
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_7yTGuiOo3Z_R04-M001",
@@ -7663,7 +7663,7 @@
      "short": "V",
      "logo": "",
      "page": "V (team)",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "Zero Tenacity",
@@ -7683,7 +7683,7 @@
   },
   {
    "id": "ID_OYZLxCvom3_0004",
-   "ts": 1797969600,
+   "ts": 1797971100,
    "bo": null,
    "state": "live",
    "teams": [
@@ -7692,14 +7692,14 @@
      "short": "SBog",
      "logo": "",
      "page": "Stariy Bog Club",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Stray Club",
      "short": "Stray",
      "logo": "",
      "page": "Stray Club",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "Winline Star Series/5",
@@ -9069,6 +9069,34 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIM_R01-M004",
+   "ts": 1798304400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "NarodCast/CIS Battle/5",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
    "tier": 3,
    "win": null
   }
