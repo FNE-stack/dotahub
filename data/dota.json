@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:40:08+00:00",
+ "updated": "2026-12-22T22:13:13+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7539,34 +7539,6 @@
    "win": null
   },
   {
-   "id": "ID_OYZLxCvom3_0003",
-   "ts": 1797955200,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Koma Club",
-     "short": "Koma",
-     "logo": "",
-     "page": "Koma Club",
-     "score": "0"
-    },
-    {
-     "name": "Cooman Club",
-     "short": "Cooman",
-     "logo": "",
-     "page": "Cooman Club",
-     "score": "0"
-    }
-   ],
-   "tour": "Winline Star Series/5",
-   "tourName": "WINLINE Star Series Season 5",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_FiEX6qWyII_0003",
    "ts": 1797955200,
    "bo": null,
@@ -7692,7 +7664,7 @@
      "short": "SBog",
      "logo": "",
      "page": "Stariy Bog Club",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "Stray Club",
