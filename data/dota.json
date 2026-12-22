@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:18:10+00:00",
+ "updated": "2026-12-22T09:40:24+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7317,14 +7317,14 @@
    "id": "ID_tVIGsxoa0O_0002",
    "ts": 1797925200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Direborn Esports",
      "short": "Db",
      "logo": "",
      "page": "Direborn Esports",
-     "score": "0"
+     "score": "2"
     },
     {
      "name": "Team Nemesis Academy",
@@ -7337,13 +7337,13 @@
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_FiEX6qWyII_0001",
-   "ts": 1797926400,
+   "ts": 1797926700,
    "bo": null,
    "state": "live",
    "teams": [
@@ -7352,14 +7352,14 @@
      "short": "Mnsp",
      "logo": "",
      "page": "Monaspa",
-     "score": ""
+     "score": "1"
     },
     {
      "name": "4Pirates",
      "short": "4Pirates",
      "logo": "",
      "page": "4Pirates",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -8735,6 +8735,34 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_tVIGsxoa0Z_R01-M004",
+   "ts": 1798257600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "EPL/World Series/Southeast Asia/21",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
    "tier": 3,
    "win": null
   }
