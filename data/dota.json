@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:16:33+00:00",
+ "updated": "2026-12-22T04:17:35+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7289,7 +7289,7 @@
    "id": "ID_tVIGsxoa0O_0001",
    "ts": 1797912000,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Cloud Rising",
