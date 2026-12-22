@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:14:37+00:00",
+ "updated": "2026-12-22T10:40:53+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7345,14 +7345,14 @@
    "id": "ID_FiEX6qWyII_0001",
    "ts": 1797926700,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Monaspa",
      "short": "Mnsp",
      "logo": "",
      "page": "Monaspa",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "4Pirates",
@@ -7365,13 +7365,13 @@
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_BqrmfNQy6G_0001",
-   "ts": 1797933600,
+   "ts": 1797934200,
    "bo": null,
    "state": "live",
    "teams": [
@@ -7380,7 +7380,7 @@
      "short": "YeS",
      "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "",
+     "score": "0",
      "od": 2576071
     },
     {
@@ -7388,7 +7388,7 @@
      "short": "Spirit.A",
      "logo": "",
      "page": "Team Spirit Academy",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/Masters/4",
@@ -8764,6 +8764,35 @@
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
    "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_aX67uG1Y8r_R03-M001",
+   "ts": 1798261200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Cloud Rising",
+     "short": "CR",
+     "logo": "",
+     "page": "Cloud Rising",
+     "score": ""
+    },
+    {
+     "name": "Team Resilience",
+     "short": "TR",
+     "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
+     "page": "Team Resilience",
+     "score": "",
+     "od": 5017210
+    }
+   ],
+   "tour": "ESL/Challenger China/4",
+   "tourName": "ESL Challenger CN S4",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/douyu/DOTA2%E8%B5%9B%E4%BA%8B%E7%9B%B4%E6%92%AD",
+   "tier": 2,
    "win": null
   }
  ],
