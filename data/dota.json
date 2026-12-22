@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:13:13+00:00",
+ "updated": "2026-12-22T22:40:08+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7654,17 +7654,17 @@
    "win": 0
   },
   {
-   "id": "ID_OYZLxCvom3_0004",
+   "id": "ID_OYZLxCvom3_0003",
    "ts": 1797971100,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Stariy Bog Club",
      "short": "SBog",
      "logo": "",
      "page": "Stariy Bog Club",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Stray Club",
@@ -7677,9 +7677,9 @@
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_tVIGsxoa0P_0001",
@@ -7998,6 +7998,34 @@
    "win": null
   },
   {
+   "id": "ID_OYZLxCvom4_0004",
+   "ts": 1798041600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "GPK Club",
+     "short": "GPK",
+     "logo": "",
+     "page": "GPK Club",
+     "score": ""
+    },
+    {
+     "name": "Stariy Bog Club",
+     "short": "SBog",
+     "logo": "",
+     "page": "Stariy Bog Club",
+     "score": ""
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_FiEX6qWyIJ_0004",
    "ts": 1798045200,
    "bo": null,
@@ -8028,34 +8056,6 @@
    "win": null
   },
   {
-   "id": "ID_OYZLxCvom4_0004",
-   "ts": 1798052400,
-   "bo": null,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "Cooman Club",
-     "short": "Cooman",
-     "logo": "",
-     "page": "Cooman Club",
-     "score": ""
-    },
-    {
-     "name": "Rostik999 Club",
-     "short": "Rostik",
-     "logo": "",
-     "page": "Rostik999 Club",
-     "score": ""
-    }
-   ],
-   "tour": "Winline Star Series/5",
-   "tourName": "WINLINE Star Series Season 5",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_OYZLxCvom4_0005",
    "ts": 1798052400,
    "bo": null,
@@ -8073,6 +8073,34 @@
      "short": "Stray",
      "logo": "",
      "page": "Stray Club",
+     "score": ""
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_OYZLxCvom4_0006",
+   "ts": 1798052400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Cooman Club",
+     "short": "Cooman",
+     "logo": "",
+     "page": "Cooman Club",
+     "score": ""
+    },
+    {
+     "name": "Rostik999 Club",
+     "short": "Rostik",
+     "logo": "",
+     "page": "Rostik999 Club",
      "score": ""
     }
    ],
@@ -8225,6 +8253,34 @@
    "win": null
   },
   {
+   "id": "ID_OYZLxCvom5_0002",
+   "ts": 1798117200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Koma Club",
+     "short": "Koma",
+     "logo": "",
+     "page": "Koma Club",
+     "score": ""
+    },
+    {
+     "name": "Cooman Club",
+     "short": "Cooman",
+     "logo": "",
+     "page": "Cooman Club",
+     "score": ""
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_FiEX6qWyIK_0003",
    "ts": 1798120800,
    "bo": null,
@@ -8282,7 +8338,7 @@
    "win": null
   },
   {
-   "id": "ID_OYZLxCvom5_0002",
+   "id": "ID_OYZLxCvom5_0003",
    "ts": 1798128000,
    "bo": null,
    "state": "upcoming",
@@ -8310,7 +8366,7 @@
    "win": null
   },
   {
-   "id": "ID_OYZLxCvom5_0003",
+   "id": "ID_OYZLxCvom5_0004",
    "ts": 1798128000,
    "bo": null,
    "state": "upcoming",
@@ -8395,7 +8451,7 @@
    "win": null
   },
   {
-   "id": "ID_OYZLxCvom5_0004",
+   "id": "ID_OYZLxCvom5_0005",
    "ts": 1798138800,
    "bo": null,
    "state": "upcoming",
