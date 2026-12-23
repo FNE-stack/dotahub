@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:12:42+00:00",
+ "updated": "2026-12-23T19:41:20+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7973,7 +7973,7 @@
    "id": "ID_OYZLxCvom4_0004",
    "ts": 1798042200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "GPK Club",
@@ -7987,28 +7987,28 @@
      "short": "SBog",
      "logo": "",
      "page": "Stariy Bog Club",
-     "score": "0"
+     "score": "2"
     }
    ],
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_OYZLxCvom4_0003",
    "ts": 1798043100,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Recrent Club",
      "short": "Recrent",
      "logo": "",
      "page": "Recrent Club",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Rostikfacekid Club",
@@ -8023,7 +8023,7 @@
    "tourIcon": "",
    "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_FiEX6qWyIJ_0004",
@@ -8066,14 +8066,14 @@
      "short": "RFK",
      "logo": "",
      "page": "Rostikfacekid Club",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Stray Club",
      "short": "Stray",
      "logo": "",
      "page": "Stray Club",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "Winline Star Series/5",
@@ -8094,14 +8094,14 @@
      "short": "Cooman",
      "logo": "",
      "page": "Cooman Club",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Rostik999 Club",
      "short": "Rostik",
      "logo": "",
      "page": "Rostik999 Club",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "Winline Star Series/5",
@@ -9418,6 +9418,62 @@
   {
    "id": "ID_FiEX6qWyIM_R02-M004",
    "ts": 1798455600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "NarodCast/CIS Battle/5",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6Z_R05-M001",
+   "ts": 1798466400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "EPL/Masters/4",
+     "score": ""
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIM_R04-M001",
+   "ts": 1798466400,
    "bo": null,
    "state": "upcoming",
    "teams": [
