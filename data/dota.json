@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:14:12+00:00",
+ "updated": "2026-12-23T20:39:57+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8056,34 +8056,6 @@
    "win": 0
   },
   {
-   "id": "ID_OYZLxCvom4_0005",
-   "ts": 1798052400,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Rostikfacekid Club",
-     "short": "RFK",
-     "logo": "",
-     "page": "Rostikfacekid Club",
-     "score": "0"
-    },
-    {
-     "name": "Stray Club",
-     "short": "Stray",
-     "logo": "",
-     "page": "Stray Club",
-     "score": "0"
-    }
-   ],
-   "tour": "Winline Star Series/5",
-   "tourName": "WINLINE Star Series Season 5",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_OYZLxCvom4_0006",
    "ts": 1798054800,
    "bo": null,
@@ -8101,6 +8073,34 @@
      "short": "Rostik",
      "logo": "",
      "page": "Rostik999 Club",
+     "score": "0"
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_OYZLxCvom4_0005",
+   "ts": 1798056300,
+   "bo": null,
+   "state": "live",
+   "teams": [
+    {
+     "name": "Rostikfacekid Club",
+     "short": "RFK",
+     "logo": "",
+     "page": "Rostikfacekid Club",
+     "score": "0"
+    },
+    {
+     "name": "Stray Club",
+     "short": "Stray",
+     "logo": "",
+     "page": "Stray Club",
      "score": "0"
     }
    ],
