@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:14:18+00:00",
+ "updated": "2026-12-23T10:39:39+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7685,14 +7685,14 @@
    "id": "ID_tVIGsxoa0P_0001",
    "ts": 1798010100,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Direborn Esports",
      "short": "Db",
      "logo": "",
      "page": "Direborn Esports",
-     "score": "0"
+     "score": "2"
     },
     {
      "name": "Execration",
@@ -7706,9 +7706,9 @@
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_FiEX6qWyIJ_0001",
@@ -7739,63 +7739,6 @@
    "win": null
   },
   {
-   "id": "ID_BqrmfNQy6H_0001",
-   "ts": 1798020000,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Kalmychata",
-     "short": "Kalm",
-     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
-     "page": "Kalmychata",
-     "score": "",
-     "od": 9850944
-    },
-    {
-     "name": "Team Spirit Academy",
-     "short": "Spirit.A",
-     "logo": "",
-     "page": "Team Spirit Academy",
-     "score": ""
-    }
-   ],
-   "tour": "EPL/Masters/4",
-   "tourName": "EPL Masters IV",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
-   "tier": 3,
-   "win": null
-  },
-  {
-   "id": "ID_OYZLxCvom4_0001",
-   "ts": 1798020000,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "NS Club",
-     "short": "NS",
-     "logo": "",
-     "page": "NS Club",
-     "score": ""
-    },
-    {
-     "name": "Daxak Club",
-     "short": "Daxak",
-     "logo": "",
-     "page": "Daxak Club",
-     "score": ""
-    }
-   ],
-   "tour": "Winline Star Series/5",
-   "tourName": "WINLINE Star Series Season 5",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_tVIGsxoa0P_0002",
    "ts": 1798020000,
    "bo": null,
@@ -7806,14 +7749,14 @@
      "short": "CR",
      "logo": "",
      "page": "Cloud Rising",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Execration",
      "short": "XctN",
      "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
      "page": "Execration",
-     "score": "",
+     "score": "0",
      "od": 7408845
     }
    ],
@@ -7821,6 +7764,63 @@
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_OYZLxCvom4_0001",
+   "ts": 1798021500,
+   "bo": null,
+   "state": "live",
+   "teams": [
+    {
+     "name": "NS Club",
+     "short": "NS",
+     "logo": "",
+     "page": "NS Club",
+     "score": "0"
+    },
+    {
+     "name": "Daxak Club",
+     "short": "Daxak",
+     "logo": "",
+     "page": "Daxak Club",
+     "score": "0"
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6H_0001",
+   "ts": 1798021800,
+   "bo": null,
+   "state": "live",
+   "teams": [
+    {
+     "name": "Kalmychata",
+     "short": "Kalm",
+     "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
+     "page": "Kalmychata",
+     "score": "0",
+     "od": 9850944
+    },
+    {
+     "name": "Team Spirit Academy",
+     "short": "Spirit.A",
+     "logo": "",
+     "page": "Team Spirit Academy",
+     "score": "0"
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   },
