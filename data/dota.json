@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:15:54+00:00",
+ "updated": "2026-12-23T08:40:29+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7683,7 +7683,7 @@
   },
   {
    "id": "ID_tVIGsxoa0P_0001",
-   "ts": 1798009200,
+   "ts": 1798010100,
    "bo": null,
    "state": "live",
    "teams": [
@@ -7692,14 +7692,14 @@
      "short": "Db",
      "logo": "",
      "page": "Direborn Esports",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Execration",
      "short": "XctN",
      "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
      "page": "Execration",
-     "score": "",
+     "score": "0",
      "od": 7408845
     }
    ],
@@ -7714,7 +7714,7 @@
    "id": "ID_FiEX6qWyIJ_0001",
    "ts": 1798012800,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Spirit Academy",
