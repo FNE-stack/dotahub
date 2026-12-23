@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:40:19+00:00",
+ "updated": "2026-12-23T17:13:49+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8029,7 +8029,7 @@
    "id": "ID_FiEX6qWyIJ_0004",
    "ts": 1798045200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Zero Tenacity",
