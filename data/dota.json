@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:40:19+00:00",
+ "updated": "2026-12-23T19:12:42+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8029,14 +8029,14 @@
    "id": "ID_FiEX6qWyIJ_0004",
    "ts": 1798045200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Zero Tenacity",
      "short": "Z10",
      "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "1",
+     "score": "2",
      "od": 9600141
     },
     {
@@ -8051,15 +8051,15 @@
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_OYZLxCvom4_0005",
    "ts": 1798052400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Rostikfacekid Club",
@@ -8087,7 +8087,7 @@
    "id": "ID_OYZLxCvom4_0006",
    "ts": 1798052400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Cooman Club",
@@ -9390,6 +9390,34 @@
   {
    "id": "ID_FiEX6qWyIM_R02-M003",
    "ts": 1798444800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "NarodCast/CIS Battle/5",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIM_R02-M004",
+   "ts": 1798455600,
    "bo": null,
    "state": "upcoming",
    "teams": [
