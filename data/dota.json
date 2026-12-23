@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:40:29+00:00",
+ "updated": "2026-12-23T10:14:18+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -7699,7 +7699,7 @@
      "short": "XctN",
      "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
      "page": "Execration",
-     "score": "0",
+     "score": "1",
      "od": 7408845
     }
    ],
@@ -7721,14 +7721,14 @@
      "short": "Spirit.A",
      "logo": "",
      "page": "Team Spirit Academy",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Legends Gaming",
      "short": "Legends",
      "logo": "",
      "page": "Legends Gaming",
-     "score": ""
+     "score": "1"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -7742,7 +7742,7 @@
    "id": "ID_BqrmfNQy6H_0001",
    "ts": 1798020000,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Kalmychata",
@@ -7771,7 +7771,7 @@
    "id": "ID_OYZLxCvom4_0001",
    "ts": 1798020000,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "NS Club",
@@ -7799,7 +7799,7 @@
    "id": "ID_tVIGsxoa0P_0002",
    "ts": 1798020000,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Cloud Rising",
