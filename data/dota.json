@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:39:44+00:00",
+ "updated": "2026-12-24T14:14:42+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8200,7 +8200,7 @@
   },
   {
    "id": "ID_OYZLxCvom5_0001",
-   "ts": 1798117200,
+   "ts": 1798119000,
    "bo": null,
    "state": "live",
    "teams": [
@@ -8209,14 +8209,14 @@
      "short": "GPK",
      "logo": "",
      "page": "GPK Club",
-     "score": ""
+     "score": "1"
     },
     {
      "name": "Rostikfacekid Club",
      "short": "RFK",
      "logo": "",
      "page": "Rostikfacekid Club",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "Winline Star Series/5",
@@ -8228,7 +8228,7 @@
   },
   {
    "id": "ID_OYZLxCvom5_0002",
-   "ts": 1798117200,
+   "ts": 1798119000,
    "bo": null,
    "state": "live",
    "teams": [
@@ -8237,14 +8237,14 @@
      "short": "Koma",
      "logo": "",
      "page": "Koma Club",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Cooman Club",
      "short": "Cooman",
      "logo": "",
      "page": "Cooman Club",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "Winline Star Series/5",
@@ -8258,7 +8258,7 @@
    "id": "ID_FiEX6qWyIK_0002",
    "ts": 1798120800,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "MODUS",
