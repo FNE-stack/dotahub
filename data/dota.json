@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:40:07+00:00",
+ "updated": "2026-12-24T17:39:46+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8341,7 +8341,7 @@
   },
   {
    "id": "ID_BqrmfNQy6Z_R01-M003",
-   "ts": 1798129800,
+   "ts": 1798130400,
    "bo": null,
    "state": "live",
    "teams": [
@@ -8350,7 +8350,7 @@
      "short": "Frogs",
      "logo": "",
      "page": "Froglings",
-     "score": "",
+     "score": "0",
      "od": 10331884
     },
     {
@@ -8358,7 +8358,7 @@
      "short": "Kalm",
      "logo": "https://cdn.steamusercontent.com/ugc/14523818912257802998/398546457D88FDA3C9584EDA3587A5DD0FA1C53C/",
      "page": "Kalmychata",
-     "score": "",
+     "score": "0",
      "od": 9850944
     }
    ],
@@ -8373,7 +8373,7 @@
    "id": "ID_FiEX6qWyIK_0003",
    "ts": 1798131600,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Zero Tenacity",
