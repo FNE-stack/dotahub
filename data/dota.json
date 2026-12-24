@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:40:11+00:00",
+ "updated": "2026-12-24T00:49:07+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8087,14 +8087,14 @@
    "id": "ID_OYZLxCvom4_0005",
    "ts": 1798056300,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Rostikfacekid Club",
      "short": "RFK",
      "logo": "",
      "page": "Rostikfacekid Club",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Stray Club",
@@ -8107,9 +8107,9 @@
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_FiEX6qWyIK_0001",
@@ -9502,6 +9502,34 @@
   {
    "id": "ID_FiEX6qWyIM_R03-M001",
    "ts": 1798477200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "NarodCast/CIS Battle/5",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIM_R04-M002",
+   "ts": 1798542000,
    "bo": null,
    "state": "upcoming",
    "teams": [
