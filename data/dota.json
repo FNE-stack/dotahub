@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:19:16+00:00",
+ "updated": "2026-12-24T12:41:29+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8141,16 +8141,16 @@
   },
   {
    "id": "ID_BqrmfNQy6Z_R01-M001",
-   "ts": 1798106700,
+   "ts": 1798106400,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "RISE",
      "short": "RISE",
      "logo": "https://cdn.steamusercontent.com/ugc/17962831887479274263/36E9886B8A32CC0CF29B87C307FF7E6FA25D88A8/",
      "page": "RISE (team)",
-     "score": "1",
+     "score": "2",
      "od": 10348482
     },
     {
@@ -8164,9 +8164,9 @@
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_BqrmfNQy6Z_R01-M002",
@@ -8547,10 +8547,10 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "V",
+     "short": "V",
      "logo": "",
-     "page": "",
+     "page": "V (team)",
      "score": ""
     },
     {
@@ -8661,11 +8661,12 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "RISE",
+     "short": "RISE",
+     "logo": "https://cdn.steamusercontent.com/ugc/17962831887479274263/36E9886B8A32CC0CF29B87C307FF7E6FA25D88A8/",
+     "page": "RISE (team)",
+     "score": "",
+     "od": 10348482
     },
     {
      "name": "TBD",
