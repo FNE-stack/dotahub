@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:13:56+00:00",
+ "updated": "2026-12-24T13:39:44+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8179,7 +8179,7 @@
      "short": "LEGION",
      "logo": "https://cdn.steamusercontent.com/ugc/13029747532764537483/51432AE9B0B47F121AF64AE681E3C92ACC35831F/",
      "page": "LEGION (team)",
-     "score": "",
+     "score": "0",
      "od": 10291652
     },
     {
@@ -8187,7 +8187,7 @@
      "short": "YeS",
      "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "",
+     "score": "0",
      "od": 2576071
     }
    ],
