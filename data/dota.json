@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:41:29+00:00",
+ "updated": "2026-12-24T13:13:56+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8172,7 +8172,7 @@
    "id": "ID_BqrmfNQy6Z_R01-M002",
    "ts": 1798117200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "LEGION",
@@ -8202,7 +8202,7 @@
    "id": "ID_OYZLxCvom5_0001",
    "ts": 1798117200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "GPK Club",
@@ -8230,7 +8230,7 @@
    "id": "ID_OYZLxCvom5_0002",
    "ts": 1798117200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Koma Club",
