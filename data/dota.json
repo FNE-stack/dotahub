@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:14:12+00:00",
+ "updated": "2026-12-24T11:39:36+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8129,7 +8129,7 @@
      "short": "4Pirates",
      "logo": "",
      "page": "4Pirates",
-     "score": "0"
+     "score": "1"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -8141,7 +8141,7 @@
   },
   {
    "id": "ID_BqrmfNQy6Z_R01-M001",
-   "ts": 1798106400,
+   "ts": 1798106700,
    "bo": null,
    "state": "live",
    "teams": [
@@ -8150,7 +8150,7 @@
      "short": "RISE",
      "logo": "https://cdn.steamusercontent.com/ugc/17962831887479274263/36E9886B8A32CC0CF29B87C307FF7E6FA25D88A8/",
      "page": "RISE (team)",
-     "score": "",
+     "score": "1",
      "od": 10348482
     },
     {
@@ -8158,7 +8158,7 @@
      "short": "V",
      "logo": "",
      "page": "V (team)",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/Masters/4",
@@ -8170,7 +8170,7 @@
   },
   {
    "id": "ID_FiEX6qWyIK_0002",
-   "ts": 1798110000,
+   "ts": 1798113600,
    "bo": null,
    "state": "upcoming",
    "teams": [
@@ -8486,23 +8486,23 @@
    "win": null
   },
   {
-   "id": "ID_tVIGsxoa0Z_R01-M001",
+   "id": "ID_tVIGsxoa0Z_R01-M002",
    "ts": 1798171200,
    "bo": null,
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Yangon Galacticos",
+     "short": "YG",
      "logo": "",
-     "page": "",
+     "page": "Yangon Galacticos",
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Cloud Rising",
+     "short": "CR",
      "logo": "",
-     "page": "EPL/World Series/Southeast Asia/21",
+     "page": "Cloud Rising",
      "score": ""
     }
    ],
@@ -8514,23 +8514,23 @@
    "win": null
   },
   {
-   "id": "ID_tVIGsxoa0Z_R01-M002",
+   "id": "ID_tVIGsxoa0Z_R01-M001",
    "ts": 1798182000,
    "bo": null,
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Direborn Esports",
+     "short": "Db",
      "logo": "",
-     "page": "",
+     "page": "Direborn Esports",
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "RyVex Esports",
+     "short": "RyVex",
      "logo": "",
-     "page": "EPL/World Series/Southeast Asia/21",
+     "page": "RyVex Esports",
      "score": ""
     }
    ],
@@ -8611,10 +8611,10 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Resp Gaming",
+     "short": "Resp",
      "logo": "",
-     "page": "EPL/World Series/Southeast Asia/21",
+     "page": "Resp Gaming",
      "score": ""
     }
    ],
@@ -8782,11 +8782,12 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "EPL/World Series/Southeast Asia/21",
-     "score": ""
+     "name": "Execration",
+     "short": "XctN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
+     "page": "Execration",
+     "score": "",
+     "od": 7408845
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
