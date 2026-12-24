@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:40:06+00:00",
+ "updated": "2026-12-24T10:14:12+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8122,7 +8122,7 @@
      "short": "Spirit.A",
      "logo": "",
      "page": "Team Spirit Academy",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "4Pirates",
@@ -8143,7 +8143,7 @@
    "id": "ID_BqrmfNQy6Z_R01-M001",
    "ts": 1798106400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "RISE",
