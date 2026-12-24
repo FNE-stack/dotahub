@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:16:47+00:00",
+ "updated": "2026-12-24T18:40:14+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8285,35 +8285,35 @@
   },
   {
    "id": "ID_OYZLxCvom5_0003",
-   "ts": 1798128000,
+   "ts": 1798129200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "GPK Club",
      "short": "GPK",
      "logo": "",
      "page": "GPK Club",
-     "score": ""
+     "score": "2"
     },
     {
      "name": "Stray Club",
      "short": "Stray",
      "logo": "",
      "page": "Stray Club",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_OYZLxCvom5_0004",
-   "ts": 1798128000,
+   "ts": 1798129200,
    "bo": null,
    "state": "live",
    "teams": [
@@ -8322,14 +8322,14 @@
      "short": "Cooman",
      "logo": "",
      "page": "Cooman Club",
-     "score": ""
+     "score": "1"
     },
     {
      "name": "NS Club",
      "short": "NS",
      "logo": "",
      "page": "NS Club",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "Winline Star Series/5",
