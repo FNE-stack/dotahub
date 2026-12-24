@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:13:56+00:00",
+ "updated": "2026-12-24T21:13:36+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8315,7 +8315,7 @@
    "id": "ID_OYZLxCvom5_0004",
    "ts": 1798129200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Cooman Club",
@@ -8329,15 +8329,15 @@
      "short": "NS",
      "logo": "",
      "page": "NS Club",
-     "score": "1"
+     "score": "2"
     }
    ],
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_BqrmfNQy6Z_R01-M003",
@@ -8402,14 +8402,14 @@
    "id": "ID_BqrmfNQy6Z_R01-M004",
    "ts": 1798138800,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Natus Vincere",
      "short": "NAVI",
      "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
      "page": "Natus Vincere",
-     "score": "1",
+     "score": "2",
      "od": 36
     },
     {
@@ -8424,9 +8424,9 @@
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_OYZLxCvom5_0005",
@@ -8541,35 +8541,6 @@
    "win": null
   },
   {
-   "id": "ID_BqrmfNQy6Z_R01-M005",
-   "ts": 1798192800,
-   "bo": null,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "V",
-     "short": "V",
-     "logo": "",
-     "page": "V (team)",
-     "score": ""
-    },
-    {
-     "name": "Yellow Submarine",
-     "short": "YeS",
-     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
-     "page": "Yellow Submarine",
-     "score": "",
-     "od": 2576071
-    }
-   ],
-   "tour": "EPL/Masters/4",
-   "tourName": "EPL Masters IV",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_tVIGsxoa0Z_R01-M003",
    "ts": 1798192800,
    "bo": null,
@@ -8594,6 +8565,36 @@
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6Z_R02-M001",
+   "ts": 1798192800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "RISE",
+     "short": "RISE",
+     "logo": "https://cdn.steamusercontent.com/ugc/17962831887479274263/36E9886B8A32CC0CF29B87C307FF7E6FA25D88A8/",
+     "page": "RISE (team)",
+     "score": "",
+     "od": 10348482
+    },
+    {
+     "name": "LEGION",
+     "short": "LEGION",
+     "logo": "https://cdn.steamusercontent.com/ugc/13029747532764537483/51432AE9B0B47F121AF64AE681E3C92ACC35831F/",
+     "page": "LEGION (team)",
+     "score": "",
+     "od": 10291652
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   },
@@ -8628,55 +8629,25 @@
    "win": null
   },
   {
-   "id": "ID_BqrmfNQy6Z_R01-M006",
+   "id": "ID_BqrmfNQy6Z_R01-M005",
    "ts": 1798203600,
    "bo": null,
    "state": "upcoming",
    "teams": [
     {
-     "name": "Froglings",
-     "short": "Frogs",
+     "name": "V",
+     "short": "V",
      "logo": "",
-     "page": "Froglings",
-     "score": "",
-     "od": 10331884
-    },
-    {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "EPL/Masters/4",
+     "page": "V (team)",
      "score": ""
-    }
-   ],
-   "tour": "EPL/Masters/4",
-   "tourName": "EPL Masters IV",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
-   "tier": 3,
-   "win": null
-  },
-  {
-   "id": "ID_BqrmfNQy6Z_R02-M001",
-   "ts": 1798214400,
-   "bo": null,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "RISE",
-     "short": "RISE",
-     "logo": "https://cdn.steamusercontent.com/ugc/17962831887479274263/36E9886B8A32CC0CF29B87C307FF7E6FA25D88A8/",
-     "page": "RISE (team)",
-     "score": "",
-     "od": 10348482
     },
     {
-     "name": "LEGION",
-     "short": "LEGION",
-     "logo": "https://cdn.steamusercontent.com/ugc/13029747532764537483/51432AE9B0B47F121AF64AE681E3C92ACC35831F/",
-     "page": "LEGION (team)",
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
      "score": "",
-     "od": 10291652
+     "od": 2576071
     }
    ],
    "tour": "EPL/Masters/4",
@@ -8716,6 +8687,36 @@
    "win": null
   },
   {
+   "id": "ID_BqrmfNQy6Z_R02-M002",
+   "ts": 1798214400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Kalmychata",
+     "short": "Kalm",
+     "logo": "",
+     "page": "Kalmychata",
+     "score": "",
+     "od": 10370704
+    },
+    {
+     "name": "Natus Vincere",
+     "short": "NAVI",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
+     "page": "Natus Vincere",
+     "score": "",
+     "od": 36
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_FiEX6qWyIL_0004",
    "ts": 1798218000,
    "bo": null,
@@ -8745,25 +8746,26 @@
    "win": null
   },
   {
-   "id": "ID_BqrmfNQy6Z_R02-M002",
+   "id": "ID_BqrmfNQy6Z_R01-M006",
    "ts": 1798225200,
    "bo": null,
    "state": "upcoming",
    "teams": [
     {
-     "name": "Kalmychata",
-     "short": "Kalm",
+     "name": "Froglings",
+     "short": "Frogs",
      "logo": "",
-     "page": "Kalmychata",
+     "page": "Froglings",
      "score": "",
-     "od": 10370704
+     "od": 10331884
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "EPL/Masters/4",
-     "score": ""
+     "name": "CyberHero",
+     "short": "CHero",
+     "logo": "https://cdn.steamusercontent.com/ugc/18114301683389536391/1CA12BFC1A574B2D837004CEC0D149B2F4005622/",
+     "page": "CyberHero",
+     "score": "",
+     "od": 10282069
     }
    ],
    "tour": "EPL/Masters/4",
