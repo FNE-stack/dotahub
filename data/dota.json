@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:39:56+00:00",
+ "updated": "2026-12-25T22:40:23+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8844,14 +8844,14 @@
    "id": "ID_fSnyMZ6qlq_R01-M003",
    "ts": 1798226700,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Stariy Bog Club",
      "short": "SBog",
      "logo": "",
      "page": "Stariy Bog Club",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Rostikfacekid Club",
@@ -8864,9 +8864,9 @@
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_FiEX6qWyIL_0004",
@@ -9186,6 +9186,35 @@
    "win": null
   },
   {
+   "id": "ID_fSnyMZ6qlq_R03-M001",
+   "ts": 1798290000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Daxak Club",
+     "short": "Daxak",
+     "logo": "",
+     "page": "Daxak Club",
+     "score": ""
+    },
+    {
+     "name": "GPK Club",
+     "short": "GPK",
+     "logo": "https://cdn.steamusercontent.com/ugc/18128088161649192634/222C74EA421A3A51742D18052B50613827032487/",
+     "page": "GPK Club",
+     "score": "",
+     "od": 10241728
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_FiEX6qWyIM_R01-M003",
    "ts": 1798293600,
    "bo": null,
@@ -9241,6 +9270,34 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_fSnyMZ6qlq_R02-M001",
+   "ts": 1798300800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Stariy Bog Club",
+     "short": "SBog",
+     "logo": "",
+     "page": "Stariy Bog Club",
+     "score": ""
+    },
+    {
+     "name": "NS Club",
+     "short": "NS",
+     "logo": "",
+     "page": "NS Club",
+     "score": ""
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
@@ -9386,6 +9443,34 @@
    "win": null
   },
   {
+   "id": "ID_fSnyMZ6qlq_R03-M002",
+   "ts": 1798365600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Winline Star Series/5",
+     "score": ""
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_FiEX6qWyIM_R01-M006",
    "ts": 1798369200,
    "bo": null,
@@ -9438,6 +9523,34 @@
    "tourName": "EPL Masters IV",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_fSnyMZ6qlq_R04-M001",
+   "ts": 1798376400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Winline Star Series/5",
+     "score": ""
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
