@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:41:13+00:00",
+ "updated": "2026-12-25T11:12:48+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8488,14 +8488,14 @@
    "id": "ID_tVIGsxoa0Z_R01-M001",
    "ts": 1798185900,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Direborn Esports",
      "short": "Db",
      "logo": "",
      "page": "Direborn Esports",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "RyVex Esports",
@@ -8508,9 +8508,9 @@
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_FiEX6qWyIL_0001",
@@ -8574,14 +8574,14 @@
    "id": "ID_FiEX6qWyIL_0002",
    "ts": 1798196400,
    "bo": null,
-   "state": "upcoming",
+   "state": "done",
    "teams": [
     {
      "name": "Yellow Submarine",
      "short": "YeS",
      "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "",
+     "score": "W",
      "od": 2576071
     },
     {
@@ -8589,14 +8589,14 @@
      "short": "LVLUP",
      "logo": "https://cdn.steamusercontent.com/ugc/11124972020884745329/AB3238A17EE9950F7532A26B1EAAFCF2086FB37A/",
      "page": "Level UP",
-     "score": "",
+     "score": "FF",
      "od": 9256405
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
    "win": null
   },
@@ -8607,10 +8607,10 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "RyVex Esports",
+     "short": "RyVex",
      "logo": "",
-     "page": "",
+     "page": "RyVex Esports",
      "score": ""
     },
     {
@@ -8840,10 +8840,10 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Direborn Esports",
+     "short": "Db",
      "logo": "",
-     "page": "",
+     "page": "Direborn Esports",
      "score": ""
     },
     {
