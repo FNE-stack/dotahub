@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:18:28+00:00",
+ "updated": "2026-12-25T13:14:08+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8611,7 +8611,7 @@
      "short": "RyVex",
      "logo": "",
      "page": "RyVex Esports",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "Resp Gaming",
@@ -8632,7 +8632,7 @@
    "id": "ID_BqrmfNQy6Z_R01-M005",
    "ts": 1798203600,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "V",
