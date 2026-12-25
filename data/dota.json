@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:16:31+00:00",
+ "updated": "2026-12-25T18:40:11+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8742,7 +8742,7 @@
      "short": "4Pirates",
      "logo": "",
      "page": "4Pirates",
-     "score": "0"
+     "score": "1"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -8784,7 +8784,7 @@
   },
   {
    "id": "ID_fSnyMZ6qlq_R01-M004",
-   "ts": 1798214400,
+   "ts": 1798215600,
    "bo": null,
    "state": "live",
    "teams": [
@@ -8793,49 +8793,20 @@
      "short": "NS",
      "logo": "",
      "page": "NS Club",
-     "score": ""
+     "score": "1"
     },
     {
      "name": "Rostik999 Club",
      "short": "Rostik",
      "logo": "",
      "page": "Rostik999 Club",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
-   "tier": 3,
-   "win": null
-  },
-  {
-   "id": "ID_FiEX6qWyIL_0004",
-   "ts": 1798218000,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "Zero Tenacity",
-     "short": "Z10",
-     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
-     "page": "Zero Tenacity",
-     "score": "0",
-     "od": 9600141
-    },
-    {
-     "name": "Monaspa",
-     "short": "Mnsp",
-     "logo": "",
-     "page": "Monaspa",
-     "score": "0"
-    }
-   ],
-   "tour": "NarodCast/CIS Battle/5",
-   "tourName": "CIS Battle 5",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
    "tier": 3,
    "win": null
   },
@@ -8894,6 +8865,35 @@
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_FiEX6qWyIL_0004",
+   "ts": 1798227000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
+     "page": "Zero Tenacity",
+     "score": "",
+     "od": 9600141
+    },
+    {
+     "name": "Monaspa",
+     "short": "Mnsp",
+     "logo": "",
+     "page": "Monaspa",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
    "tier": 3,
    "win": null
   },
