@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:39:42+00:00",
+ "updated": "2026-12-25T14:14:23+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -4704,9 +4704,10 @@
     {
      "name": "gpk Team",
      "short": "gpk",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18128088161649192634/222C74EA421A3A51742D18052B50613827032487/",
      "page": "Gpk Team (1win Streamers League)",
-     "score": "2"
+     "score": "2",
+     "od": 10241728
     },
     {
      "name": "Gorgc Team",
@@ -5348,9 +5349,10 @@
     {
      "name": "gpk Team",
      "short": "gpk",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18128088161649192634/222C74EA421A3A51742D18052B50613827032487/",
      "page": "Gpk Team (1win Streamers League)",
-     "score": "2"
+     "score": "2",
+     "od": 10241728
     }
    ],
    "tour": "1win Streamers League/4",
@@ -6690,9 +6692,10 @@
     {
      "name": "gpk Team",
      "short": "gpk",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18128088161649192634/222C74EA421A3A51742D18052B50613827032487/",
      "page": "Gpk Team (1win Streamers League)",
-     "score": "2"
+     "score": "2",
+     "od": 10241728
     },
     {
      "name": "Avice Team",
@@ -7155,9 +7158,10 @@
     {
      "name": "gpk Team",
      "short": "gpk",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18128088161649192634/222C74EA421A3A51742D18052B50613827032487/",
      "page": "Gpk Team (1win Streamers League)",
-     "score": "2"
+     "score": "2",
+     "od": 10241728
     }
    ],
    "tour": "1win Streamers League/4",
@@ -7605,9 +7609,10 @@
     {
      "name": "gpk Team",
      "short": "gpk",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18128088161649192634/222C74EA421A3A51742D18052B50613827032487/",
      "page": "Gpk Team (1win Streamers League)",
-     "score": "0"
+     "score": "0",
+     "od": 10241728
     },
     {
      "name": "Stray Team",
@@ -7892,9 +7897,10 @@
     {
      "name": "GPK Club",
      "short": "GPK",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18128088161649192634/222C74EA421A3A51742D18052B50613827032487/",
      "page": "GPK Club",
-     "score": "2"
+     "score": "2",
+     "od": 10241728
     },
     {
      "name": "Recrent Club",
@@ -7978,9 +7984,10 @@
     {
      "name": "GPK Club",
      "short": "GPK",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18128088161649192634/222C74EA421A3A51742D18052B50613827032487/",
      "page": "GPK Club",
-     "score": "1"
+     "score": "1",
+     "od": 10241728
     },
     {
      "name": "Stariy Bog Club",
@@ -8207,9 +8214,10 @@
     {
      "name": "GPK Club",
      "short": "GPK",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18128088161649192634/222C74EA421A3A51742D18052B50613827032487/",
      "page": "GPK Club",
-     "score": "2"
+     "score": "2",
+     "od": 10241728
     },
     {
      "name": "Rostikfacekid Club",
@@ -8292,9 +8300,10 @@
     {
      "name": "GPK Club",
      "short": "GPK",
-     "logo": "",
+     "logo": "https://cdn.steamusercontent.com/ugc/18128088161649192634/222C74EA421A3A51742D18052B50613827032487/",
      "page": "GPK Club",
-     "score": "2"
+     "score": "2",
+     "od": 10241728
     },
     {
      "name": "Stray Club",
@@ -8646,7 +8655,7 @@
      "short": "YeS",
      "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "0",
+     "score": "1",
      "od": 2576071
     }
    ],
