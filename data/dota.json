@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:14:23+00:00",
+ "updated": "2026-12-25T15:12:52+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8495,7 +8495,7 @@
   },
   {
    "id": "ID_tVIGsxoa0Z_R01-M001",
-   "ts": 1798185900,
+   "ts": 1798185600,
    "bo": null,
    "state": "done",
    "teams": [
@@ -8551,7 +8551,7 @@
   },
   {
    "id": "ID_BqrmfNQy6Z_R02-M001",
-   "ts": 1798193100,
+   "ts": 1798192800,
    "bo": null,
    "state": "done",
    "teams": [
@@ -8611,16 +8611,16 @@
   },
   {
    "id": "ID_tVIGsxoa0Z_R01-M003",
-   "ts": 1798198500,
+   "ts": 1798198200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "RyVex Esports",
      "short": "RyVex",
      "logo": "",
      "page": "RyVex Esports",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Resp Gaming",
@@ -8633,15 +8633,15 @@
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_BqrmfNQy6Z_R01-M005",
-   "ts": 1798203900,
+   "ts": 1798203600,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "V",
@@ -8655,16 +8655,16 @@
      "short": "YeS",
      "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "1",
+     "score": "2",
      "od": 2576071
     }
    ],
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_FiEX6qWyIL_0003",
@@ -8785,25 +8785,24 @@
    "win": null
   },
   {
-   "id": "ID_tVIGsxoa0Z_R01-M004",
+   "id": "ID_tVIGsxoa0Z_R03-M001",
    "ts": 1798257600,
    "bo": null,
    "state": "upcoming",
    "teams": [
     {
-     "name": "Cloud Rising",
-     "short": "CR",
+     "name": "Direborn Esports",
+     "short": "Db",
      "logo": "",
-     "page": "Cloud Rising",
+     "page": "Direborn Esports",
      "score": ""
     },
     {
-     "name": "Execration",
-     "short": "XctN",
-     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
-     "page": "Execration",
-     "score": "",
-     "od": 7408845
+     "name": "Yangon Galacticos",
+     "short": "YG",
+     "logo": "",
+     "page": "Yangon Galacticos",
+     "score": ""
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
@@ -8843,24 +8842,25 @@
    "win": null
   },
   {
-   "id": "ID_tVIGsxoa0Z_R03-M001",
+   "id": "ID_tVIGsxoa0Z_R01-M004",
    "ts": 1798268400,
    "bo": null,
    "state": "upcoming",
    "teams": [
     {
-     "name": "Direborn Esports",
-     "short": "Db",
+     "name": "Cloud Rising",
+     "short": "CR",
      "logo": "",
-     "page": "Direborn Esports",
+     "page": "Cloud Rising",
      "score": ""
     },
     {
-     "name": "Yangon Galacticos",
-     "short": "YG",
-     "logo": "",
-     "page": "Yangon Galacticos",
-     "score": ""
+     "name": "Execration",
+     "short": "XctN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
+     "page": "Execration",
+     "score": "",
+     "od": 7408845
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
@@ -8964,10 +8964,10 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "RyVex Esports",
+     "short": "RyVex",
      "logo": "",
-     "page": "",
+     "page": "RyVex Esports",
      "score": ""
     },
     {
@@ -9055,11 +9055,12 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "EPL/Masters/4",
-     "score": ""
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
+     "score": "",
+     "od": 2576071
     }
    ],
    "tour": "EPL/Masters/4",
