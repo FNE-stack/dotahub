@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:14:08+00:00",
+ "updated": "2026-12-25T13:39:42+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8544,7 +8544,7 @@
    "id": "ID_BqrmfNQy6Z_R02-M001",
    "ts": 1798193100,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "RISE",
@@ -8559,16 +8559,16 @@
      "short": "LEGION",
      "logo": "https://cdn.steamusercontent.com/ugc/13029747532764537483/51432AE9B0B47F121AF64AE681E3C92ACC35831F/",
      "page": "LEGION (team)",
-     "score": "1",
+     "score": "2",
      "od": 10291652
     }
    ],
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_FiEX6qWyIL_0002",
@@ -8618,7 +8618,7 @@
      "short": "Resp",
      "logo": "",
      "page": "Resp Gaming",
-     "score": "0"
+     "score": "1"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
@@ -8630,7 +8630,7 @@
   },
   {
    "id": "ID_BqrmfNQy6Z_R01-M005",
-   "ts": 1798203600,
+   "ts": 1798203900,
    "bo": null,
    "state": "live",
    "teams": [
@@ -8639,14 +8639,14 @@
      "short": "V",
      "logo": "",
      "page": "V (team)",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Yellow Submarine",
      "short": "YeS",
      "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "",
+     "score": "0",
      "od": 2576071
     }
    ],
@@ -8926,11 +8926,12 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "LEGION",
+     "short": "LEGION",
+     "logo": "https://cdn.steamusercontent.com/ugc/13029747532764537483/51432AE9B0B47F121AF64AE681E3C92ACC35831F/",
+     "page": "LEGION (team)",
+     "score": "",
+     "od": 10291652
     },
     {
      "name": "TBD",
@@ -9094,11 +9095,12 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "RISE",
+     "short": "RISE",
+     "logo": "https://cdn.steamusercontent.com/ugc/17962831887479274263/36E9886B8A32CC0CF29B87C307FF7E6FA25D88A8/",
+     "page": "RISE (team)",
+     "score": "",
+     "od": 10348482
     },
     {
      "name": "TBD",
