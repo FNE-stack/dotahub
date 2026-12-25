@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:14:59+00:00",
+ "updated": "2026-12-25T17:13:33+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8771,7 +8771,7 @@
      "short": "NAVI",
      "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
      "page": "Natus Vincere",
-     "score": "0",
+     "score": "1",
      "od": 36
     }
    ],
@@ -8814,7 +8814,7 @@
    "id": "ID_FiEX6qWyIL_0004",
    "ts": 1798218000,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Zero Tenacity",
