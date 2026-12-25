@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:40:23+00:00",
+ "updated": "2026-12-25T23:12:27+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8814,14 +8814,14 @@
    "id": "ID_BqrmfNQy6Z_R01-M006",
    "ts": 1798225200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Froglings",
      "short": "Frogs",
      "logo": "",
      "page": "Froglings",
-     "score": "1",
+     "score": "2",
      "od": 10331884
     },
     {
@@ -8836,9 +8836,9 @@
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_fSnyMZ6qlq_R01-M003",
@@ -9084,11 +9084,12 @@
      "od": 10348482
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Froglings",
+     "short": "Frogs",
      "logo": "",
-     "page": "EPL/Masters/4",
-     "score": ""
+     "page": "Froglings",
+     "score": "",
+     "od": 10331884
     }
    ],
    "tour": "EPL/Masters/4",
