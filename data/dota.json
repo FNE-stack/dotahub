@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:40:15+00:00",
+ "updated": "2026-12-25T18:16:31+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8756,7 +8756,7 @@
    "id": "ID_BqrmfNQy6Z_R02-M002",
    "ts": 1798214400,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Kalmychata",
@@ -8771,16 +8771,16 @@
      "short": "NAVI",
      "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
      "page": "Natus Vincere",
-     "score": "1",
+     "score": "2",
      "od": 36
     }
    ],
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_fSnyMZ6qlq_R01-M004",
@@ -9056,11 +9056,12 @@
      "od": 10291652
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "EPL/Masters/4",
-     "score": ""
+     "name": "Natus Vincere",
+     "short": "NAVI",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
+     "page": "Natus Vincere",
+     "score": "",
+     "od": 36
     }
    ],
    "tour": "EPL/Masters/4",
@@ -9162,11 +9163,12 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Kalmychata",
+     "short": "Kalm",
      "logo": "",
-     "page": "",
-     "score": ""
+     "page": "Kalmychata",
+     "score": "",
+     "od": 10370704
     },
     {
      "name": "Yellow Submarine",
