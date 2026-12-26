@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:39:37+00:00",
+ "updated": "2026-12-26T14:12:32+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8985,7 +8985,7 @@
   },
   {
    "id": "ID_FiEX6qWyIM_R01-M001",
-   "ts": 1798272300,
+   "ts": 1798272000,
    "bo": null,
    "state": "done",
    "teams": [
@@ -9045,14 +9045,14 @@
    "id": "ID_BqrmfNQy6Z_R02-M004",
    "ts": 1798279200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "RISE",
      "short": "RISE",
      "logo": "https://cdn.steamusercontent.com/ugc/17962831887479274263/36E9886B8A32CC0CF29B87C307FF7E6FA25D88A8/",
      "page": "RISE (team)",
-     "score": "1",
+     "score": "2",
      "od": 10348482
     },
     {
@@ -9067,9 +9067,9 @@
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_tVIGsxoa0Z_R02-M001",
@@ -9119,7 +9119,7 @@
      "short": "TR",
      "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
      "page": "Team Resilience",
-     "score": "0",
+     "score": "1",
      "od": 5017210
     }
    ],
@@ -9134,14 +9134,14 @@
    "id": "ID_FiEX6qWyIM_R01-M002",
    "ts": 1798286100,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Yellow Submarine",
      "short": "YeS",
      "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "1",
+     "score": "2",
      "od": 2576071
     },
     {
@@ -9155,9 +9155,9 @@
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_fSnyMZ6qlq_R03-M001",
@@ -9170,14 +9170,14 @@
      "short": "Daxak",
      "logo": "",
      "page": "Daxak Club",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "GPK Club",
      "short": "GPK",
      "logo": "https://cdn.steamusercontent.com/ugc/18128088161649192634/222C74EA421A3A51742D18052B50613827032487/",
      "page": "GPK Club",
-     "score": "",
+     "score": "0",
      "od": 10241728
     }
    ],
@@ -9190,7 +9190,7 @@
   },
   {
    "id": "ID_BqrmfNQy6Z_R04-M001",
-   "ts": 1798291800,
+   "ts": 1798293300,
    "bo": null,
    "state": "live",
    "teams": [
@@ -9199,7 +9199,7 @@
      "short": "LEGION",
      "logo": "https://cdn.steamusercontent.com/ugc/13029747532764537483/51432AE9B0B47F121AF64AE681E3C92ACC35831F/",
      "page": "LEGION (team)",
-     "score": "",
+     "score": "0",
      "od": 10291652
     },
     {
@@ -9207,7 +9207,7 @@
      "short": "NAVI",
      "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
      "page": "Natus Vincere",
-     "score": "",
+     "score": "0",
      "od": 36
     }
    ],
@@ -9220,7 +9220,7 @@
   },
   {
    "id": "ID_FiEX6qWyIM_R01-M003",
-   "ts": 1798293600,
+   "ts": 1798294500,
    "bo": null,
    "state": "upcoming",
    "teams": [
@@ -9288,14 +9288,14 @@
      "short": "SBog",
      "logo": "",
      "page": "Stariy Bog Club",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "NS Club",
      "short": "NS",
      "logo": "",
      "page": "NS Club",
-     "score": ""
+     "score": "1"
     }
    ],
    "tour": "Winline Star Series/5",
@@ -9376,10 +9376,10 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "4Pirates",
+     "short": "4Pirates",
      "logo": "",
-     "page": "NarodCast/CIS Battle/5",
+     "page": "4Pirates",
      "score": ""
     }
    ],
@@ -9517,11 +9517,12 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "EPL/Masters/4",
-     "score": ""
+     "name": "RISE",
+     "short": "RISE",
+     "logo": "https://cdn.steamusercontent.com/ugc/17962831887479274263/36E9886B8A32CC0CF29B87C307FF7E6FA25D88A8/",
+     "page": "RISE (team)",
+     "score": "",
+     "od": 10348482
     }
    ],
    "tour": "EPL/Masters/4",
@@ -9573,11 +9574,12 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "NarodCast/CIS Battle/5",
-     "score": ""
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
+     "score": "",
+     "od": 2576071
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
