@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:12:28+00:00",
+ "updated": "2026-12-26T13:39:37+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -9160,36 +9160,6 @@
    "win": null
   },
   {
-   "id": "ID_BqrmfNQy6Z_R04-M001",
-   "ts": 1798290000,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "LEGION",
-     "short": "LEGION",
-     "logo": "https://cdn.steamusercontent.com/ugc/13029747532764537483/51432AE9B0B47F121AF64AE681E3C92ACC35831F/",
-     "page": "LEGION (team)",
-     "score": "",
-     "od": 10291652
-    },
-    {
-     "name": "Natus Vincere",
-     "short": "NAVI",
-     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
-     "page": "Natus Vincere",
-     "score": "",
-     "od": 36
-    }
-   ],
-   "tour": "EPL/Masters/4",
-   "tourName": "EPL Masters IV",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_fSnyMZ6qlq_R03-M001",
    "ts": 1798290000,
    "bo": null,
@@ -9215,6 +9185,36 @@
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_BqrmfNQy6Z_R04-M001",
+   "ts": 1798291800,
+   "bo": null,
+   "state": "live",
+   "teams": [
+    {
+     "name": "LEGION",
+     "short": "LEGION",
+     "logo": "https://cdn.steamusercontent.com/ugc/13029747532764537483/51432AE9B0B47F121AF64AE681E3C92ACC35831F/",
+     "page": "LEGION (team)",
+     "score": "",
+     "od": 10291652
+    },
+    {
+     "name": "Natus Vincere",
+     "short": "NAVI",
+     "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
+     "page": "Natus Vincere",
+     "score": "",
+     "od": 36
+    }
+   ],
+   "tour": "EPL/Masters/4",
+   "tourName": "EPL Masters IV",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
    "tier": 3,
    "win": null
   },
