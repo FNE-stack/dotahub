@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:13:30+00:00",
+ "updated": "2026-12-26T05:39:38+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8899,7 +8899,7 @@
   },
   {
    "id": "ID_tVIGsxoa0Z_R03-M001",
-   "ts": 1798257600,
+   "ts": 1798258500,
    "bo": null,
    "state": "live",
    "teams": [
@@ -8908,14 +8908,14 @@
      "short": "Db",
      "logo": "",
      "page": "Direborn Esports",
-     "score": ""
+     "score": "1"
     },
     {
      "name": "Yangon Galacticos",
      "short": "YG",
      "logo": "",
      "page": "Yangon Galacticos",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
@@ -8936,14 +8936,14 @@
      "short": "CR",
      "logo": "",
      "page": "Cloud Rising",
-     "score": ""
+     "score": "0"
     },
     {
      "name": "Team Resilience",
      "short": "TR",
      "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
      "page": "Team Resilience",
-     "score": "",
+     "score": "0",
      "od": 5017210
     }
    ],
