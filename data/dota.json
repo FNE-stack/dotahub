@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:21:34+00:00",
+ "updated": "2026-12-26T06:43:16+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8901,14 +8901,14 @@
    "id": "ID_tVIGsxoa0Z_R03-M001",
    "ts": 1798258500,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Direborn Esports",
      "short": "Db",
      "logo": "",
      "page": "Direborn Esports",
-     "score": "1"
+     "score": "2"
     },
     {
      "name": "Yangon Galacticos",
@@ -8921,9 +8921,9 @@
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_aX67uG1Y8r_R03-M001",
@@ -9338,10 +9338,10 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Yangon Galacticos",
+     "short": "YG",
      "logo": "",
-     "page": "",
+     "page": "Yangon Galacticos",
      "score": ""
     },
     {
@@ -9394,10 +9394,10 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Direborn Esports",
+     "short": "Db",
      "logo": "",
-     "page": "",
+     "page": "Direborn Esports",
      "score": ""
     },
     {
