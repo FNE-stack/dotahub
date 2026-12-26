@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:13:53+00:00",
+ "updated": "2026-12-26T07:40:08+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8958,28 +8958,28 @@
    "id": "ID_tVIGsxoa0Z_R01-M004",
    "ts": 1798268400,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Cloud Rising",
      "short": "CR",
      "logo": "",
      "page": "Cloud Rising",
-     "score": ""
+     "score": "FF"
     },
     {
      "name": "Execration",
      "short": "XctN",
      "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
      "page": "Execration",
-     "score": "",
+     "score": "W",
      "od": 7408845
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
    "tourName": "EPL World SEA S21",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "stream": "",
    "tier": 3,
    "win": null
   },
@@ -9055,11 +9055,12 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "EPL/World Series/Southeast Asia/21",
-     "score": ""
+     "name": "Execration",
+     "short": "XctN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
+     "page": "Execration",
+     "score": "",
+     "od": 7408845
     }
    ],
    "tour": "EPL/World Series/Southeast Asia/21",
