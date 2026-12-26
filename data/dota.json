@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:11:48+00:00",
+ "updated": "2026-12-26T12:17:14+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -9082,7 +9082,7 @@
      "short": "RyVex",
      "logo": "",
      "page": "RyVex Esports",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "Execration",
@@ -9104,7 +9104,7 @@
    "id": "ID_aX67uG1Y8r_R04-M002",
    "ts": 1798284600,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Team Tidebound",
@@ -9134,7 +9134,7 @@
    "id": "ID_FiEX6qWyIM_R01-M002",
    "ts": 1798286400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Yellow Submarine",
