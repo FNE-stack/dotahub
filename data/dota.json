@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:39:49+00:00",
+ "updated": "2026-12-26T11:11:48+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -9015,14 +9015,14 @@
    "id": "ID_aX67uG1Y8r_R04-M001",
    "ts": 1798274700,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Xtreme Gaming",
      "short": "XG",
      "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
      "page": "Xtreme Gaming",
-     "score": "1",
+     "score": "2",
      "od": 8261500
     },
     {
@@ -9037,38 +9037,9 @@
    "tour": "ESL/Challenger China/4",
    "tourName": "ESL Challenger CN S4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/douyu/DOTA2%E8%B5%9B%E4%BA%8B%E7%9B%B4%E6%92%AD",
+   "stream": "",
    "tier": 2,
-   "win": null
-  },
-  {
-   "id": "ID_tVIGsxoa0Z_R02-M001",
-   "ts": 1798279200,
-   "bo": null,
-   "state": "live",
-   "teams": [
-    {
-     "name": "RyVex Esports",
-     "short": "RyVex",
-     "logo": "",
-     "page": "RyVex Esports",
-     "score": ""
-    },
-    {
-     "name": "Execration",
-     "short": "XctN",
-     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
-     "page": "Execration",
-     "score": "",
-     "od": 7408845
-    }
-   ],
-   "tour": "EPL/World Series/Southeast Asia/21",
-   "tourName": "EPL World SEA S21",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
-   "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_BqrmfNQy6Z_R02-M004",
@@ -9101,17 +9072,47 @@
    "win": null
   },
   {
+   "id": "ID_tVIGsxoa0Z_R02-M001",
+   "ts": 1798279500,
+   "bo": null,
+   "state": "live",
+   "teams": [
+    {
+     "name": "RyVex Esports",
+     "short": "RyVex",
+     "logo": "",
+     "page": "RyVex Esports",
+     "score": "0"
+    },
+    {
+     "name": "Execration",
+     "short": "XctN",
+     "logo": "https://cdn.steamusercontent.com/ugc/1479947126466883706/805E24B193B5C67C2B505C8808AD7E56DA302273/",
+     "page": "Execration",
+     "score": "0",
+     "od": 7408845
+    }
+   ],
+   "tour": "EPL/World Series/Southeast Asia/21",
+   "tourName": "EPL World SEA S21",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN1",
+   "tier": 3,
+   "win": null
+  },
+  {
    "id": "ID_aX67uG1Y8r_R04-M002",
-   "ts": 1798282800,
+   "ts": 1798284600,
    "bo": null,
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "Team Tidebound",
+     "short": "Tidebd",
+     "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
+     "page": "Team Tidebound",
+     "score": "",
+     "od": 9640842
     },
     {
      "name": "Team Resilience",
@@ -9131,7 +9132,7 @@
   },
   {
    "id": "ID_FiEX6qWyIM_R01-M002",
-   "ts": 1798282800,
+   "ts": 1798286400,
    "bo": null,
    "state": "upcoming",
    "teams": [
@@ -9424,11 +9425,12 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "Xtreme Gaming",
+     "short": "XG",
+     "logo": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
+     "page": "Xtreme Gaming",
+     "score": "",
+     "od": 8261500
     },
     {
      "name": "TBD",
