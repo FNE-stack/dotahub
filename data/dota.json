@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:12:39+00:00",
+ "updated": "2026-12-26T10:39:49+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8985,7 +8985,7 @@
   },
   {
    "id": "ID_FiEX6qWyIM_R01-M001",
-   "ts": 1798272000,
+   "ts": 1798272300,
    "bo": null,
    "state": "live",
    "teams": [
@@ -8994,14 +8994,14 @@
      "short": "Legends",
      "logo": "",
      "page": "Legends Gaming",
-     "score": ""
+     "score": "1"
     },
     {
      "name": "Monaspa",
      "short": "Mnsp",
      "logo": "",
      "page": "Monaspa",
-     "score": ""
+     "score": "1"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -9081,7 +9081,7 @@
      "short": "RISE",
      "logo": "https://cdn.steamusercontent.com/ugc/17962831887479274263/36E9886B8A32CC0CF29B87C307FF7E6FA25D88A8/",
      "page": "RISE (team)",
-     "score": "",
+     "score": "0",
      "od": 10348482
     },
     {
@@ -9089,7 +9089,7 @@
      "short": "Frogs",
      "logo": "",
      "page": "Froglings",
-     "score": "",
+     "score": "0",
      "od": 10331884
     }
    ],
