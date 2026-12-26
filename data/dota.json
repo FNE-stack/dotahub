@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:11:48+00:00",
+ "updated": "2026-12-26T22:12:20+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -9450,34 +9450,6 @@
    "win": null
   },
   {
-   "id": "ID_fSnyMZ6qlq_R03-M002",
-   "ts": 1798369200,
-   "bo": null,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "Daxak Club",
-     "short": "Daxak",
-     "logo": "",
-     "page": "Daxak Club",
-     "score": ""
-    },
-    {
-     "name": "NS Club",
-     "short": "NS",
-     "logo": "",
-     "page": "NS Club",
-     "score": ""
-    }
-   ],
-   "tour": "Winline Star Series/5",
-   "tourName": "WINLINE Star Series Season 5",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_FiEX6qWyIM_R02-M002",
    "ts": 1798369200,
    "bo": null,
@@ -9504,6 +9476,34 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_fSnyMZ6qlq_R03-M002",
+   "ts": 1798376400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Daxak Club",
+     "short": "Daxak",
+     "logo": "",
+     "page": "Daxak Club",
+     "score": ""
+    },
+    {
+     "name": "NS Club",
+     "short": "NS",
+     "logo": "",
+     "page": "NS Club",
+     "score": ""
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
@@ -9538,35 +9538,6 @@
    "win": null
   },
   {
-   "id": "ID_fSnyMZ6qlq_R04-M001",
-   "ts": 1798380000,
-   "bo": null,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "GPK Club",
-     "short": "GPK",
-     "logo": "https://cdn.steamusercontent.com/ugc/18128088161649192634/222C74EA421A3A51742D18052B50613827032487/",
-     "page": "GPK Club",
-     "score": "",
-     "od": 10241728
-    },
-    {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "Winline Star Series/5",
-     "score": ""
-    }
-   ],
-   "tour": "Winline Star Series/5",
-   "tourName": "WINLINE Star Series Season 5",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
-   "tier": 3,
-   "win": null
-  },
-  {
    "id": "ID_FiEX6qWyIM_R01-M005",
    "ts": 1798380000,
    "bo": null,
@@ -9591,6 +9562,35 @@
    "tourName": "CIS Battle 5",
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_fSnyMZ6qlq_R04-M001",
+   "ts": 1798387200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "GPK Club",
+     "short": "GPK",
+     "logo": "https://cdn.steamusercontent.com/ugc/18128088161649192634/222C74EA421A3A51742D18052B50613827032487/",
+     "page": "GPK Club",
+     "score": "",
+     "od": 10241728
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Winline Star Series/5",
+     "score": ""
+    }
+   ],
+   "tour": "Winline Star Series/5",
+   "tourName": "WINLINE Star Series Season 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
    "tier": 3,
    "win": null
   },
