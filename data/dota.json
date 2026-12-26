@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:43:16+00:00",
+ "updated": "2026-12-26T07:13:53+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8936,7 +8936,7 @@
      "short": "CR",
      "logo": "",
      "page": "Cloud Rising",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "Team Resilience",
@@ -8958,7 +8958,7 @@
    "id": "ID_tVIGsxoa0Z_R01-M004",
    "ts": 1798268400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Cloud Rising",
