@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:15:04+00:00",
+ "updated": "2026-12-26T18:39:50+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -9221,14 +9221,14 @@
    "id": "ID_FiEX6qWyIM_R01-M003",
    "ts": 1798294500,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Zero Tenacity",
      "short": "Z10",
      "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "1",
+     "score": "2",
      "od": 9600141
     },
     {
@@ -9242,9 +9242,9 @@
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_BqrmfNQy6Z_R02-M003",
@@ -9287,14 +9287,14 @@
      "short": "Daxak",
      "logo": "",
      "page": "Daxak Club",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "GPK Club",
      "short": "GPK",
      "logo": "https://cdn.steamusercontent.com/ugc/18128088161649192634/222C74EA421A3A51742D18052B50613827032487/",
      "page": "GPK Club",
-     "score": "0",
+     "score": "1",
      "od": 10241728
     }
    ],
@@ -9307,7 +9307,7 @@
   },
   {
    "id": "ID_FiEX6qWyIM_R01-M004",
-   "ts": 1798307100,
+   "ts": 1798307700,
    "bo": null,
    "state": "live",
    "teams": [
@@ -9316,7 +9316,7 @@
      "short": "MODUS",
      "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "",
+     "score": "0",
      "od": 7299465
     },
     {
@@ -9324,7 +9324,7 @@
      "short": "ggsel",
      "logo": "",
      "page": "Ggsel",
-     "score": ""
+     "score": "0"
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -9483,10 +9483,10 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
+     "name": "Team Spirit Academy",
+     "short": "Spirit.A",
      "logo": "",
-     "page": "",
+     "page": "Team Spirit Academy",
      "score": ""
     },
     {
@@ -9626,11 +9626,12 @@
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
+     "page": "Zero Tenacity",
+     "score": "",
+     "od": 9600141
     },
     {
      "name": "TBD",
