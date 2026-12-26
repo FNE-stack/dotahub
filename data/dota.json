@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:40:08+00:00",
+ "updated": "2026-12-26T08:16:39+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -8929,7 +8929,7 @@
    "id": "ID_aX67uG1Y8r_R03-M001",
    "ts": 1798261200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Cloud Rising",
@@ -8943,16 +8943,16 @@
      "short": "TR",
      "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
      "page": "Team Resilience",
-     "score": "1",
+     "score": "2",
      "od": 5017210
     }
    ],
    "tour": "ESL/Challenger China/4",
    "tourName": "ESL Challenger CN S4",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/douyu/DOTA2%E8%B5%9B%E4%BA%8B%E7%9B%B4%E6%92%AD",
+   "stream": "",
    "tier": 2,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_tVIGsxoa0Z_R01-M004",
@@ -8984,8 +8984,36 @@
    "win": null
   },
   {
-   "id": "ID_aX67uG1Y8r_R04-M001",
+   "id": "ID_FiEX6qWyIM_R01-M001",
    "ts": 1798272000,
+   "bo": null,
+   "state": "live",
+   "teams": [
+    {
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "",
+     "page": "Legends Gaming",
+     "score": ""
+    },
+    {
+     "name": "Monaspa",
+     "short": "Mnsp",
+     "logo": "",
+     "page": "Monaspa",
+     "score": ""
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_aX67uG1Y8r_R04-M001",
+   "ts": 1798273800,
    "bo": null,
    "state": "upcoming",
    "teams": [
@@ -9011,34 +9039,6 @@
    "tourIcon": "",
    "stream": "https://liquipedia.net/dota2/Special:Stream/douyu/DOTA2%E8%B5%9B%E4%BA%8B%E7%9B%B4%E6%92%AD",
    "tier": 2,
-   "win": null
-  },
-  {
-   "id": "ID_FiEX6qWyIM_R01-M001",
-   "ts": 1798272000,
-   "bo": null,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "Legends Gaming",
-     "short": "Legends",
-     "logo": "",
-     "page": "Legends Gaming",
-     "score": ""
-    },
-    {
-     "name": "Monaspa",
-     "short": "Mnsp",
-     "logo": "",
-     "page": "Monaspa",
-     "score": ""
-    }
-   ],
-   "tour": "NarodCast/CIS Battle/5",
-   "tourName": "CIS Battle 5",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
-   "tier": 3,
    "win": null
   },
   {
@@ -9114,11 +9114,12 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "ESL/Challenger China/4",
-     "score": ""
+     "name": "Team Resilience",
+     "short": "TR",
+     "logo": "https://cdn.steamusercontent.com/ugc/14326265454983833183/734A1D8A0938380A48221CDAE1AACB0C5C0AB585/",
+     "page": "Team Resilience",
+     "score": "",
+     "od": 5017210
     }
    ],
    "tour": "ESL/Challenger China/4",
