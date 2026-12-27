@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:15:51+00:00",
+ "updated": "2026-12-27T08:18:02+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -9366,7 +9366,7 @@
    "id": "ID_tVIGsxoa0Z_R04-M001",
    "ts": 1798358400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Direborn Esports",
@@ -9394,7 +9394,7 @@
    "id": "ID_FiEX6qWyIM_R02-M001",
    "ts": 1798358400,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Legends Gaming",
