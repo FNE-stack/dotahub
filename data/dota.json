@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:14:56+00:00",
+ "updated": "2026-12-27T11:39:39+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -9460,7 +9460,7 @@
      "short": "Z10",
      "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "",
+     "score": "0",
      "od": 9600141
     },
     {
@@ -9468,7 +9468,7 @@
      "short": "MODUS",
      "logo": "https://cdn.steamusercontent.com/ugc/14176723955097264005/6DDBF3A01077BEEF03DCC30B68AEC4EB2C79ECBB/",
      "page": "MODUS",
-     "score": "",
+     "score": "0",
      "od": 7299465
     }
    ],
