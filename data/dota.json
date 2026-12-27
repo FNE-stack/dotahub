@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:13:38+00:00",
+ "updated": "2026-12-27T21:12:24+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -9569,14 +9569,14 @@
    "id": "ID_fSnyMZ6qlq_R04-M001",
    "ts": 1798387200,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "GPK Club",
      "short": "GPK",
      "logo": "https://cdn.steamusercontent.com/ugc/18128088161649192634/222C74EA421A3A51742D18052B50613827032487/",
      "page": "GPK Club",
-     "score": "2",
+     "score": "3",
      "od": 10241728
     },
     {
@@ -9590,9 +9590,9 @@
    "tour": "Winline Star Series/5",
    "tourName": "WINLINE Star Series Season 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Winline_Star_Series",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_BqrmfNQy6Z_R04-M002",
