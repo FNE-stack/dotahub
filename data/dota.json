@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:39:53+00:00",
+ "updated": "2026-12-27T16:13:57+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -9548,7 +9548,7 @@
      "short": "Mnsp",
      "logo": "",
      "page": "Monaspa",
-     "score": "0"
+     "score": "1"
     },
     {
      "name": "4Pirates",
@@ -9569,7 +9569,7 @@
    "id": "ID_fSnyMZ6qlq_R04-M001",
    "ts": 1798387200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "GPK Club",
@@ -9598,14 +9598,14 @@
    "id": "ID_BqrmfNQy6Z_R04-M002",
    "ts": 1798387200,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "LEGION",
      "short": "LEGION",
      "logo": "https://cdn.steamusercontent.com/ugc/13029747532764537483/51432AE9B0B47F121AF64AE681E3C92ACC35831F/",
      "page": "LEGION (team)",
-     "score": "",
+     "score": "0",
      "od": 10291652
     },
     {
@@ -9613,7 +9613,7 @@
      "short": "YeS",
      "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "",
+     "score": "0",
      "od": 2576071
     }
    ],
