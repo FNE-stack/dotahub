@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:40:03+00:00",
+ "updated": "2026-12-27T20:13:38+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -9628,7 +9628,7 @@
    "id": "ID_FiEX6qWyIM_R01-M006",
    "ts": 1798391700,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Team Spirit Academy",
@@ -9642,7 +9642,35 @@
      "short": "ggsel",
      "logo": "",
      "page": "Ggsel",
-     "score": "1"
+     "score": "2"
+    }
+   ],
+   "tour": "NarodCast/CIS Battle/5",
+   "tourName": "CIS Battle 5",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 3,
+   "win": 1
+  },
+  {
+   "id": "ID_FiEX6qWyIM_R02-M004",
+   "ts": 1798448400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "",
+     "page": "Legends Gaming",
+     "score": ""
+    },
+    {
+     "name": "ggsel",
+     "short": "ggsel",
+     "logo": "",
+     "page": "Ggsel",
+     "score": ""
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -9654,7 +9682,7 @@
   },
   {
    "id": "ID_FiEX6qWyIM_R02-M003",
-   "ts": 1798444800,
+   "ts": 1798459200,
    "bo": null,
    "state": "upcoming",
    "teams": [
@@ -9682,16 +9710,16 @@
    "win": null
   },
   {
-   "id": "ID_FiEX6qWyIM_R02-M004",
-   "ts": 1798455600,
+   "id": "ID_FiEX6qWyIM_R03-M001",
+   "ts": 1798470000,
    "bo": null,
    "state": "upcoming",
    "teams": [
     {
-     "name": "Legends Gaming",
-     "short": "Legends",
+     "name": "TBD",
+     "short": "TBD",
      "logo": "",
-     "page": "Legends Gaming",
+     "page": "",
      "score": ""
     },
     {
@@ -9700,36 +9728,6 @@
      "logo": "",
      "page": "NarodCast/CIS Battle/5",
      "score": ""
-    }
-   ],
-   "tour": "NarodCast/CIS Battle/5",
-   "tourName": "CIS Battle 5",
-   "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
-   "tier": 3,
-   "win": null
-  },
-  {
-   "id": "ID_FiEX6qWyIM_R04-M001",
-   "ts": 1798466400,
-   "bo": null,
-   "state": "upcoming",
-   "teams": [
-    {
-     "name": "Yellow Submarine",
-     "short": "YeS",
-     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
-     "page": "Yellow Submarine",
-     "score": "",
-     "od": 2576071
-    },
-    {
-     "name": "Zero Tenacity",
-     "short": "Z10",
-     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
-     "page": "Zero Tenacity",
-     "score": "",
-     "od": 9600141
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -9770,24 +9768,26 @@
    "win": null
   },
   {
-   "id": "ID_FiEX6qWyIM_R03-M001",
-   "ts": 1798477200,
+   "id": "ID_FiEX6qWyIM_R04-M001",
+   "ts": 1798480800,
    "bo": null,
    "state": "upcoming",
    "teams": [
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "",
-     "score": ""
+     "name": "Yellow Submarine",
+     "short": "YeS",
+     "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
+     "page": "Yellow Submarine",
+     "score": "",
+     "od": 2576071
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "NarodCast/CIS Battle/5",
-     "score": ""
+     "name": "Zero Tenacity",
+     "short": "Z10",
+     "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
+     "page": "Zero Tenacity",
+     "score": "",
+     "od": 9600141
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
@@ -9799,7 +9799,7 @@
   },
   {
    "id": "ID_FiEX6qWyIM_R04-M002",
-   "ts": 1798542000,
+   "ts": 1798534800,
    "bo": null,
    "state": "upcoming",
    "teams": [
@@ -9827,7 +9827,7 @@
   },
   {
    "id": "ID_FiEX6qWyIM_R05-M001",
-   "ts": 1798556400,
+   "ts": 1798549200,
    "bo": null,
    "state": "upcoming",
    "teams": [
