@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:39:24+00:00",
+ "updated": "2026-12-28T17:12:23+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -9732,7 +9732,7 @@
    "id": "ID_FiEX6qWyIM_R03-M001",
    "ts": 1798470000,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "MODUS",
@@ -9747,16 +9747,16 @@
      "short": "Legends",
      "logo": "https://cdn.steamusercontent.com/ugc/11307531336249451418/5E9608ECE428EB715A3C60F7D347C4598470D193/",
      "page": "Legends Gaming",
-     "score": "1",
+     "score": "2",
      "od": 10371179
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
    "tourName": "CIS Battle 5",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/CIS_Battle_Dota2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 1
   },
   {
    "id": "ID_BqrmfNQy6Z_R05-M001",
@@ -9769,7 +9769,7 @@
      "short": "NAVI",
      "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
      "page": "Natus Vincere",
-     "score": "0",
+     "score": "1",
      "od": 36
     },
     {
@@ -9832,11 +9832,12 @@
      "score": ""
     },
     {
-     "name": "TBD",
-     "short": "TBD",
-     "logo": "",
-     "page": "NarodCast/CIS Battle/5",
-     "score": ""
+     "name": "Legends Gaming",
+     "short": "Legends",
+     "logo": "https://cdn.steamusercontent.com/ugc/11307531336249451418/5E9608ECE428EB715A3C60F7D347C4598470D193/",
+     "page": "Legends Gaming",
+     "score": "",
+     "od": 10371179
     }
    ],
    "tour": "NarodCast/CIS Battle/5",
