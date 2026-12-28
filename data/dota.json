@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:11:49+00:00",
+ "updated": "2026-12-28T19:39:40+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -9762,14 +9762,14 @@
    "id": "ID_BqrmfNQy6Z_R05-M001",
    "ts": 1798473600,
    "bo": null,
-   "state": "live",
+   "state": "done",
    "teams": [
     {
      "name": "Natus Vincere",
      "short": "NAVI",
      "logo": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
      "page": "Natus Vincere",
-     "score": "2",
+     "score": "3",
      "od": 36
     },
     {
@@ -9784,9 +9784,9 @@
    "tour": "EPL/Masters/4",
    "tourName": "EPL Masters IV",
    "tourIcon": "",
-   "stream": "https://liquipedia.net/dota2/Special:Stream/kick/EPL_Dota_EN2",
+   "stream": "",
    "tier": 3,
-   "win": null
+   "win": 0
   },
   {
    "id": "ID_FiEX6qWyIM_R04-M001",
