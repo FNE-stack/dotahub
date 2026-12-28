@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:12:23+00:00",
+ "updated": "2026-12-28T18:16:32+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -9792,14 +9792,14 @@
    "id": "ID_FiEX6qWyIM_R04-M001",
    "ts": 1798480800,
    "bo": null,
-   "state": "upcoming",
+   "state": "live",
    "teams": [
     {
      "name": "Yellow Submarine",
      "short": "YeS",
      "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
      "page": "Yellow Submarine",
-     "score": "",
+     "score": "0",
      "od": 2576071
     },
     {
@@ -9807,7 +9807,7 @@
      "short": "Z10",
      "logo": "https://cdn.steamusercontent.com/ugc/23174701605135839/B5A052B86AE5F123031508603154EAD51013C412/",
      "page": "Zero Tenacity",
-     "score": "",
+     "score": "0",
      "od": 9600141
     }
    ],
@@ -9820,7 +9820,7 @@
   },
   {
    "id": "ID_FiEX6qWyIM_R04-M002",
-   "ts": 1798534800,
+   "ts": 1798545600,
    "bo": null,
    "state": "upcoming",
    "teams": [
@@ -9849,7 +9849,7 @@
   },
   {
    "id": "ID_FiEX6qWyIM_R05-M001",
-   "ts": 1798549200,
+   "ts": 1798560000,
    "bo": null,
    "state": "upcoming",
    "teams": [
