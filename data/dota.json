@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:11:44+00:00",
+ "updated": "2026-12-31T11:12:39+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -9877,6 +9877,1406 @@
    "stream": "",
    "tier": 3,
    "win": 0
+  },
+  {
+   "id": "ID_3MvB1JaTTm_0001",
+   "ts": 1799056800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_3MvB1JaTTm_0002",
+   "ts": 1799067600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_3MvB1JaTTm_0003",
+   "ts": 1799078400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_3MvB1JaTTm_0004",
+   "ts": 1799089200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_3MvB1JaTTm_0005",
+   "ts": 1799100000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_aeGPNLyfWz_0001",
+   "ts": 1799143200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_aeGPNLyfWz_0002",
+   "ts": 1799154000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_aeGPNLyfWz_0003",
+   "ts": 1799164800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_aeGPNLyfWz_0004",
+   "ts": 1799175600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_aeGPNLyfWz_0005",
+   "ts": 1799186400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_NiWR9U6kkK_0001",
+   "ts": 1799229600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_NiWR9U6kkK_0002",
+   "ts": 1799240400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_NiWR9U6kkK_0003",
+   "ts": 1799251200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_NiWR9U6kkK_0004",
+   "ts": 1799262000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_NiWR9U6kkK_0005",
+   "ts": 1799272800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_MQMCeWw9tB_0001",
+   "ts": 1799316000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_MQMCeWw9tB_0002",
+   "ts": 1799326800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_MQMCeWw9tB_0003",
+   "ts": 1799337600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_MQMCeWw9tB_0004",
+   "ts": 1799348400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_MQMCeWw9tB_0005",
+   "ts": 1799359200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_9mCtfQfVMS_0001",
+   "ts": 1799402400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_9mCtfQfVMS_0002",
+   "ts": 1799413200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_9mCtfQfVMS_0003",
+   "ts": 1799424000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_9mCtfQfVMS_0004",
+   "ts": 1799434800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_9mCtfQfVMS_0005",
+   "ts": 1799445600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_94QU8nDCzT_0001",
+   "ts": 1799488800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_94QU8nDCzT_0002",
+   "ts": 1799499600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_94QU8nDCzT_0003",
+   "ts": 1799510400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_94QU8nDCzT_0004",
+   "ts": 1799521200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_94QU8nDCzT_0005",
+   "ts": 1799532000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_Q5VBygf8V3_0001",
+   "ts": 1799575200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_Q5VBygf8V3_0002",
+   "ts": 1799586000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_Q5VBygf8V3_0003",
+   "ts": 1799596800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_Q5VBygf8V3_0004",
+   "ts": 1799607600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_Q5VBygf8V3_0005",
+   "ts": 1799618400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_4UmxjuRqrW_0001",
+   "ts": 1799661600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_4UmxjuRqrW_0002",
+   "ts": 1799672400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_4UmxjuRqrW_0003",
+   "ts": 1799683200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_4UmxjuRqrW_0004",
+   "ts": 1799694000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_4UmxjuRqrW_0005",
+   "ts": 1799704800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_hrylcB1QvZ_0001",
+   "ts": 1799748000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_hrylcB1QvZ_0002",
+   "ts": 1799758800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_hrylcB1QvZ_0003",
+   "ts": 1799769600,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_hrylcB1QvZ_0004",
+   "ts": 1799780400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_hrylcB1QvZ_0005",
+   "ts": 1799791200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_EerpcDvie3_R01-M001",
+   "ts": 1799834400,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_EerpcDvie3_R01-M002",
+   "ts": 1799845200,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_EerpcDvie3_R01-M003",
+   "ts": 1799856000,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_EerpcDvie3_R01-M004",
+   "ts": 1799866800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
+  },
+  {
+   "id": "ID_EerpcDvie3_R02-M001",
+   "ts": 1799920800,
+   "bo": null,
+   "state": "upcoming",
+   "teams": [
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "",
+     "score": ""
+    },
+    {
+     "name": "TBD",
+     "short": "TBD",
+     "logo": "",
+     "page": "Asgard Championship/3",
+     "score": ""
+    }
+   ],
+   "tour": "Asgard Championship/3",
+   "tourName": "Asgard Championship S3",
+   "tourIcon": "",
+   "stream": "https://liquipedia.net/dota2/Special:Stream/twitch/Asgard_Championship_EN",
+   "tier": 3,
+   "win": null
   }
  ],
  "tournaments": {
@@ -10014,6 +11414,15 @@
    "end": "2026-12-27",
    "prize": null,
    "main": "Winline Star Series/5"
+  },
+  "Asgard Championship/3": {
+   "tier": 3,
+   "type": "",
+   "name": "Asgard Championship Season 3",
+   "start": "2027-01-04",
+   "end": "2027-01-18",
+   "prize": 20000,
+   "main": "Asgard Championship/3"
   }
  },
  "transfers": [
