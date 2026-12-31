@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:12:39+00:00",
+ "updated": "2026-12-31T12:18:14+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -11427,6 +11427,29 @@
  },
  "transfers": [
   {
+   "date": "2026-12-31",
+   "players": [
+    "Kiritych",
+    "boolk"
+   ],
+   "flags": [
+    "Russia",
+    "Russia"
+   ],
+   "from": {
+    "name": "BetBoom Team",
+    "logo": "https://cdn.steamusercontent.com/ugc/9995426432403529725/51E13136D4CCC8C7D8062861541A1D13B8ED87E0/",
+    "note": "Inactive",
+    "od": 8255888
+   },
+   "to": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://t.me/betboomteam/7266"
+  },
+  {
    "date": "2026-12-27",
    "players": [
     "Yopaj"
@@ -12504,26 +12527,6 @@
     "name": "",
     "logo": "",
     "note": ""
-   },
-   "ref": "https://t.me/balu_esports/434"
-  },
-  {
-   "date": "2026-10-03",
-   "players": [
-    "chipikao"
-   ],
-   "flags": [
-    "Ukraine"
-   ],
-   "from": {
-    "name": "Balu Team",
-    "logo": "",
-    "note": ""
-   },
-   "to": {
-    "name": "Balu Team",
-    "logo": "",
-    "note": "Inactive"
    },
    "ref": "https://t.me/balu_esports/434"
   }
