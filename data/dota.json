@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:18:14+00:00",
+ "updated": "2027-01-01T12:40:33+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -11429,6 +11429,112 @@
   {
    "date": "2026-12-31",
    "players": [
+    "FerrazL",
+    "mini",
+    "Ghost",
+    "CoYoTão"
+   ],
+   "flags": [
+    "Brazil",
+    "Brazil",
+    "Brazil",
+    "Brazil"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Botafogo e-Sports",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://x.com/TeamAntaresORG/status/2138672869169103197"
+  },
+  {
+   "date": "2026-12-31",
+   "players": [
+    "Blackfrath"
+   ],
+   "flags": [
+    "Brazil"
+   ],
+   "from": {
+    "name": "Team Electra",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Botafogo e-Sports",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://x.com/TeamAntaresORG/status/2138672869169103197"
+  },
+  {
+   "date": "2026-12-31",
+   "players": [
+    "hyko"
+   ],
+   "flags": [
+    "Brazil"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Botafogo e-Sports",
+    "logo": "",
+    "note": "Analyst"
+   },
+   "ref": "https://x.com/TeamAntaresORG/status/2138672869169103197"
+  },
+  {
+   "date": "2026-12-31",
+   "players": [
+    "hane"
+   ],
+   "flags": [
+    "Brazil"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Botafogo e-Sports",
+    "logo": "",
+    "note": "Coach"
+   },
+   "ref": "https://x.com/TeamAntaresORG/status/2138672869169103197"
+  },
+  {
+   "date": "2026-12-31",
+   "players": [
+    "Antares"
+   ],
+   "flags": [
+    "Brazil"
+   ],
+   "from": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "Botafogo e-Sports",
+    "logo": "",
+    "note": "Manager"
+   },
+   "ref": "https://x.com/TeamAntaresORG/status/2138672869169103197"
+  },
+  {
+   "date": "2026-12-31",
+   "players": [
     "Kiritych",
     "boolk"
    ],
@@ -12420,115 +12526,6 @@
     "od": 9640842
    },
    "ref": "https://weibo.com/7926918436/Rm3n14BIT"
-  },
-  {
-   "date": "2026-10-10",
-   "players": [
-    "343"
-   ],
-   "flags": [
-    "Malaysia"
-   ],
-   "from": {
-    "name": "",
-    "logo": "",
-    "note": ""
-   },
-   "to": {
-    "name": "Xipto Esports",
-    "logo": "",
-    "note": "Coach"
-   },
-   "ref": "https://x.com/XiptoEsports/status/2108875264080142561"
-  },
-  {
-   "date": "2026-10-09",
-   "players": [
-    "Yuragi"
-   ],
-   "flags": [
-    "Ukraine"
-   ],
-   "from": {
-    "name": "PuckChamp",
-    "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
-    "note": "",
-    "od": 9594647
-   },
-   "to": {
-    "name": "",
-    "logo": "",
-    "note": ""
-   },
-   "ref": "https://t.me/radiactive_baby/4587"
-  },
-  {
-   "date": "2026-10-09",
-   "players": [
-    "Hyuga"
-   ],
-   "flags": [
-    "Ukraine"
-   ],
-   "from": {
-    "name": "PuckChamp",
-    "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
-    "note": "",
-    "od": 9594647
-   },
-   "to": {
-    "name": "IC x Insanity",
-    "logo": "",
-    "note": ""
-   },
-   "ref": "https://t.me/radiactive_baby/4587"
-  },
-  {
-   "date": "2026-10-05",
-   "players": [
-    "Xakoda"
-   ],
-   "flags": [
-    "Russia"
-   ],
-   "from": {
-    "name": "Yellow Submarine",
-    "logo": "https://cdn.steamusercontent.com/ugc/2506900380361558769/01D7A1FC1156B0550B4EF9EA2A3A2AF84D9BF884/",
-    "note": "",
-    "od": 2576071
-   },
-   "to": {
-    "name": "",
-    "logo": "",
-    "note": ""
-   },
-   "ref": "https://t.me/Xakoda74/1125"
-  },
-  {
-   "date": "2026-10-03",
-   "players": [
-    "Kaeioet",
-    "diman4ig",
-    "qute",
-    "Akamu"
-   ],
-   "flags": [
-    "Ukraine",
-    "Ukraine",
-    "Ukraine",
-    "Ukraine"
-   ],
-   "from": {
-    "name": "Balu Team",
-    "logo": "",
-    "note": ""
-   },
-   "to": {
-    "name": "",
-    "logo": "",
-    "note": ""
-   },
-   "ref": "https://t.me/balu_esports/434"
   }
  ],
  "news": [
