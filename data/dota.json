@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:40:33+00:00",
+ "updated": "2027-01-02T10:40:36+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -11427,6 +11427,26 @@
  },
  "transfers": [
   {
+   "date": "2027-01-02",
+   "players": [
+    "QBFY"
+   ],
+   "flags": [
+    "Ukraine"
+   ],
+   "from": {
+    "name": "Team Lynx",
+    "logo": "",
+    "note": ""
+   },
+   "to": {
+    "name": "",
+    "logo": "",
+    "note": ""
+   },
+   "ref": "https://t.me/teamlynxua/2003"
+  },
+  {
    "date": "2026-12-31",
    "players": [
     "FerrazL",
@@ -12489,33 +12509,6 @@
    ],
    "from": {
     "name": "Team Refuser",
-    "logo": "",
-    "note": ""
-   },
-   "to": {
-    "name": "Team Tidebound",
-    "logo": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
-    "note": "",
-    "od": 9640842
-   },
-   "ref": "https://weibo.com/7926918436/Rm3n14BIT"
-  },
-  {
-   "date": "2026-10-10",
-   "players": [
-    "shiro",
-    "NothingToSay",
-    "planet",
-    "y`"
-   ],
-   "flags": [
-    "China",
-    "Malaysia",
-    "China",
-    "China"
-   ],
-   "from": {
-    "name": "",
     "logo": "",
     "note": ""
    },
