@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:13:59+00:00",
+ "updated": "2027-01-02T17:41:07+00:00",
  "source": "Liquipedia (CC BY-SA 3.0) · Steam",
  "sourceUrl": "https://liquipedia.net/dota2/",
  "matches": [
@@ -10442,6 +10442,35 @@
    "stream": "",
    "tier": 1,
    "win": 0
+  },
+  {
+   "id": "ID_81Pra2oRBc_R01-M002",
+   "ts": 1798907100,
+   "bo": null,
+   "state": "done",
+   "teams": [
+    {
+     "name": "PuckChamp",
+     "short": "PC",
+     "logo": "https://cdn.steamusercontent.com/ugc/11915702531314439/4DA6A4535A1B02E092638D7BBF581E9C89508832/",
+     "page": "PuckChamp",
+     "score": "0",
+     "od": 9594647
+    },
+    {
+     "name": "Team Lynx",
+     "short": "Lynx",
+     "logo": "",
+     "page": "Team Lynx",
+     "score": "1"
+    }
+   ],
+   "tour": "DreamLeague/31/Western Europe/Open Qualifier 1",
+   "tourName": "DreamLeague S31 WEU OQ1",
+   "tourIcon": "",
+   "stream": "",
+   "tier": 1,
+   "win": 1
   },
   {
    "id": "ID_8HB8fNUevl_R03-M001",
